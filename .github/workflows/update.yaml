@@ -28,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json catalog
+          git add manifest.json catalog meta
           git diff --staged --quiet || git commit -m "Github actions updated anime season data"
           git push
