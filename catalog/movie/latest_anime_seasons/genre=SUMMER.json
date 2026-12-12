@@ -1,27 +1,31 @@
 {
   "metas": [
     {
-      "id": "kitsu:50922",
+      "id": "tt44733971",
       "type": "movie",
       "name": "ONE PIECE FILM: GOD VALLEY",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b215855-z86bqRqVcr13.png",
+      "background": "https://images.metahub.space/background/medium/tt44733971/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44733971/img",
       "description": "",
       "genres": [],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:50922"
+        "defaultVideoId": "tt44733971"
       }
     },
     {
-      "id": "kitsu:50942",
+      "id": "tt44923792",
       "type": "movie",
       "name": "Pokémon: Wild Card",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216167-rqCRXovzDMJO.png",
+      "background": "https://images.metahub.space/background/medium/tt44923792/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44923792/img",
       "description": "Pokémon: Wild Card tells the exciting story of a Pokémon TCG player and his partner Mimikyu. When the time comes to put their cards on the table, will they have what it takes to achieve their goals? (Source: The Pokémon Company)",
       "genres": [],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:50942"
+        "defaultVideoId": "tt44923792"
       }
     },
     {
@@ -29,7 +33,7 @@
       "type": "movie",
       "name": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220953-U9xvlve7YG68.jpg",
-      "background": "https://images.metahub.space/background/large/tt14697030/img",
+      "background": "https://images.metahub.space/background/medium/tt14697030/img",
       "logo": "https://images.metahub.space/logo/medium/tt14697030/img",
       "description": "Shin-chan and the Kasukabe Defense Force accidentally wander into a magical realm called \"Aho New World,\" where they undergo intense training to become wizards.",
       "genres": [

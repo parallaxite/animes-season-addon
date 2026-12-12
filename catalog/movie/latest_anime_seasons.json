@@ -1,10 +1,12 @@
 {
   "metas": [
     {
-      "id": "kitsu:49845",
+      "id": "tt32496842",
       "type": "movie",
       "name": "Date A Live F Last Date",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+      "background": "https://images.metahub.space/background/medium/tt32496842/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32496842/img",
       "description": "Sequel to Date A Live V.",
       "genres": [
         "Action",
@@ -17,29 +19,32 @@
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:49845"
+        "defaultVideoId": "tt32496842"
       }
     },
     {
-      "id": "kitsu:49990",
+      "id": "tt37245656",
       "type": "movie",
       "name": "ghost – end of night",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194213-MZDr0UcflB0Y.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194213-IZb2of7CgJnp.jpg",
+      "logo": "https://images.metahub.space/logo/medium/tt37245656/img",
       "description": "Everyone has a \"ghost\" in their hearts. It is a genuine feeling that is there but inexpressible. In this work, the girl Nike opposes the absurdity of the world in order to protect the \"starry sky.\" This challenging work expresses Nike's solitude and heroism, and the subtleties of the heart as she interacts with others. (Source: Bandai Namco Filmworks Press Release via Anime News Network)",
       "genres": [
         "Supernatural"
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:49990"
+        "defaultVideoId": "tt37245656"
       }
     },
     {
-      "id": "kitsu:50482",
+      "id": "tt48284343",
       "type": "movie",
       "name": "Medalist Movie",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206298-q8wPQWpcT4WV.png",
+      "background": "https://images.metahub.space/background/medium/tt48284343/img",
+      "logo": "https://images.metahub.space/logo/medium/tt48284343/img",
       "description": "Sequel to Medalist 2nd Season.",
       "genres": [
         "Drama",
@@ -48,14 +53,16 @@
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:50482"
+        "defaultVideoId": "tt48284343"
       }
     },
     {
-      "id": "kitsu:51226",
+      "id": "tt34424243",
       "type": "movie",
       "name": "Mobile Suit Gundam SEED FREEDOM ZERO",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183692-DjWG6dp2JVE6.jpg",
+      "background": "https://images.metahub.space/background/medium/tt34424243/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34424243/img",
       "description": "A prequel to the Kidou Senshi Gundam SEED FREEDOM movie. After the collapse of the Destiny Plan proposed by Dullindal, which would have decided people's fates based on genetics, Cagalli, the chief representative of the Orb United Emirates, has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (Pronounced Compass). C.E.74. The great war is over, but Shinn has yet to decide what course he should follow. Then a mobile suit which has survived many past battlefields is transferred from ZAFT to COMPS's temporary base on Onogoro Island. That night, however, the Strike Freedom Gundam is stolen by persons unknown. To stop the situation from escalating, to recover the stolen machine, and for the sake of everything they must protect, Shinn and his comrades once again throw themselves into battle... (Source: Mobile Suit Gundam SEED FREEDOM Site)",
       "genres": [
         "Action",
@@ -66,21 +73,23 @@
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:51226"
+        "defaultVideoId": "tt34424243"
       }
     },
     {
-      "id": "kitsu:51196",
+      "id": "tt43649260",
       "type": "movie",
       "name": "Aikatsu Stars!: Hoshiboshi no Progress",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213814-nBNN9ikMHj9Y.png",
+      "background": "https://images.metahub.space/background/medium/tt43649260/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43649260/img",
       "description": "A movie celebrating the Aikatsu Stars's 10th anniversary.",
       "genres": [
         "Music"
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:51196"
+        "defaultVideoId": "tt43649260"
       }
     },
     {
@@ -88,7 +97,7 @@
       "type": "movie",
       "name": "Pole Princess!!: Croix du Nord",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219237-D8kW2FjgwLYD.png",
-      "background": "https://images.metahub.space/background/large/tt33308194/img",
+      "background": "https://images.metahub.space/background/medium/tt33308194/img",
       "logo": "https://images.metahub.space/logo/medium/tt33308194/img",
       "description": "The anime's story takes place after the \"Pole Dance Japan Cup.\" The members of the Galaxy Princesses group receive a phone call from a member of Aile d'Ange with an offer for them to appear as guests at an event Aile d'Ange are hosting. The Galaxy Princesses accept the offer. Later, a mysterious girl suddenly visits Azumi Studio. (Source; Anime News Network)",
       "genres": [

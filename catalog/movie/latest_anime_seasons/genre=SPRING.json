@@ -1,10 +1,12 @@
 {
   "metas": [
     {
-      "id": "kitsu:48346",
+      "id": "tt30519866",
       "type": "movie",
       "name": "The Eminence in Shadow: Lost Echoes",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171952-BJFSnfUfmlc0.png",
+      "background": "https://images.metahub.space/background/medium/tt30519866/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30519866/img",
       "description": "Theatrical follow-up to Kage no Jitsuryokusha ni Naritakute! 2nd season. A boy who longed to become the \"Eminence in Shadow\" lost his life before achieving his dream and was reborn in another world as Cid Kagenou. In this new world, he lurks in the darkness and hunts down shadows, leading Shadow Garden as he secretly works to bring down the Cult of Diablos as part of his little game. But the Cult of Diablos truly exists, and without his knowledge, Shadow Garden has been waging a real war against them. After defeating Mordred, one of the Cult's highest executives, Shadow is suddenly pulled into a gate that opens to another world. With Beta diving in after him, Shadow finds himself somewhere impossible: Japan, the world where he once lived as Minoru Kageno. His once-familiar homeland has been transformed into a ruined world overrun by magical beasts. While searching for a way back, he decides to make the most of the situation and enjoy playing the role of \"the Eminence in Shadow\" in this dying world. Meanwhile, Akane Nishino, a classmate from his previous life, is fighting as part of a resistance movement to protect the people. Amidst this, she encounters a mysterious, handsome boy with amnesia named Minoru. A certain tragedy from a year ago. The disappearance of humanity's hope, the \"First Knight.\" In a Japan swirling with mystery, suspicion, and conspiracy, Shadow begins to pull the strings from the shadows... Don't look away from the truth— (Source: HIDIVE)",
       "genres": [
         "Action",
@@ -13,14 +15,16 @@
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:48346"
+        "defaultVideoId": "tt30519866"
       }
     },
     {
-      "id": "kitsu:50184",
+      "id": "tt8201848",
       "type": "movie",
       "name": "GIRLS BAND CRY THE MOVIE",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199152-G25rz6ebaBn6.jpg",
+      "background": "https://images.metahub.space/background/medium/tt8201848/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8201848/img",
       "description": "A completely new movie for GIRLS BAND CRY.",
       "genres": [
         "Drama",
@@ -29,7 +33,7 @@
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "kitsu:50184"
+        "defaultVideoId": "tt8201848"
       }
     },
     {
@@ -37,7 +41,7 @@
       "type": "movie",
       "name": "Detective Conan: The Two Great Detectives",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220599-4VpQYfxUmCSr.jpg",
-      "background": "https://images.metahub.space/background/large/tt53331930/img",
+      "background": "https://images.metahub.space/background/medium/tt53331930/img",
       "logo": "https://images.metahub.space/logo/medium/tt53331930/img",
       "description": "The thirtieth movie of Detective Conan.",
       "genres": [
@@ -53,7 +57,7 @@
       "type": "movie",
       "name": "Doraemon: Nobita no Jouki Jikansha",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216623-dG0USIomjJhf.png",
-      "background": "https://images.metahub.space/background/large/tt48283560/img",
+      "background": "https://images.metahub.space/background/medium/tt48283560/img",
       "logo": "https://images.metahub.space/logo/medium/tt48283560/img",
       "description": "Forty-sixth Doraemon movie.",
       "genres": [
