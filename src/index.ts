@@ -37,7 +37,7 @@ async function main() {
                 }
                 promises.push(catalog.writeToFile());
             }
-        } else if (!fs.existsSync("./meta/series/tt22297684.json")) {
+        } else if (!fs.existsSync("./meta/series/tt26737616.json")) {
             for (let year = 2023; year < currentYear; year++) {
                 console.log(`Backfilling meta thumbnails for year ${year} ${titleType}`);
                 const tempCatalog = await Stremio.createCatalogIfNotExists(`${titleType}/archive_anime_seasons/genre=${year}.json`);
