@@ -1,256 +1,184 @@
 {
   "metas": [
     {
-      "id": "tt21209804",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
       "background": "https://images.metahub.space/background/medium/tt21209804/img",
       "logo": "https://images.metahub.space/logo/medium/tt21209804/img",
-      "description": "Into a world of magicians is born Mash, a young boy who lacks magic but is the strongest person around. His existence and destiny will change his world.",
+      "description": "The third season of MASHLE, adapting the Tri-Magic-Athalon Divine Visionary Final Exam Arc.",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Comedy",
+        "Fantasy"
       ],
-      "releaseInfo": "2023–",
-      "runtime": "24 min",
-      "imdbRating": "7.5",
-      "cast": [
-        "Chiaki Kobayashi",
-        "Aleks Le",
-        "Greg Chun"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt28776190",
+      "id": "kitsu:49778",
       "type": "series",
       "name": "Shangri-La Frontier Season 3",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
-      "background": "https://images.metahub.space/background/medium/tt28776190/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28776190/img",
-      "description": "High schooler Rakuro loves beating bad games. But can he discover all the secrets hidden in a best-selling VR game?",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
+      "description": "The third season of Shangri-La Frontier.",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
       ],
-      "releaseInfo": "2023–2026",
-      "runtime": "25 min",
-      "imdbRating": "7.6",
-      "cast": [
-        "Yuma Uchida",
-        "Azumi Waki",
-        "Rina Hidaka"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt37421046",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "The Guy She Was Interested In Wasn't a Guy At All",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-9zsR5NtOP0yJ.jpg",
-      "background": "https://live.metahub.space/background/medium/tt37421046/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37421046/img",
-      "description": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad…",
+      "background": "https://images.metahub.space/background/medium/tt37421046/img",
+      "logo": "https://images.metahub.space/logo/medium/tt37421046/img",
+      "description": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad... (Source: Yen Press)",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
+        "Music",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Mariya Ise",
-        "Akari Kito",
-        "Kenjiro Tsuda"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt17069148",
+      "id": "kitsu:50401",
       "type": "series",
       "name": "SAKAMOTO DAYS Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204363-MtBgHE8uhEpJ.jpg",
-      "background": "https://images.metahub.space/background/medium/tt17069148/img",
-      "logo": "https://images.metahub.space/logo/medium/tt17069148/img",
-      "description": "Taro Sakamoto was once the greatest hitman of all time, but he gave it all up for love. Now, with his past lurking, he'll have to fight like never before.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204363-MtBgHE8uhEpJ.jpg",
+      "description": "The second season of SAKAMOTO DAYS.",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Comedy"
       ],
-      "releaseInfo": "2025–",
-      "runtime": "23 min",
-      "imdbRating": "7.5",
-      "cast": [
-        "Nobunaga Shimazaki",
-        "Tomokazu Sugita",
-        "Matthew Mercer"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt30476502",
+      "id": "kitsu:48322",
       "type": "series",
       "name": "THE ONE PIECE",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
-      "background": "https://live.metahub.space/background/medium/tt30476502/img",
-      "logo": "https://live.metahub.space/logo/medium/tt30476502/img",
-      "description": "Determined to become King of the Pirates, Monkey D. Luffy leads his Straw Hat crew across treacherous seas in search of the legendary One Piece while facing ruthless rivals, powerful enemies, and countless dangers along the way.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
+      "description": "To commemorate the ONE PIECE anime's 25th anniversary: THE ONE PIECE anime by WIT Studio will recreate the story of the original ONE PIECE manga, starting from the East Blue arc. Monkey D. Luffy charts a course for the legendary One Piece, recruiting a ragtag crew as he chases his dream of becoming king of the pirates. (Source: Netflix, edited)",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Adventure"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Mayumi Tanaka"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43691408",
+      "id": "kitsu:47986",
       "type": "series",
       "name": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
-      "background": "https://images.metahub.space/background/medium/tt43691408/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43691408/img",
-      "description": "Lorna was disowned by her family for having the useless skill of collecting information. However, she uses this skill to find new powers and skills and become the strongest witch.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
+      "description": "The second season of Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru.",
       "genres": [
-        "Animation",
-        "Fantasy"
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "24 min",
-      "imdbRating": "7.7",
-      "cast": [
-        "Azusa Tachibana",
-        "Nana Mizuki",
-        "Fairouz Ai"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt37968925",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Sekiro: No Defeat",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/197620-G1ENu89amdst.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt37968925/img",
-      "description": "The time is Sengoku. Japan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro. This is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.",
+      "logo": "https://images.metahub.space/logo/medium/tt37968925/img",
+      "description": "The time is Sengoku. Japan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro. This is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge. (Source: Crunchyroll)",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure",
-        "Animation"
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
       ],
-      "releaseInfo": "2026–",
-      "imdbRating": "8.0",
-      "cast": [
-        "Daisuke Namikawa",
-        "Miyuki Satou",
-        "Kenjiro Tsuda"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt4508902",
+      "id": "kitsu:50419",
       "type": "series",
       "name": "One Punch Man Season 3 Part 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
-      "background": "https://images.metahub.space/background/medium/tt4508902/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4508902/img",
-      "description": "Saitama, a superhero who can defeat any foe with a single punch, battles boredom as he searches for a worthy opponent in a world plagued by monsters.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
+      "description": "The second cour of the third season of One Punch Man.",
       "genres": [
-        "Animation",
         "Action",
-        "Comedy"
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
       ],
-      "releaseInfo": "2015–",
-      "runtime": "24 min",
-      "imdbRating": "8.6",
-      "cast": [
-        "Makoto Furukawa",
-        "Kaito Ishikawa",
-        "Max Mittelman"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt28534254",
+      "id": "kitsu:49221",
       "type": "series",
       "name": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
-      "background": "https://images.metahub.space/background/medium/tt28534254/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28534254/img",
-      "description": "Merchant Kraft Lawrence discovers a wolf deity named Holo sleeping in his cart. She offers to lend her wisdom to boost his profits if he takes her on his travels. Their unlikely partnership begins.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
+      "description": "The second season of Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF.",
       "genres": [
-        "Animation",
         "Adventure",
-        "Drama"
+        "Fantasy",
+        "Romance"
       ],
-      "releaseInfo": "2024–",
-      "runtime": "24 min",
-      "imdbRating": "7.4",
-      "cast": [
-        "Jun Fukuyama",
-        "Ami Koshimizu",
-        "Mai Nakahara"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt39122769",
+      "id": "kitsu:50825",
       "type": "series",
       "name": "MARRIAGETOXIN 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-UNsERPORVGfJ.jpg",
-      "background": "https://images.metahub.space/background/medium/tt39122769/img",
-      "logo": "https://images.metahub.space/logo/medium/tt39122769/img",
-      "description": "A professional assassin and bachelor must seek out a bride in order to continue his family line.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-UNsERPORVGfJ.jpg",
+      "description": "The second season of MARRIAGETOXIN.",
       "genres": [
-        "Animation",
-        "Action"
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "24 min",
-      "imdbRating": "",
-      "cast": [
-        "Shion Wakayama",
-        "Haruki Ishiya",
-        "Mariya Ise"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt48278179",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Kakunaru Ue wa",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202564-gueNtbyEJWfm.jpg",
-      "background": "https://live.metahub.space/background/medium/tt48278179/img",
-      "logo": "https://live.metahub.space/logo/medium/tt48278179/img",
-      "description": "Dweeby high schooler Yūki Uehara has created the perfect romantic comedy heroine—she's bashful, airheaded, and completely chaste. When an editor at Uehara's dream publisher coldly dismisses his manga story as trite and lacking realism, it sends Uehara into a spiral of despair that pushes him into the path of his bubbly, gorgeous classmate, Niina Miyamoto—an aspiring manga artist herself! Having gotten similar feedback on her own manga, Miyamoto proposes she and Uehara engage in a fake relationship, since neither of them have any romantic experience. But Miyamoto is far from the perfect heroine Uehara's concocted, and he certainly isn't the cocky hero from her story either. Can their wacky relationship turn their manga dreams into reality, or will it lead to even more comic disasters?",
+      "background": "https://images.metahub.space/background/medium/tt48278179/img",
+      "logo": "https://images.metahub.space/logo/medium/tt48278179/img",
+      "description": "Opposites attract in this hysterical rom-com about two high school manga artists who can’t catch a break! Dweeby high schooler Uehara Yuuki has created the perfect romantic comedy heroine—she’s bashful, airheaded, and completely chaste. When an editor at Uehara’s dream publisher coldly dismisses his manga story as trite and lacking realism, it sends Uehara into a spiral of despair that pushes him into the path of his bubbly, gorgeous classmate, Miyamoto Niina—an aspiring manga artist herself! Having gotten similar feedback on her own manga, Miyamoto proposes she and Uehara engage in a fake relationship, since neither of them have any romantic experience. But Miyamoto is far from the perfect heroine Uehara’s concocted, and he certainly isn’t the cocky hero from her story either. Can their wacky relationship turn their manga dreams into reality, or will it lead to even more comic disasters? (Source: Seven Seas Entertainment)",
       "genres": [
-        "Animation",
-        "Comedy"
+        "Comedy",
+        "Ecchi",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Sayumi Suzushiro",
-        "Ayumu Murase",
-        "Hina Youmiya"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43691472",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Jirai nan desu ka? Chihara-san",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204579-2MZs9F70Fp2M.png",
-      "background": "https://live.metahub.space/background/medium/tt43691472/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43691472/img",
-      "description": "It's the start of a new semester, and high school junior Kuroki finds himself seated beside the girl everyone whispers about: Mai Chihara. With her gothic fashion, jet-black hair, and intense stare, Chihara is said to be a “landmine” girl or jirai-kei, the hyper-feminine, dark aesthetic often associated with yandere tendencies and unstable personalities. But when Kuroki accidentally draws Chihara's attention, he discovers she isn't nearly as unstable as people claim. Beneath the intimidating aura is a surprisingly sweet girl… if a little weird.\n\nHesitantly, Kuroki begins to learn more about Chihara and her strange quirks. Is there more to her than her volatile reputation? Or is all the dark clothing just a red flag in disguise?",
+      "background": "https://images.metahub.space/background/medium/tt43691472/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43691472/img",
+      "description": "The girl sitting next to me at the start of the new semester is the rumored \"landmine\" girl… but… is Chihara-san really the \"landmine\" that everyone says she is? (Source: Ganma!, translated)",
       "genres": [
-        "Animation",
-        "Comedy"
+        "Comedy",
+        "Romance",
+        "Slice of Life"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Sayumi Suzushiro",
-        "Kazuki Ura",
-        "Maaya Uchida"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt50061402",
+      "id": "tt50061402",
       "type": "series",
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
@@ -265,24 +193,18 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt41293157",
+      "id": "kitsu:51076",
       "type": "series",
       "name": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
-      "background": "https://images.metahub.space/background/medium/tt41293157/img",
-      "logo": "https://images.metahub.space/logo/medium/tt41293157/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
       "description": "The second cour of Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den. Through the actions of Reirin and Keigetsu, the series of disturbances caused by a curse in the inner court have settled down. Through their swap, Reirin and Keigetsu learned of each other’s character, and a friendship was budding between the two of them. Seasons pass, and we are now at early autumn. The location of the ritual where the Crown Prince and the Maidens wish for a bountiful harvest (the Harvest Festival) has been set within the southern lands ruled by the Shu clan. With no consort as guardian, Keigetsu arduously continues with preparations despite feeling the pressure as the host of the Harvest Festival. Meanwhile, Reirin is wholeheartedly supporting Keigetsu while being thrilled about her first royal outing. However, right upon arrival, an unforeseen accident occurs and the ritual is interrupted. An agitated Keigetsu’s spell runs out of control, and she once again swaps bodies with Reirin. On top of that, among all the confusion, the post-swap Reirin is abducted...!? Reirin’s two overprotective brothers Kou Keikou and Kou Keishou get involved and the situation heads in an unexpected direction. Who is the new mastermind who is sneaking up in order to frame Keigetsu...? The gratifying tale of switched fates brought to you by two girls who are polar opposites—the curtain rises on the second act, \"The First Royal Outing\" Arc! (Source: Official Site)",
       "genres": [
-        "Animation"
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "24 min",
-      "imdbRating": "",
-      "cast": [
-        "Manaka Iwami",
-        "Makoto Furukawa",
-        "Yûichirô Umehara"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:51025",
@@ -312,44 +234,36 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt38040644",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Hirayasumi",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196333-EmXZBmnr8clg.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt38040644/img",
-      "description": "Hiroto Ikuta, age 29, part-time worker. He has no steady job, no girlfriend, and none of the anxiety about the future that most people have. He is an easygoing free spirit. Simply because of his good nature, Hanae Wada, an elderly neighbor he befriends, gives him her bungalow free of charge. Set in Asagaya, Koenji, and other neighborhoods in Tokyo's Suginami Ward, this gently illuminating story follows changing seasons and unchanging days—a moratorium in a gifted bungalow. Would you like to take a hirayasumi too?",
+      "logo": "https://images.metahub.space/logo/medium/tt38040644/img",
+      "description": "With a carefree outlook on life, Hiroto knows better than anyone that slowing down is sometimes the best way to move forward. At 29 years old, carefree Hiroto Ikuta doesn’t have a girlfriend, a full-time job, or a plan for the future—and he couldn’t be happier. Hiroto’s breezy attitude isn’t easy for everyone to understand, though. In a world filled with anxiety, confusion, and grief, Hiroto and the people who surround him are all just doing their best to figure out this thing called life. After developing an unlikely friendship with the grouchy old granny who lives in his neighborhood, Hiroto suddenly finds himself inheriting not just her house, but some rather difficult emotions as well. His 18-year-old cousin Natsumi moves in with him, but as a struggling art student, she has her own troubles to deal with and may just put Hiroto’s easygoing lifestyle to the test. (Source: VIZ Media)",
       "genres": [
-        "Animation",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Slice of Life"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Yuma Uchida",
-        "Mayu Takahashi",
-        "Rikako Aikawa"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43691490",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Himekishi-sama no Himo",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
-      "background": "https://live.metahub.space/background/medium/tt43691490/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43691490/img",
-      "description": "The Dungeon City is a wicked place filled with crime, debauchery, and death. Its one shining light is Arwin, the beautiful Crimson Princess Knight. She and her brave party of adventurers descend into the dungeon at the city's center, seeking a legendary treasure with the power to rebuild the princess's fallen kingdom. Many yearn to be by her side, but that spot is already taken by Matthew, a man despised by all in town as a cowardly weakling. Everyone thinks he is scum who just spends her hard-earned money on booze, women, and gambling. No one in the city—not even the princess knight— knows what Matthew is truly capable of.",
+      "background": "https://images.metahub.space/background/medium/tt43691490/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43691490/img",
+      "description": "Matthew is just another parasite in the chaotic dungeon city of Gray Neighbor. People say he's a lazy weakling who gambles and drinks away all the money he gets from his keeper, princess knight Arwin. But the truth is, no one in this town knows what he's really like—a ruthless protector who works in the shadows and will do whatever it takes for the sake of his mistress. (Source: Yen Press)",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Junichi Suwabe",
-        "Mikako Komatsu",
-        "Saori Onishi"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:50584",
@@ -369,26 +283,19 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt48271213",
+      "id": "kitsu:50693",
       "type": "series",
       "name": "Bless",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
-      "background": "https://live.metahub.space/background/medium/tt48271213/img",
-      "logo": "https://live.metahub.space/logo/medium/tt48271213/img",
-      "description": "At a young age, Aia Utagawa was scouted as a model, but his real ambition is to become a makeup artist. One day, he meets Jun, a quiet classmate who hunches because she's ashamed of her face, covered in freckles. He convinces her to enter a school runway fashion contest together—with him doing her makeup. They make an incredible team, with Jun discovering a confidence she never knew she could show and Aia finally learning that, while it may be tough to open yourself up to failing at the one thing you care about, the difficulties can be worth facing.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+      "description": "They said Aia was destined to be a model, and Jun was bullied for her freckles. Together, they will take back the power to define themselves in an inspirational fashion manga that asks cutting questions about what it really means to be beautiful—and what it takes to overcome an arbitrary system that seems to respect talent over hard work. (Source: Kodansha USA)",
       "genres": [
-        "Animation",
-        "Drama"
+        "Slice of Life"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Tomohiro Ono",
-        "Chiyuki Miura",
-        "Nobuhiko Okamoto"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt38797595",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Akane-banashi Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
@@ -396,174 +303,124 @@
       "logo": "https://images.metahub.space/logo/medium/tt38797595/img",
       "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
       "genres": [
-        "Animation"
+        "Drama"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "25 min",
-      "imdbRating": "",
-      "cast": [
-        "Chiaki Kobayashi",
-        "Akio Ôtsuka",
-        "Nobunaga Shimazaki"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt37038572",
+      "id": "kitsu:49923",
       "type": "series",
       "name": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-Hgd9AMxsOyPa.jpg",
-      "background": "https://live.metahub.space/background/medium/tt37038572/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37038572/img",
-      "description": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it!",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-Hgd9AMxsOyPa.jpg",
+      "description": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it! (Source: Kodansha USA)",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Kazuki Ura",
-        "Yui Ishikawa",
-        "Hika Tsukishiro"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43636746",
+      "id": "kitsu:50449",
       "type": "series",
       "name": "Historié",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-oasZ91IQMhMN.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205130-BDtd2yGv1a7O.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt43636746/img",
-      "description": "A historical epic set in ancient times, Historie tells the story of Eumenes, a young man with quick wits and a vast destiny to fulfill. In time, he'll become a famed army commander and personal secretary to Alexander the Great—but the road to this glory is fraught with danger…",
+      "description": "After shocking the world with Parasyte, Hitoshi Iwaaki is back with a series he's been aching to tackle since even before his pro manga debut! A historical epic set in ancient times, Historie tells the story of Eumenes, a young man with quick wits and a vast destiny to fulfill. In time, he'll become a famed army commander and personal secretary to Alexander the Great—but the road to this glory is fraught with danger… \" (Source: K Manga)",
       "genres": [
-        "Animation",
-        "Action & Adventure"
+        "Adventure",
+        "Drama",
+        "Psychological"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Nobunaga Shimazaki",
-        "Ryota Suzuki",
-        "Kazuya Ichijo"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43577911",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Bride of the Barrier Master",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-EZYu0cg8NADa.jpg",
-      "background": "https://live.metahub.space/background/medium/tt43577911/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43577911/img",
-      "description": "Longing for a peaceful life, Hana hides her newly awakened powers. But will a contract marriage with the head of the main family blow her cover? Who is Saku Ichinomiya, and why does he want her as his bride?",
+      "background": "https://images.metahub.space/background/medium/tt43577911/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43577911/img",
+      "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
       "genres": [
-        "Animation",
         "Drama",
-        "Sci-Fi & Fantasy"
+        "Fantasy",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Akari Kito",
-        "Kikunosuke Toya",
-        "Kanon Takao"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt50591156",
+      "id": "kitsu:51168",
       "type": "series",
       "name": "Spirit Circle",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-      "background": "https://live.metahub.space/background/medium/tt50591156/img",
-      "logo": "https://live.metahub.space/logo/medium/tt50591156/img",
-      "description": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+      "description": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class. Fuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him. Kouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
       "genres": [
-        "Animation",
-        "Drama",
+        "Action",
         "Comedy",
-        "Sci-Fi & Fantasy"
+        "Romance",
+        "Sci-Fi",
+        "Supernatural"
       ],
-      "releaseInfo": "2027",
-      "cast": [
-        "Kazuki Ura",
-        "Anna Nagase",
-        "Eri Yukimura"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43691466",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Isshiki-san wa Koi wo Shiritai.",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
-      "background": "https://live.metahub.space/background/medium/tt43691466/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43691466/img",
-      "description": "Inspector Rinna, who is respected by everyone as a hard-working and serious policewoman, seems to be having trouble with her work lately. The reason for this is because she loses focus. It only happens when Meishi, the detective she works with, is around... So, she makes a choice...?",
+      "background": "https://images.metahub.space/background/medium/tt43691466/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43691466/img",
+      "description": "The straitlaced and serious police inspector Isshiki has earned the respect of everyone around her, but lately, she hasn’t quite been herself at work. Whenever her coworker Rokutanda is around, she gets flustered and slips up! Having no experience with such complicated feelings, Isshiki decides to enter a pseudo-relationship with Rokutanda and figure out what this love thing is all about! (Source: Yen Press)",
       "genres": [
-        "Animation",
-        "Comedy"
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Mystery",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Riko Akechi",
-        "Shuichiro Umeda",
-        "Haruki Ishiya"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt41278600",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Mairimashita! Iruma-kun: if Episode of Mafia",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
-      "background": "https://images.metahub.space/background/medium/tt41278600/img",
-      "logo": "https://images.metahub.space/logo/medium/tt41278600/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
       "description": "In this brand-new spinoff of the runaway hit series, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we saydemonic mafiosos! (Source: Kodansha USA)",
       "genres": [
-        "Animation",
-        "Romance"
+        "Action",
+        "Comedy"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "25 min",
-      "imdbRating": "",
-      "cast": [
-        "Takehito Koyasu",
-        "Yûto Uemura",
-        "Saori Oonishi"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt43646017",
+      "id": "kitsu:51227",
       "type": "series",
       "name": "MURCIÉLAGO",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-Qw4fKRit5DP3.jpg",
-      "background": "https://live.metahub.space/background/medium/tt43646017/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43646017/img",
-      "description": "Kuroko Koumori, a former death-row inmate is chosen through extraordinary legal measures to serve as a state-sanctioned executioner. By her side is her watchdog and partner, Hinako Tozakura, whose extraordinary driving skills are second to none. As one heinous crime after another lands on their doorstep, the strongest duo takes on the darkness lurking within society.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-Qw4fKRit5DP3.jpg",
+      "description": "Fight evil with evil! Kuroko Koumori, a former death-row inmate chosen through extraordinary legal measures to serve as a state-sanctioned executioner. By her side is her watchdog and partner, Hinako Tozakura, whose extraordinary driving skills are second to none. As one heinous crime after another lands on their doorstep, the strongest duo takes on the darkness lurking within society. A wildly unconventional, addictively insane, and dangerously intoxicating buddy action series is set in motion.. (Source: HIDIVE)",
       "genres": [
-        "Animation",
-        "Action & Adventure"
+        "Action",
+        "Comedy",
+        "Supernatural"
       ],
-      "releaseInfo": "2027",
-      "cast": [
-        "Hitomi Ueda",
-        "Minori Suzuki",
-        "Sumire Uesaka"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt50018454",
+      "id": "kitsu:49753",
       "type": "series",
       "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-m3EHJ33Y8jgT.png",
-      "background": "https://live.metahub.space/background/medium/tt50018454/img",
-      "logo": "https://live.metahub.space/logo/medium/tt50018454/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-m3EHJ33Y8jgT.png",
       "description": "Sequel series to BanG Dream! It's MyGO!!!!! and BanG Dream! Ave Mujica.",
       "genres": [
-        "Animation",
-        "Drama"
+        "Music"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Hina Youmiya",
-        "Rin Tateishi",
-        "Hina Aoki"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:51223",
@@ -579,29 +436,23 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt28329410",
+      "id": "kitsu:50654",
       "type": "series",
       "name": "The Fable 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
-      "background": "https://images.metahub.space/background/medium/tt28329410/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28329410/img",
-      "description": "Trained as a ruthless assassin since childhood, a mob hitman is ordered to become a normal law-abiding citizen.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
+      "description": "The second season of The Fable.",
       "genres": [
-        "Animation",
         "Action",
-        "Comedy"
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Thriller"
       ],
-      "releaseInfo": "2024–2027",
-      "runtime": "24 min",
-      "imdbRating": "7.7",
-      "cast": [
-        "Kazuyuki Okitsu",
-        "Miya Kodama",
-        "Miyuki Sawashiro"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50355",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
@@ -615,11 +466,12 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50754",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Dengeki Daisy",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
+      "background": "https://images.metahub.space/background/medium/tt48272557/img",
+      "logo": "https://images.metahub.space/logo/medium/tt48272557/img",
       "description": "\"No matter what happens, I will protect you.\" Teru Kurebayashi, a high school student, starts to receive emails on the cell phone she received from her late brother Souichirou, her only relative. The emails, sent by a mysterious figure named \"Daisy,\" become her sole support in life following Souichirou's passing. One day, after accidentally breaking a window at school, Teru ends up working for Tasuku Kurosaki, the school custodian. Kurosaki is sharp-tongued and works her to the bone, but for some reason, he kindly looks out for Teru. And after meeting Kurosaki, Teru's fate starts to change drastically... (Source: Dengeki Daisy Official Site)",
       "genres": [
         "Comedy",
@@ -629,7 +481,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50855",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
@@ -642,28 +494,22 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt43691488",
+      "id": "kitsu:51236",
       "type": "series",
       "name": "Sudachi no Maoujou",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
-      "background": "https://live.metahub.space/background/medium/tt43691488/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43691488/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
       "description": "After the hero defeated the demon lord, the world is finally at peace... leaving the young Villager of Beginnerville in a bind! Without a demon lord to defeat, people have no need for potions and items...leaving Villager's item shop, The Nest, empty and lifeless. At this rate, Villager might have to close The Nest...! But then suddenly a mysterious girl appears and everything changes... (Source: K MANGA)",
       "genres": [
-        "Animation",
+        "Action",
+        "Adventure",
         "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Fantasy"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Reiji Kawashima",
-        "Rumi Okubo",
-        "Yohei Azakami"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt47597385",
+      "id": "tt47597385",
       "type": "series",
       "name": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
@@ -678,23 +524,21 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt45120312",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Giant Ojosama",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187303-6lRTHqeEueUO.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt45120312/img",
-      "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world's largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc!",
+      "logo": "https://images.metahub.space/logo/medium/tt45120312/img",
+      "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc! (Source: HIDIVE)",
       "genres": [
-        "Animation",
-        "Comedy"
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Sci-Fi"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Yu Serizawa",
-        "Junya Enoki",
-        "Risa Imayanagi"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:51220",
@@ -712,7 +556,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:51215",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
@@ -729,49 +573,33 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt43691459",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Kaze wo Tsugumono",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198728-1l9S59E7b5QI.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt43691459/img",
-      "description": "The story takes place in the Bakumatsu era in Kyoto. A solider who has lost his memories is aided by the famous Shinsengumi member Sōji Okita. Sōji Okita names this man \"Junsuke Tachikawa.\" Junsuke's life begins anew amidst the Mibu soldiers.",
+      "logo": "https://images.metahub.space/logo/medium/tt43691459/img",
+      "description": "During the Bakumatsu era in the city of Kyoto, a soldier, his memories lost, is aided by Soji Okita, assistant officer of the Mibu Roshigumi. \"Your name is Jinsuke Tachikawa.\" Jinsuke's life begins anew living among the Mibu soldiers. Portraying the fleeting youth of these young people who lived in turbulent times, this original anime will bring their stories to life with sharp detail and a fresh perspective. (Source: Aniplex Online Fest 2025)",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "War & Politics"
+        "Action"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Daisuke Sakuma",
-        "Yuki Kaji",
-        "Aoi Yuki"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt28306749",
+      "id": "kitsu:51206",
       "type": "series",
       "name": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-WOXxDA9Wwey5.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202282-LY333a7emvcx.jpg",
-      "logo": "https://images.metahub.space/logo/medium/tt28306749/img",
-      "description": "Lost in a dark fairy tale realm, Yu enrolls at a magical academy where ghosts roam freely and students battle for supremacy in an upcoming supernatural competition.",
+      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION.",
       "genres": [
-        "Animation",
-        "Action",
-        "Adventure"
+        "Adventure",
+        "Fantasy"
       ],
-      "releaseInfo": "2025–",
-      "runtime": "27 min",
-      "imdbRating": "5.9",
-      "cast": [
-        "Natsuki Hanae",
-        "Seiichiro Yamashita",
-        "Chiaki Kobayashi"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:51205",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
@@ -786,43 +614,32 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt42027051",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Matsurika Kanriden",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-gMBbisGLCZxa.png",
-      "background": "https://live.metahub.space/background/medium/tt42027051/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42027051/img",
-      "description": "Matsurika, a lady-in-waiting in the imperial palace, has a special talent—an excellent memory. One day, she is asked to act as a practice partner for a nobleman's arranged meeting, only to discover that her partner is none other than Emperor Hakuyou himself, who wished to try a matchmaking meeting. Impressed by her skill, the emperor unexpectedly tells her to \"go pass the imperial examination first.\" Thus begins the tale of a girl singled out by the emperor in this Chinese-style Cinderella story.",
+      "background": "https://images.metahub.space/background/medium/tt42027051/img",
+      "logo": "https://images.metahub.space/logo/medium/tt42027051/img",
+      "description": "Matsurika, a female officer in the Inner Palace, had a little special skill, and that was \"a better memory\" than others. One day, she accepted a request to become a practice partner for a marriage meeting of a certain son of a distinguished family. However, the one who appeared was the Emperor, Hakuyou, who wanted to try having a marriage meeting?! And interested in Matsurika's special skill, Hakuyou even said, \"For now, go and pass the civil exam\"...?! A Chinese-style Cinderella story between an emperor and a girl! (Source: Kadokawa, translated)",
       "genres": [
-        "Animation",
-        "Drama"
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Rie Takahashi",
-        "Nobunaga Shimazaki",
-        "Shou Komura"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt41278620",
+      "id": "kitsu:51071",
       "type": "series",
       "name": "Neko to Ryuu 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
-      "background": "https://images.metahub.space/background/medium/tt41278620/img",
-      "logo": "https://images.metahub.space/logo/medium/tt41278620/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
       "description": "The second season of Neko to Ryuu.",
       "genres": [
-        "Animation"
+        "Adventure",
+        "Fantasy"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "24 min",
-      "imdbRating": "",
-      "cast": [
-        "Takehito Koyasu",
-        "Atsumi Tanezaki",
-        "Jun&apos;ya Enoki"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:50605",
@@ -839,29 +656,20 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt37532599",
+      "id": "kitsu:50191",
       "type": "series",
       "name": "Shin Samurai-den YAIBA 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199337-YqUdWf4XUYyg.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt37532599/img",
-      "description": "The Demon World once plunged the Human World into terror. With the seal broken and hordes of Demon Soldiers launching an invasion, five young warriors rushed to humanity's rescue. They were called the Samurai Troopers, and now their battle begins anew!",
+      "description": "The second season of Shin Samurai-den YAIBA.",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Action",
+        "Adventure"
       ],
-      "releaseInfo": "2026–2026",
-      "runtime": "24 min",
-      "imdbRating": "5.8",
-      "cast": [
-        "Hiiro Ishibashi",
-        "Junya Enoki",
-        "Ayumu Murase"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:51201",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
@@ -888,7 +696,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50682",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Arafou Kenja no Isekai Seikatsu Nikki",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
@@ -902,23 +710,18 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt48268779",
+      "id": "kitsu:51231",
       "type": "series",
       "name": "Pen to Wappa to Jijitsukon",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
-      "background": "https://live.metahub.space/background/medium/tt48268779/img",
-      "logo": "https://live.metahub.space/logo/medium/tt48268779/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
       "description": "Forty-year-old detective Eiji Kirisame has found maybe the strangest witness of his life: a silent high school girl named Tsugumi Kuchinashi who was at the scene of the crime. Her statements mostly consist of shoddy doodles on a drawing pad, but Eiji is no stranger to piecing together the truth from limited evidence. He'll take every page seriously if it might help solve the case. But why does the last page say... \"Will you marry me?! \" (Source: Yen Press)",
       "genres": [
-        "Animation",
-        "Drama"
+        "Comedy",
+        "Mystery",
+        "Romance"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Tomoaki Maeno",
-        "Inori Minase",
-        "Yusuke Kobayashi"
-      ]
+      "releaseInfo": "2027"
     }
   ]
 }

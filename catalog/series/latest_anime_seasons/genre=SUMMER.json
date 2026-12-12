@@ -20,24 +20,19 @@
       "type": "series",
       "name": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220622-hndO4F9uiIRV.jpg",
-      "background": "https://images.metahub.space/background/medium/tt38268282/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38268282/img",
-      "description": "A paraplegic ex-jockey joins forces with an outlaw to compete in the first cross-continental horse race across North America in the 1800s.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220622-hndO4F9uiIRV.jpg",
+      "description": "In the 4th STAGE, as they race toward Kansas City, Johnny Joestar and Gyro Zeppeli come face to face with a mysterious man who tells them, \"If you kill me, you can leave this place\"... Who is this man, and can they escape? (Source: Netflix Anime, edited)",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Supernatural"
       ],
-      "releaseInfo": "2026–",
-      "imdbRating": "",
-      "cast": [
-        "Damien C. Haas",
-        "Kaiji Tang",
-        "Daman Mills"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt53333134",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Otome Game no Heroine de Saikyou Survival",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186057-ZgfJFfmaqBpt.jpg",
@@ -64,7 +59,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt52991603",
+      "id": "tt52991603",
       "type": "series",
       "name": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220558-j1SrlolWqhQD.jpg",

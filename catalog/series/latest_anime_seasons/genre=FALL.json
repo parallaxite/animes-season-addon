@@ -1,51 +1,37 @@
 {
   "metas": [
     {
-      "id": "tt22248376",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Sousou no Frieren 3rd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209939-g2Njkml1rheG.jpg",
       "background": "https://images.metahub.space/background/medium/tt22248376/img",
       "logo": "https://images.metahub.space/logo/medium/tt22248376/img",
-      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people arou...",
+      "description": "The third season of Sousou no Frieren.",
       "genres": [
-        "Animation",
         "Adventure",
-        "Comedy"
+        "Drama",
+        "Fantasy"
       ],
-      "releaseInfo": "2023–",
-      "runtime": "25 min",
-      "imdbRating": "8.9",
-      "cast": [
-        "Atsumi Tanezaki",
-        "Kana Ichinose",
-        "Mallorie Rodak"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "tt21621494",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Delicious in Dungeon Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178031-XNWYP6Qf18bB.png",
       "background": "https://images.metahub.space/background/medium/tt21621494/img",
       "logo": "https://images.metahub.space/logo/medium/tt21621494/img",
-      "description": "Can sisters be reincarnated from dragon meat? Laios and his friends Marcille and Chilchuck delve into an endless dungeon in search of his fallen sister, fighting monsters, starvation, and corruption.",
+      "description": "The second season of Dungeon Meshi.",
       "genres": [
-        "Animation",
         "Adventure",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
-      "releaseInfo": "2024–",
-      "runtime": "26 min",
-      "imdbRating": "8.1",
-      "cast": [
-        "Kentarô Kumagai",
-        "Sayaka Senbongi",
-        "Asuna Tomari"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt53070405",
+      "id": "tt53070405",
       "type": "series",
       "name": "Esper Mami (2027)",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220559-1kBYUPG0uDhm.jpg",

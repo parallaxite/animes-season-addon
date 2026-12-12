@@ -5,8 +5,7 @@
   "description": "A catalog addon for the latest anime seasons",
   "logo": "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
   "resources": [
-    "catalog",
-    "meta"
+    "catalog"
   ],
   "types": [
     "movie",
@@ -139,6 +138,7 @@
     }
   ],
   "idPrefixes": [
+    "tmdb:",
     "tt",
     "kitsu"
   ],

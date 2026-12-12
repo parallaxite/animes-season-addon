@@ -1,24 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt42171190",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Kagurabachi",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211496-zBucCHCPFFgy.png",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-UkDSO0ZXnGHu.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt42171190/img",
-      "description": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
+      "logo": "https://images.metahub.space/logo/medium/tt42171190/img",
+      "description": "Young Chihiro spends his days training under his famous swordsmith father. One day he hopes to become a great sword-maker himself. The goofy father and the serious son--they thought these days would last forever. But suddenly, tragedy strikes. A dark day soaked in blood. Chihiro and his blade now live only for revenge. (Source: MANGA Plus)",
       "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Sci-Fi & Fantasy"
+        "Action",
+        "Drama",
+        "Fantasy"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Taihi Kimura",
-        "Tomokazu Seki",
-        "Katsuyuki Konishi"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:49424",
@@ -35,26 +30,18 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt26743760",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Kusuriya no Hitorigoto 3rd Season Part 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200927-IXFYyIb728bM.png",
       "background": "https://images.metahub.space/background/medium/tt26743760/img",
       "logo": "https://images.metahub.space/logo/medium/tt26743760/img",
-      "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.",
+      "description": "The second cour of the third season of Kusuriya no Hitorigoto.",
       "genres": [
-        "Animation",
         "Drama",
-        "History"
+        "Mystery"
       ],
-      "releaseInfo": "2023–",
-      "runtime": "24 min",
-      "imdbRating": "8.6",
-      "cast": [
-        "Aoi Yûki",
-        "Emi Lo",
-        "Takeo Otsuka"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:49409",
@@ -89,29 +76,24 @@
       "type": "series",
       "name": "Berserk of Gluttony Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211495-7y66zYmcVgc9.jpg",
-      "background": "https://images.metahub.space/background/medium/tt0318871/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0318871/img",
-      "description": "Guts, a wandering mercenary, joins the Band of the Hawk after being defeated in a duel by Griffith, the group's leader and founder. Together, they dominate every battle, but something menacing lurks in the shadows.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211495-7y66zYmcVgc9.jpg",
+      "description": "The second season of Boushoku no Berserk. The Gluttony skill. In a world where magical skills shape your destiny, Fate has awakened the unparalleled power of Gluttony—the ability to devour the skills and stats of anyone he kills. After surviving countless deadly battles alongside Greed, his black sword and trusted companion, Fate finally returns to the royal capital. Once one of the have-nots, shunned and looked down upon, Fate has never forgotten what it was like to live at the very bottom. Now, he takes a new step forward as a Holy Knight. But an even greater battle awaits him—one that will lead him closer to the truth behind their world. Now, Fate’s destiny begins to move once more. (Source: Crunchyroll)",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
-      "releaseInfo": "1997–1998",
-      "runtime": "2 min",
-      "imdbRating": "8.8",
-      "cast": [
-        "Marc Diraison",
-        "Nobutoshi Canna",
-        "Carrie Keranen"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50220",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Youchien WARS",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg",
+      "background": "https://images.metahub.space/background/medium/tt42656759/img",
+      "logo": "https://images.metahub.space/logo/medium/tt42656759/img",
       "description": "Welcome to Kindergarten Noir, an exclusive school catering to children of the global elite. Rita, one of the teachers, has been on the hunt for a boyfriend but has had absolutely zero luck so far. One day, an assassin comes after one of the children...and he’s totally dreamy?! Dive into this action-packed rom-com as it unfolds inside the world’s “safest” kindergarten! (Source: MANGA PLUS)",
       "genres": [
         "Action",
@@ -135,7 +117,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50681",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Megane, Tokidoki, Yankee-kun",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211304-PItzmt5h2yMC.jpg",
@@ -149,7 +131,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt52456269",
+      "id": "tt52456269",
       "type": "series",
       "name": "Kusunoki-san wa Koukou Debut ni Shippaishiteiru",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214368-w9xdosmlcsV7.jpg",
@@ -162,26 +144,19 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt49563023",
+      "id": "kitsu:50808",
       "type": "series",
       "name": "LONA",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213655-DVYMaIH4YtEV.jpg",
-      "background": "https://live.metahub.space/background/medium/tt49563023/img",
-      "logo": "https://live.metahub.space/logo/medium/tt49563023/img",
-      "description": "A broken world in the not-so distant future. Humanity is facing a new incident. The government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213655-DVYMaIH4YtEV.jpg",
+      "description": "A broken world in the not-so distant future. Humanity is facing a new incident. \"We’re being attacked by humans who should be dead.\" The government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead. What do people think of, and what do they leave behind before they die? Countless memories engraved in the neural circuits. What did they see in those deep depths? (Source: LONA Official Site)",
       "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi"
       ],
-      "releaseInfo": "2027",
-      "cast": [
-        "Minako Kotobuki",
-        "Anna Nagase",
-        "Fuka Izumi"
-      ]
+      "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50664",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Majo to Youhei",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210945-uVcWtO8UYiOv.jpg",
@@ -194,24 +169,17 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt42666979",
+      "id": "kitsu:40633",
       "type": "series",
       "name": "Biblia Koshodou no Jiken Techou",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98476-humj2ScdtAj3.jpg",
-      "background": "https://live.metahub.space/background/medium/tt42666979/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42666979/img",
-      "description": "Shioriko Shinokawa is the proprietor of Biblia Antiquarian Bookshop, her sidekick Daisuke Goura, her lanky gofer and protector, has trouble reading books; they make him dizzy. Shioriko is demure and introverted, an expert on vintage books, a great storyteller, and of course, a lover of books; she also has amazing powers of logical deduction, and can solve big mysteries from the smallest of clues. The unlikely pair join forces to unravel secrets and hidden meanings to help people looking for answers, and the true answers are never what they expect.",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98476-humj2ScdtAj3.jpg",
+      "description": "Biblia Koshodou no Jiken Techou is a mystery series where Shinokawa Shioriko, a young owner of a bookstore in Kamakura, unravel mysteries of ancient books that are taken there. The story begins with a young man named Daisuke, who grew up practically without reading books due to a \"phobia,\" brings the complete (and autographed) works of Natsume Soseki, Japanese writer of the Meiji era, inherited from his grandmother in the mysterious bookstore. Will the shy and introvert Shioriko solve the mystery of the books?",
       "genres": [
-        "Animation",
-        "Mystery",
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Riko Akechi",
-        "Shunsuke Takeuchi",
-        "Reo Osanai"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:49670",
@@ -256,24 +224,20 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tt37542850",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Fate Rewinder",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195787-Ct3WxeyXouhh.png",
       "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195787-cRFhQhgYa103.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt37542850/img",
-      "description": "The series follows Chrono, a 14-year-old boy who is a member of the Space-Time Police Special Forces Unit called a “Rewinder.” The organization uses its “Retry Eye” to save people who have already died, using future knowledge to repeatedly go back in time to get to a future where the victim is alive and well.",
+      "logo": "https://images.metahub.space/logo/medium/tt37542850/img",
+      "description": "The series follows Chrono, a 14-year-old boy who is a member of the Space-Time Police Special Forces Unit called the “Rewinders”. The organization uses its “Retry Eye” to save people who have already died, using future knowledge to repeatedly go back in time to get to a future where the victim is alive and well. (Source: Crunchyroll News, edited)",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Action",
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
       ],
-      "releaseInfo": "2027–",
-      "cast": [
-        "Shou Komura",
-        "Koki Uchiyama",
-        "Kohei Amasaki"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:50918",
@@ -289,7 +253,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt48285345",
+      "id": "tt48285345",
       "type": "series",
       "name": "Everyone’s Darling Has a Secret",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217457-6ULbOL7Wg4pU.jpg",
@@ -302,7 +266,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt53193662",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Namida Ame to Serenade",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207692-Zvrn2flEjaTW.jpg",
@@ -321,21 +285,14 @@
       "type": "series",
       "name": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita Part II",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219243-o9iT7Rl7vB4k.png",
-      "background": "https://images.metahub.space/background/medium/tt42727894/img",
-      "logo": "https://images.metahub.space/logo/medium/tt42727894/img",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219243-o9iT7Rl7vB4k.png",
       "description": "The second part of Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita.",
       "genres": [
-        "Animation",
+        "Adventure",
+        "Drama",
         "Fantasy"
       ],
-      "releaseInfo": "2026–",
-      "runtime": "24 min",
-      "imdbRating": "",
-      "cast": [
-        "Mariya Ise",
-        "Sayaka Senbongi",
-        "Tomohiro Ono"
-      ]
+      "releaseInfo": "2027"
     },
     {
       "id": "kitsu:50944",
@@ -351,7 +308,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt49562591",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Shiawase Kanako no Koroshiya Seikatsu",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218439-deyWUlrU5uk4.jpg",
@@ -363,7 +320,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:49849",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Tenkaichi: The Greatest Warrior Under the Rising Sun",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193296-jbZOdDKmrIVO.jpg",
@@ -389,7 +346,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt52456254",
+      "id": "tt52456254",
       "type": "series",
       "name": "Hidan no Aria Corto",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220167-kiefD7qyrIQ1.jpg",
@@ -403,7 +360,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt46066240",
+      "id": "tt46066240",
       "type": "series",
       "name": "Senren＊Banka",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214484-zkK91kcsHSN7.png",
@@ -415,7 +372,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt48883931",
+      "id": "tt48883931",
       "type": "series",
       "name": "Shouzen",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141922-rAUruFupO3Jz.jpg",
@@ -428,7 +385,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt50415205",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Yura Yura Q",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214246-m8CGI76m0Szh.png",
@@ -441,7 +398,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt46661356",
+      "id": "tt46661356",
       "type": "series",
       "name": "Fanren Xiu Xian Zhuan Movie",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195881-H1Jk9i7wc8Ac.png",
@@ -455,7 +412,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt50584471",
+      "id": "tt50584471",
       "type": "series",
       "name": "Kuru Hi mo Neko Me~waku",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220722-k5wYFdaS7oGK.jpg",
@@ -469,7 +426,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt53363713",
+      "id": "tt53363713",
       "type": "series",
       "name": "Sumida Penguin Renai Hakusho",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220877-QrAITW2VrKbo.jpg",
