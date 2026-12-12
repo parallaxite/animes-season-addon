@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "tt33308194",
+    "type": "movie",
+    "name": "Blue Sweater With A Yellow Hole",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219237-D8kW2FjgwLYD.png",
+    "background": "https://live.metahub.space/background/medium/tt33308194/img",
+    "logo": "https://live.metahub.space/logo/medium/tt33308194/img",
+    "description": "Children from occupied Ukraine are sent to a two-week Russian-run summer camp called Friendship. Weeks turn into months away from parents. Reeducation deepens. Those few who eventually make it home draw to process their memories. Their drawings become animations of wonder and revolt, but also traps and seductions of war.",
+    "genres": [
+      "Documentary",
+      "Animation"
+    ],
+    "releaseInfo": "2027",
+    "runtime": "136 min",
+    "cast": [],
+    "behaviorHints": {
+      "defaultVideoId": "tt33308194"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt43691490",
+    "type": "series",
+    "name": "He Is a Kept Man for Princess Knight.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
+    "background": "https://live.metahub.space/background/medium/tt43691490/img",
+    "logo": "https://live.metahub.space/logo/medium/tt43691490/img",
+    "description": "The Dungeon City is a wicked place filled with crime, debauchery, and death. Its one shining light is Arwin, the beautiful Crimson Princess Knight. She and her brave party of adventurers descend into the dungeon at the city's center, seeking a legendary treasure with the power to rebuild the princess's fallen kingdom. Many yearn to be by her side, but that spot is already taken by Matthew, a man despised by all in town as a cowardly weakling. Everyone thinks he is scum who just spends her hard-earned money on booze, women, and gambling. No one in the city—not even the princess knight— knows what Matthew is truly capable of.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027–",
+    "cast": [
+      "Junichi Suwabe",
+      "Mikako Komatsu",
+      "Saori Onishi"
+    ],
+    "videos": [
+      {
+        "id": "tt43691490:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2027-01-03T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt43691490/1/1/w780.jpg",
+        "moviedb_id": 5986442
+      }
+    ]
+  }
+}

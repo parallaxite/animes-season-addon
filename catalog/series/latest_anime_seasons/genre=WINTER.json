@@ -101,7 +101,9 @@
       ],
       "releaseInfo": "2027–",
       "cast": [
-        "Mayumi Tanaka"
+        "Mayumi Tanaka",
+        "Akemi Okamura",
+        "Kazuya Nakai"
       ]
     },
     {
@@ -368,7 +370,7 @@
         "Drama"
       ],
       "releaseInfo": "2026–",
-      "imdbRating": "6.4",
+      "imdbRating": "6.5",
       "cast": [
         "Paramee Thesdaroon",
         "Ross Chen",
@@ -628,15 +630,20 @@
       "type": "series",
       "name": "Dengeki Daisy",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
-      "background": "https://images.metahub.space/background/medium/tt48272557/img",
-      "logo": "https://images.metahub.space/logo/medium/tt48272557/img",
-      "description": "\"No matter what happens, I will protect you.\" Teru Kurebayashi, a high school student, starts to receive emails on the cell phone she received from her late brother Souichirou, her only relative. The emails, sent by a mysterious figure named \"Daisy,\" become her sole support in life following Souichirou's passing. One day, after accidentally breaking a window at school, Teru ends up working for Tasuku Kurosaki, the school custodian. Kurosaki is sharp-tongued and works her to the bone, but for some reason, he kindly looks out for Teru. And after meeting Kurosaki, Teru's fate starts to change drastically... (Source: Dengeki Daisy Official Site)",
+      "background": "https://live.metahub.space/background/medium/tt48272557/img",
+      "logo": "https://live.metahub.space/logo/medium/tt48272557/img",
+      "description": "After orphan Teru Kurebayashi loses her beloved older brother, she finds solace in the messages she exchanges with DAISY, an enigmatic figure who can only be reached through the cell phone her brother left her. Meanwhile, mysterious Tasuku Kurosaki always seems to be around whenever Teru needs help… Could DAISY be a lot closer than Teru thinks?",
       "genres": [
-        "Comedy",
+        "Animation",
         "Drama",
-        "Romance"
+        "Comedy"
       ],
-      "releaseInfo": "2027"
+      "releaseInfo": "2027–",
+      "cast": [
+        "Yoshino Aoyama",
+        "Taku Yashiro",
+        "Tomokazu Sugita"
+      ]
     },
     {
       "id": "tt48281893",
@@ -659,7 +666,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
       "background": "https://live.metahub.space/background/medium/tt43691488/img",
       "logo": "https://live.metahub.space/logo/medium/tt43691488/img",
-      "description": "",
+      "description": "After the hero defeated the demon lord, the world is finally at peace... leaving the young Villager of Beginnerville in a bind! Without a demon lord to defeat, people have no need for potions and items...leaving Villager's item shop, The Nest, empty and lifeless. At this rate, Villager might have to close The Nest...! But then suddenly a mysterious girl appears and everything changes... (Source: K MANGA)",
       "genres": [
         "Animation",
         "Comedy",
@@ -869,7 +876,7 @@
       ],
       "releaseInfo": "2026–2026",
       "runtime": "24 min",
-      "imdbRating": "5.8",
+      "imdbRating": "5.7",
       "cast": [
         "Hiiro Ishibashi",
         "Junya Enoki",
@@ -927,7 +934,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
       "background": "https://live.metahub.space/background/medium/tt48268779/img",
       "logo": "https://live.metahub.space/logo/medium/tt48268779/img",
-      "description": "",
+      "description": "Forty-year-old detective Eiji Kirisame has found maybe the strangest witness of his life: a silent high school girl named Tsugumi Kuchinashi who was at the scene of the crime. Her statements mostly consist of shoddy doodles on a drawing pad, but Eiji is no stranger to piecing together the truth from limited evidence. He'll take every page seriously if it might help solve the case. But why does the last page say... \"Will you marry me?! \" (Source: Yen Press)",
       "genres": [
         "Animation",
         "Drama"

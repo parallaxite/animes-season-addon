@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt42666979",
+    "type": "series",
+    "name": "Antiquarian Bookshop Biblia's Case Files",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98476-humj2ScdtAj3.jpg",
+    "background": "https://live.metahub.space/background/medium/tt42666979/img",
+    "logo": "https://live.metahub.space/logo/medium/tt42666979/img",
+    "description": "Shioriko Shinokawa is the proprietor of Biblia Antiquarian Bookshop, her sidekick Daisuke Goura, her lanky gofer and protector, has trouble reading books; they make him dizzy. Shioriko is demure and introverted, an expert on vintage books, a great storyteller, and of course, a lover of books; she also has amazing powers of logical deduction, and can solve big mysteries from the smallest of clues. The unlikely pair join forces to unravel secrets and hidden meanings to help people looking for answers, and the true answers are never what they expect.",
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Drama"
+    ],
+    "releaseInfo": "2027–",
+    "cast": [
+      "Riko Akechi",
+      "Shunsuke Takeuchi",
+      "Reo Osanai"
+    ],
+    "videos": [
+      {
+        "id": "tt42666979:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "1970-01-01T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt42666979/1/1/w780.jpg",
+        "moviedb_id": 7182600
+      }
+    ]
+  }
+}

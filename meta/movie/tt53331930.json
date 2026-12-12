@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tt53331930",
+    "type": "movie",
+    "name": "Meitantei Conan: Futari no Sherlock",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220599-4VpQYfxUmCSr.jpg",
+    "background": "https://images.metahub.space/background/medium/tt53331930/img",
+    "logo": "https://images.metahub.space/logo/medium/tt53331930/img",
+    "description": "The thirtieth movie of Detective Conan.",
+    "genres": [
+      "Animation",
+      "Mystery"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Kappei Yamaguchi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt53331930"
+    }
+  }
+}

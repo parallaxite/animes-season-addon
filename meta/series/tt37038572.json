@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tt37038572",
+    "type": "series",
+    "name": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-Hgd9AMxsOyPa.jpg",
+    "background": "https://live.metahub.space/background/medium/tt37038572/img",
+    "logo": "https://live.metahub.space/logo/medium/tt37038572/img",
+    "description": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it!",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027–",
+    "cast": [
+      "Kazuki Ura",
+      "Yui Ishikawa",
+      "Hika Tsukishiro"
+    ],
+    "videos": [
+      {
+        "id": "tt37038572:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2027-01-07T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt37038572/1/1/w780.jpg",
+        "moviedb_id": 5732984
+      }
+    ]
+  }
+}

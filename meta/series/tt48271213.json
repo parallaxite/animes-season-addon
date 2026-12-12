@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "tt48271213",
+    "type": "series",
+    "name": "BLESS",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+    "background": "https://live.metahub.space/background/medium/tt48271213/img",
+    "logo": "https://live.metahub.space/logo/medium/tt48271213/img",
+    "description": "At a young age, Aia Utagawa was scouted as a model, but his real ambition is to become a makeup artist. One day, he meets Jun, a quiet classmate who hunches because she's ashamed of her face, covered in freckles. He convinces her to enter a school runway fashion contest together—with him doing her makeup. They make an incredible team, with Jun discovering a confidence she never knew she could show and Aia finally learning that, while it may be tough to open yourself up to failing at the one thing you care about, the difficulties can be worth facing.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2027–",
+    "cast": [
+      "Tomohiro Ono",
+      "Chiyuki Miura",
+      "Nobuhiko Okamoto"
+    ],
+    "videos": [
+      {
+        "id": "tt48271213:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2027-01-08T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt48271213/1/1/w780.jpg",
+        "moviedb_id": 7013086
+      }
+    ]
+  }
+}
