@@ -54,23 +54,26 @@ export class Catalog {
             .trim();
     }
 
+    private async fetchJson(url: string): Promise<any> {
+        try {
+            const res = await (globalThis as any).fetch(url);
+            if (!res || !res.ok) return null;
+            return await res.json();
+        } catch {
+            return null;
+        }
+    }
+
     private async getFribbMap(): Promise<{ [key: number]: any }> {
         if (Catalog.fribbMap) return Catalog.fribbMap;
         const map: { [key: number]: any } = {};
-        try {
-            const res = await (globalThis as any).fetch("https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-full.json");
-            if (res && res.ok) {
-                const list = await res.json();
-                if (Array.isArray(list)) {
-                    for (const item of list) {
-                        if (item && typeof item.anilist_id === "number") {
-                            map[item.anilist_id] = item;
-                        }
-                    }
+        const list = await this.fetchJson("https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-full.json");
+        if (Array.isArray(list)) {
+            for (const item of list) {
+                if (item && typeof item.anilist_id === "number") {
+                    map[item.anilist_id] = item;
                 }
             }
-        } catch (err) {
-            console.warn("Failed to load Fribb anime-lists:", err);
         }
         Catalog.fribbMap = map;
         return map;
@@ -86,33 +89,49 @@ export class Catalog {
         }
 
         const fribbMap = await this.getFribbMap();
+        const stremioType = type === "movie" ? "movie" : "series";
 
         for (const anime of results) {
             const originalName = anime.title.english || anime.title.romaji;
             const mapped = fribbMap[anime.id];
 
-            let id: string | undefined;
-            const imdbId = mapped && mapped.imdb_id && String(mapped.imdb_id).startsWith("tt") ? String(mapped.imdb_id) : undefined;
+            const tmdbCandidate = mapped && mapped.themoviedb_id ? "tmdb:" + mapped.themoviedb_id : undefined;
+            const imdbCandidate = mapped && mapped.imdb_id && String(mapped.imdb_id).startsWith("tt") ? String(mapped.imdb_id) : undefined;
 
-            if (mapped && mapped.themoviedb_id) {
-                id = "tmdb:" + mapped.themoviedb_id;
-            } else if (imdbId) {
-                id = imdbId;
-            } else if (mapped && mapped.kitsu_id) {
+            let id: string | undefined;
+            let tmdbMeta: any = null;
+
+            if (tmdbCandidate) {
+                const tmdbRes = await this.fetchJson("https://94c8cb9f702d-tmdb-addon.baby-beamup.club/meta/" + stremioType + "/" + tmdbCandidate + ".json");
+                if (tmdbRes && tmdbRes.meta && tmdbRes.meta.name) {
+                    id = tmdbCandidate;
+                    tmdbMeta = tmdbRes.meta;
+                }
+            }
+
+            if (!id && imdbCandidate) {
+                id = imdbCandidate;
+            } else if (!id && mapped && mapped.kitsu_id) {
                 id = "kitsu:" + mapped.kitsu_id;
-            } else {
+            } else if (!id) {
                 const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
                 id = (await fromAnilist.resolveImdb()) || (await fromAnilist.resolveKitsu());
             }
 
             if (!id) continue;
 
-            const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium || anime.bannerImage;
-            const background = anime.bannerImage || (imdbId ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : poster);
-            const logo = imdbId ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined;
-            const description = this.cleanDescription(anime.description);
-            const genres = anime.genres || [];
-            const releaseInfo = anime.seasonYear ? String(anime.seasonYear) : undefined;
+            const activeImdb = id.startsWith("tt") ? id : imdbCandidate;
+            const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium || (tmdbMeta && tmdbMeta.poster);
+            const background =
+                (tmdbMeta && tmdbMeta.background) ||
+                anime.bannerImage ||
+                (activeImdb ? "https://images.metahub.space/background/large/" + activeImdb + "/img" : undefined);
+            const logo =
+                (tmdbMeta && tmdbMeta.logo) ||
+                (activeImdb ? "https://images.metahub.space/logo/medium/" + activeImdb + "/img" : undefined);
+            const description = this.cleanDescription(anime.description) || (tmdbMeta && tmdbMeta.description) || "";
+            const genres = (anime.genres && anime.genres.length > 0) ? anime.genres : (tmdbMeta && tmdbMeta.genres) || [];
+            const releaseInfo = anime.seasonYear ? String(anime.seasonYear) : (tmdbMeta && tmdbMeta.releaseInfo);
 
             const catalogMeta: Meta = {
                 id,
@@ -164,6 +183,14 @@ type AbstractManifest = {
     lastUpdatedAt?: Date;
 }
 export class Manifest implements AbstractManifest {
+    bumpPatchVersion() {
+        const parts = this.version.split(".");
+        const major = parts[0] || "1";
+        const minor = parts[1] || "23";
+        const patch = Number.parseInt(parts[2] || "0") + 1;
+        this.version = major + "." + minor + "." + patch;
+    }
+
     async update(today: Date) {
         this.lastUpdatedAt = today;
         this.resources = ["catalog"];
