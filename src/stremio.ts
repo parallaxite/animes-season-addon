@@ -22,16 +22,9 @@ export type Meta = {
     }
 }
 
-type FribbEntry = {
-    anilist_id?: number;
-    themoviedb_id?: number;
-    imdb_id?: string;
-    kitsu_id?: number;
-};
-
 export class Catalog {
     private metas: Meta[] = [];
-    private static fribbMap: Map<number, FribbEntry> | null = null;
+    private static fribbMap: { [key: number]: any } | null = null;
 
     constructor(private pathFile: string) {}
         
@@ -61,27 +54,29 @@ export class Catalog {
             .trim();
     }
 
-    private async getFribbMap(): Promise> {
+    private async getFribbMap(): Promise<{ [key: number]: any }> {
         if (Catalog.fribbMap) return Catalog.fribbMap;
-        const map = new Map<number, FribbEntry>();
+        const map: { [key: number]: any } = {};
         try {
             const res = await (globalThis as any).fetch("https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-full.json");
-            if (res.ok) {
-                const list: FribbEntry[] = await res.json();
-                for (const item of list) {
-                    if (typeof item.anilist_id === "number") {
-                        map.set(item.anilist_id, item);
+            if (res && res.ok) {
+                const list = await res.json();
+                if (Array.isArray(list)) {
+                    for (const item of list) {
+                        if (item && typeof item.anilist_id === "number") {
+                            map[item.anilist_id] = item;
+                        }
                     }
                 }
             }
         } catch (err) {
-            console.warn("Failed to load Fribb anime-lists, falling back to IdResolver:", err);
+            console.warn("Failed to load Fribb anime-lists:", err);
         }
         Catalog.fribbMap = map;
         return map;
     }
 
-    async populate(year:number, season:Season, type:TitleType) {
+    async populate(year: number, season: Season, type: TitleType) {
         const q = query(year, season, Sorting.POPULARITY_DESC, type);
         const anilist = new Anilist();
         const response = await anilist.fetch(q);
@@ -94,17 +89,17 @@ export class Catalog {
 
         for (const anime of results) {
             const originalName = anime.title.english || anime.title.romaji;
-            const mapped = fribbMap.get(anime.id);
+            const mapped = fribbMap[anime.id];
 
             let id: string | undefined;
-            const imdbId = mapped?.imdb_id && mapped.imdb_id.startsWith("tt") ? mapped.imdb_id : undefined;
+            const imdbId = mapped && mapped.imdb_id && String(mapped.imdb_id).startsWith("tt") ? String(mapped.imdb_id) : undefined;
 
-            if (mapped?.themoviedb_id) {
-                id = `tmdb:${mapped.themoviedb_id}`;
+            if (mapped && mapped.themoviedb_id) {
+                id = "tmdb:" + mapped.themoviedb_id;
             } else if (imdbId) {
                 id = imdbId;
-            } else if (mapped?.kitsu_id) {
-                id = `kitsu:${mapped.kitsu_id}`;
+            } else if (mapped && mapped.kitsu_id) {
+                id = "kitsu:" + mapped.kitsu_id;
             } else {
                 const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
                 id = (await fromAnilist.resolveImdb()) || (await fromAnilist.resolveKitsu());
@@ -113,8 +108,8 @@ export class Catalog {
             if (!id) continue;
 
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium || anime.bannerImage;
-            const background = anime.bannerImage || (imdbId ? `https://images.metahub.space/background/medium/${imdbId}/img` : poster);
-            const logo = imdbId ? `https://images.metahub.space/logo/medium/${imdbId}/img` : undefined;
+            const background = anime.bannerImage || (imdbId ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : poster);
+            const logo = imdbId ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined;
             const description = this.cleanDescription(anime.description);
             const genres = anime.genres || [];
             const releaseInfo = anime.seasonYear ? String(anime.seasonYear) : undefined;
