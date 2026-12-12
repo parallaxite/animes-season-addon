@@ -1,33 +1,28 @@
 name: Node.js CI
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: '30 4 * * *'
-  workflow_dispatch:
-
-permissions:
-  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
-    strategy:
-      matrix:
-        node-version: [20.x]
-
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version: 20
       - run: npm ci
+      - run: npm run build
       - run: npm start
-      - name: Commit and push catalog changes
+      - name: Commit updated catalogs
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add manifest.json catalog meta
-          git diff --staged --quiet || git commit -m "Github actions updated anime season data"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git rm -rf --ignore-unmatch meta
+          git add catalog manifest.json
+          git diff --staged --quiet || git commit -m "chore: update anime catalogs with tmdb ids"
           git push
