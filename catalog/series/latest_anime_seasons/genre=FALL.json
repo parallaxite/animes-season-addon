@@ -6,7 +6,21 @@
       "name": "Sousou no Frieren 3rd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209939-g2Njkml1rheG.jpg",
       "background": "https://images.metahub.space/background/medium/tt22248376/img",
-      "description": "Genres: Adventure, Drama, Fantasy\nTags:Travel/Magic/Female Protagonist/Elf/Demons/Medieval/Swordplay/Shounen/Philosophy/Heterosexual/Found Family\nThe third season of <i>Sousou no Frieren</i>."
+      "logo": "https://images.metahub.space/logo/medium/tt22248376/img",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people arou...",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "releaseInfo": "2023–",
+      "runtime": "25 min",
+      "imdbRating": "8.9",
+      "cast": [
+        "Atsumi Tanezaki",
+        "Kana Ichinose",
+        "Mallorie Rodak"
+      ]
     },
     {
       "id": "tt21621494",
@@ -14,7 +28,21 @@
       "name": "Delicious in Dungeon Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178031-XNWYP6Qf18bB.png",
       "background": "https://images.metahub.space/background/medium/tt21621494/img",
-      "description": "Genres: Adventure, Comedy, Fantasy\nTags:Food/Dungeon/Ensemble Cast/Magic/Primarily Adult Cast/Seinen/Medieval/Elf/Male Protagonist/Dragons/Female Protagonist/Chimera\nThe second season of <i>Dungeon Meshi</i>.\n\n"
+      "logo": "https://images.metahub.space/logo/medium/tt21621494/img",
+      "description": "Can sisters be reincarnated from dragon meat? Laios and his friends Marcille and Chilchuck delve into an endless dungeon in search of his fallen sister, fighting monsters, starvation, and corruption.",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "releaseInfo": "2024–",
+      "runtime": "26 min",
+      "imdbRating": "8.1",
+      "cast": [
+        "Kentarô Kumagai",
+        "Sayaka Senbongi",
+        "Asuna Tomari"
+      ]
     },
     {
       "id": "tt53070405",
@@ -22,7 +50,13 @@
       "name": "Esper Mami (2027)",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220559-1kBYUPG0uDhm.jpg",
       "background": "https://images.metahub.space/background/medium/tt53070405/img",
-      "description": "Genres: Comedy, Supernatural\nTags:\nThe story centers on Mami, a junior high schooler whose ordinary life changes when she finds out she can use psychic powers. Curious by nature and quick to lend a hand, she gets pulled into a string of incidents involving people who need help. Her abilities don’t always make problems vanish, though. Still working out what she can do, she leans on Takahata, a gifted classmate who is in on her secret, and her pet Conpoko as she finds her own answers and matures along the way.<br><br>\n(Source: Variety)"
+      "logo": "https://images.metahub.space/logo/medium/tt53070405/img",
+      "description": "The story centers on Mami, a junior high schooler whose ordinary life changes when she finds out she can use psychic powers. Curious by nature and quick to lend a hand, she gets pulled into a string of incidents involving people who need help. Her abilities don’t always make problems vanish, though. Still working out what she can do, she leans on Takahata, a gifted classmate who is in on her secret, and her pet Conpoko as she finds her own answers and matures along the way. (Source: Variety)",
+      "genres": [
+        "Comedy",
+        "Supernatural"
+      ],
+      "releaseInfo": "2027"
     }
   ]
 }
