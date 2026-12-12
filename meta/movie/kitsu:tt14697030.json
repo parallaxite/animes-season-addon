@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "kitsu:tt14697030",
+    "type": "movie",
+    "name": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220953-U9xvlve7YG68.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220953-U9xvlve7YG68.jpg",
+    "description": "Shin-chan and the Kasukabe Defense Force accidentally wander into a magical realm called \"Aho New World,\" where they undergo intense training to become wizards.",
+    "genres": [
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "behaviorHints": {
+      "defaultVideoId": "kitsu:tt14697030"
+    }
+  }
+}
