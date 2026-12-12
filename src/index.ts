@@ -42,6 +42,7 @@ async function main() {
         console.log(`Updating manifest`);
         await manifest.update(effectiveDate);
     } else {
+        manifest.bumpPatchVersion();
         await manifest.writeToFile();
     }
     await Promise.all(promises);
