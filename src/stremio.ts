@@ -17,6 +17,7 @@ export type Meta = {
     runtime?: string;
     imdbRating?: string;
     cast?: string[];
+    videos?: any[];
     behaviorHints?: {
         defaultVideoId: string;
     }
@@ -34,9 +35,6 @@ export class Catalog {
         return this.metas;
     }
 
-    /**
-     * Create a file at path with the contents of metas
-     */
     async writeToFile() {
         await fs.writeFile(this.pathFile, JSON.stringify({metas: this.metas.filter((m) => m?.id?.startsWith("tt") || m?.id?.startsWith("kitsu"))}, null, 2));
     }
@@ -62,10 +60,105 @@ export class Catalog {
         }
     }
 
+    async fetchKitsuEpisodeThumbs(anilistId: number): Promise> {
+        const thumbs = new Map<number, string>();
+        try {
+            const mapRes = await (globalThis as any).fetch(
+                `https://kitsu.io/api/edge/mappings?filter[externalSite]=anilist/anime&filter[externalId]=${anilistId}&include=item`
+            );
+            if (!mapRes.ok) return thumbs;
+            const mapJson = await mapRes.json();
+            const kitsuId = mapJson?.included?.[0]?.id;
+            if (!kitsuId) return thumbs;
+
+            const epRes = await (globalThis as any).fetch(
+                `https://kitsu.io/api/edge/anime/${kitsuId}/episodes?page[limit]=20&sort=number`
+            );
+            if (!epRes.ok) return thumbs;
+            const epJson = await epRes.json();
+            for (const ep of epJson?.data ?? []) {
+                const num = ep?.attributes?.number;
+                const img = ep?.attributes?.thumbnail?.original ?? ep?.attributes?.thumbnail?.large;
+                if (typeof num === "number" && img) {
+                    thumbs.set(num, img);
+                }
+            }
+        } catch {}
+        return thumbs;
+    }
+
+    async fetchJikanEpisodeThumbs(title: string): Promise> {
+        const thumbs = new Map<number, string>();
+        try {
+            const searchRes = await (globalThis as any).fetch(
+                `https://api.jikan.moe/v4/anime?q=${encodeURIComponent(title)}&limit=1`
+            );
+            if (!searchRes.ok) return thumbs;
+            const searchJson = await searchRes.json();
+            const malId = searchJson?.data?.[0]?.mal_id;
+            if (!malId) return thumbs;
+
+            const vidRes = await (globalThis as any).fetch(
+                `https://api.jikan.moe/v4/anime/${malId}/videos/episodes`
+            );
+            if (!vidRes.ok) return thumbs;
+            const vidJson = await vidRes.json();
+            for (const ep of vidJson?.data ?? []) {
+                const num = ep?.mal_id;
+                const img = ep?.images?.jpg?.image_url;
+                if (typeof num === "number" && img) {
+                    thumbs.set(num, img);
+                }
+            }
+        } catch {}
+        return thumbs;
+    }
+
+    detectSeasonNumber(title: string): number | null {
+        const match = title.match(/(?:season|s)\s*(\d+)|(\d+)(?:nd|rd|th)\s*season/i);
+        if (match) {
+            return Number(match[1] ?? match[2]);
+        }
+        return null;
+    }
+
+    async enrichVideos(videos: any[] | undefined, anilistId: number, title: string, fallbackBg: string): Promise<any[] | undefined> {
+        if (!Array.isArray(videos) || videos.length === 0) return videos;
+
+        const missingRegular = videos.filter((v) => v.season > 0 && !v.thumbnail);
+        if (missingRegular.length === 0) return videos;
+
+        let externalThumbs = await this.fetchKitsuEpisodeThumbs(anilistId);
+        if (externalThumbs.size === 0) {
+            externalThumbs = await this.fetchJikanEpisodeThumbs(title);
+        }
+
+        const missingSeasons = Array.from(new Set(missingRegular.map((v) => v.season))).sort((a, b) => a - b);
+        const targetSeason = this.detectSeasonNumber(title) ?? missingSeasons[missingSeasons.length - 1];
+
+        return videos.map((v) => {
+            if (v.thumbnail) return v;
+            const epNum = Number(v.episode ?? v.number);
+            const matchedThumb = v.season === targetSeason ? externalThumbs.get(epNum) : undefined;
+            return {
+                ...v,
+                thumbnail: matchedThumb ?? fallbackBg,
+            };
+        });
+    }
+
+    async saveMetaFile(meta: Meta) {
+        if (!meta?.id || (!meta.id.startsWith("tt") && !meta.id.startsWith("kitsu"))) return;
+        const stremioType = meta.type === "movie" ? "movie" : "series";
+        const metaFilePath = `./meta/${stremioType}/${meta.id}.json`;
+        await fs.mkdir(path.dirname(metaFilePath), { recursive: true });
+        await fs.writeFile(metaFilePath, JSON.stringify({ meta }, null, 2));
+    }
+
     async populate(year:number, season:Season, type:TitleType) {
         const q = query(year, season, Sorting.POPULARITY_DESC, type);
         const anilist = new Anilist();
-        const response = await anilist.fetch(q); // throws AnilistApiError on API failure
+        const response = await anilist.fetch(q);
         const results = response?.data?.Page?.media;
         if (!Array.isArray(results)) {
             throw new Error(
@@ -93,7 +186,7 @@ export class Catalog {
             const imdbRating = cinemeta?.imdbRating;
             const cast = Array.isArray(cinemeta?.cast) ? cinemeta.cast.slice(0, 3) : undefined;
 
-            const meta: Meta = {
+            const catalogMeta: Meta = {
                 id,
                 type,
                 name: originalName,
@@ -109,10 +202,20 @@ export class Catalog {
             };
 
             if (type === "movie") {
-                meta.behaviorHints = { defaultVideoId: id };
+                catalogMeta.behaviorHints = { defaultVideoId: id };
             }
 
-            this.addMeta(meta);
+            this.addMeta(catalogMeta);
+
+            const videos = type === "series"
+                ? await this.enrichVideos(cinemeta?.videos, anime.id, originalName, background)
+                : cinemeta?.videos;
+
+            await this.saveMetaFile({
+                ...catalogMeta,
+                name: cinemeta?.name ?? originalName,
+                videos,
+            });
         }
     }
 }
@@ -148,6 +251,7 @@ type AbstractManifest = {
 export class Manifest implements AbstractManifest {
     async update(today: Date) {
         this.lastUpdatedAt = today;
+        this.resources = ["catalog", "meta"];
         let [major, minor, patch] = this.version.split(".");
         this.version = `${major}.${Number.parseInt(minor)+1}.${patch}`;
         this.years = Manifest.dateToYears(today);
@@ -163,9 +267,6 @@ export class Manifest implements AbstractManifest {
         await this.writeToFile();
     }
 
-    /**
-     * Create a file at path with the contents of metas
-     */
     async writeToFile() {
         await fs.writeFile(this.pathFile, JSON.stringify({
             id: this.id,
@@ -199,6 +300,7 @@ export class Manifest implements AbstractManifest {
         public catalogs: CatalogDescription[],
         public lastUpdatedAt: Date = new Date(1970, 0, 1)
     ){
+        this.resources = ["catalog", "meta"];
         if (catalogs.length == 0) {
             this.catalogs = [];
             this.seasons = Manifest.dateToSeasons(lastUpdatedAt);
@@ -236,7 +338,7 @@ export class Manifest implements AbstractManifest {
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
-            resources: ["catalog"],
+            resources: ["catalog", "meta"],
             types: ["movie","series"],
             catalogs: [],
             idPrefixes: ["tt","kitsu"]
