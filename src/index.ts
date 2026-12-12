@@ -5,7 +5,10 @@ import { Patches } from "./patch";
 
 async function main() {
     const today = new Date();
-    const currentYear = today.getFullYear();
+    const isDecember = today.getMonth() === 11;
+    const currentYear = isDecember ? today.getFullYear() + 1 : today.getFullYear();
+    const effectiveDate = isDecember ? new Date(currentYear, 0, 1) : today;
+
     const manifest = await Stremio.createManifestIfNotExists(".");
     const promises = [];
     const patchCtl = new Patches();
@@ -18,7 +21,7 @@ async function main() {
             await catalog.populate(currentYear, season, titleType);
             patchCtl.applyPatches(catalog, titleType, season);
             promises.push(catalog.writeToFile());
-            if (season === monthToSeason(today.getMonth())) {
+            if (season === monthToSeason(effectiveDate.getMonth())) {
                 catalog.getMetas().forEach(meta => defaultCatalog.addMeta(meta));
                 promises.push(defaultCatalog.writeToFile());
             }
@@ -35,9 +38,9 @@ async function main() {
             }
         }
     }
-    if (currentYear > manifest.getLastUpdate().getFullYear() || manifest.getSeasons()[0] != monthToSeason(today.getMonth())) {
+    if (currentYear > manifest.getLastUpdate().getFullYear() || manifest.getSeasons()[0] != monthToSeason(effectiveDate.getMonth())) {
         console.log(`Updating manifest`);
-        await manifest.update(today);
+        await manifest.update(effectiveDate);
     }
     await Promise.all(promises);
 }
