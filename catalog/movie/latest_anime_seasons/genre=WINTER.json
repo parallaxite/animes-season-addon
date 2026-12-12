@@ -5,6 +5,7 @@
       "type": "movie",
       "name": "Date A Live F Last Date",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+      "background": "https://images.metahub.space/background/medium/tt32496842/img",
       "behaviorHints": {
         "defaultVideoId": "tt32496842"
       },
@@ -15,6 +16,7 @@
       "type": "movie",
       "name": "ghost – end of night",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194213-MZDr0UcflB0Y.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194213-IZb2of7CgJnp.jpg",
       "behaviorHints": {
         "defaultVideoId": "tt37245656"
       },
@@ -25,6 +27,7 @@
       "type": "movie",
       "name": "Medalist Movie",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206298-q8wPQWpcT4WV.png",
+      "background": "https://images.metahub.space/background/medium/tt48284343/img",
       "behaviorHints": {
         "defaultVideoId": "tt48284343"
       },
@@ -35,6 +38,7 @@
       "type": "movie",
       "name": "Mobile Suit Gundam SEED FREEDOM ZERO",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183692-DjWG6dp2JVE6.jpg",
+      "background": "https://images.metahub.space/background/medium/tt34424243/img",
       "behaviorHints": {
         "defaultVideoId": "tt34424243"
       },
@@ -45,6 +49,7 @@
       "type": "movie",
       "name": "Aikatsu Stars!: Hoshiboshi no Progress",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213814-nBNN9ikMHj9Y.png",
+      "background": "https://images.metahub.space/background/medium/tt43649260/img",
       "behaviorHints": {
         "defaultVideoId": "tt43649260"
       },
@@ -55,6 +60,7 @@
       "type": "movie",
       "name": "Pole Princess!!: Croix du Nord",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219237-D8kW2FjgwLYD.png",
+      "background": "https://images.metahub.space/background/medium/tt33308194/img",
       "behaviorHints": {
         "defaultVideoId": "tt33308194"
       },
