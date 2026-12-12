@@ -24,8 +24,6 @@ export type Meta = {
 
 export class Catalog {
     private metas: Meta[] = [];
-    private static fribbMap: { [key: number]: any } | null = null;
-
     constructor(private pathFile: string) {}
         
     addMeta(meta: Meta) {
@@ -40,7 +38,7 @@ export class Catalog {
         await fs.writeFile(
             this.pathFile,
             JSON.stringify({
-                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tmdb:") || m.id.startsWith("tt") || m.id.startsWith("kitsu")))
+                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("kitsu")))
             }, null, 2)
         );
     }
@@ -54,31 +52,6 @@ export class Catalog {
             .trim();
     }
 
-    private async fetchJson(url: string): Promise<any> {
-        try {
-            const res = await (globalThis as any).fetch(url);
-            if (!res || !res.ok) return null;
-            return await res.json();
-        } catch {
-            return null;
-        }
-    }
-
-    private async getFribbMap(): Promise<{ [key: number]: any }> {
-        if (Catalog.fribbMap) return Catalog.fribbMap;
-        const map: { [key: number]: any } = {};
-        const list = await this.fetchJson("https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-full.json");
-        if (Array.isArray(list)) {
-            for (const item of list) {
-                if (item && typeof item.anilist_id === "number") {
-                    map[item.anilist_id] = item;
-                }
-            }
-        }
-        Catalog.fribbMap = map;
-        return map;
-    }
-
     async populate(year: number, season: Season, type: TitleType) {
         const q = query(year, season, Sorting.POPULARITY_DESC, type);
         const anilist = new Anilist();
@@ -87,51 +60,16 @@ export class Catalog {
         if (!Array.isArray(results)) {
             throw new Error("Unexpected Anilist response shape: missing data.Page.media");
         }
-
-        const fribbMap = await this.getFribbMap();
-        const stremioType = type === "movie" ? "movie" : "series";
-
         for (const anime of results) {
             const originalName = anime.title.english || anime.title.romaji;
-            const mapped = fribbMap[anime.id];
-
-            const tmdbCandidate = mapped && mapped.themoviedb_id ? "tmdb:" + mapped.themoviedb_id : undefined;
-            const imdbCandidate = mapped && mapped.imdb_id && String(mapped.imdb_id).startsWith("tt") ? String(mapped.imdb_id) : undefined;
-
-            let id: string | undefined;
-            let tmdbMeta: any = null;
-
-            if (tmdbCandidate) {
-                const tmdbRes = await this.fetchJson("https://94c8cb9f702d-tmdb-addon.baby-beamup.club/meta/" + stremioType + "/" + tmdbCandidate + ".json");
-                if (tmdbRes && tmdbRes.meta && tmdbRes.meta.name) {
-                    id = tmdbCandidate;
-                    tmdbMeta = tmdbRes.meta;
-                }
-            }
-
-            if (!id && imdbCandidate) {
-                id = imdbCandidate;
-            } else if (!id && mapped && mapped.kitsu_id) {
-                id = "kitsu:" + mapped.kitsu_id;
-            } else if (!id) {
-                const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
-                id = (await fromAnilist.resolveImdb()) || (await fromAnilist.resolveKitsu());
-            }
-
+            const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
+            const imdbId = await fromAnilist.resolveImdb();
+            const id = imdbId || (await fromAnilist.resolveKitsu());
             if (!id) continue;
 
-            const activeImdb = id.startsWith("tt") ? id : imdbCandidate;
-            const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium || (tmdbMeta && tmdbMeta.poster);
-            const background =
-                (tmdbMeta && tmdbMeta.background) ||
-                anime.bannerImage ||
-                (activeImdb ? "https://images.metahub.space/background/large/" + activeImdb + "/img" : undefined);
-            const logo =
-                (tmdbMeta && tmdbMeta.logo) ||
-                (activeImdb ? "https://images.metahub.space/logo/medium/" + activeImdb + "/img" : undefined);
-            const description = this.cleanDescription(anime.description) || (tmdbMeta && tmdbMeta.description) || "";
-            const genres = (anime.genres && anime.genres.length > 0) ? anime.genres : (tmdbMeta && tmdbMeta.genres) || [];
-            const releaseInfo = anime.seasonYear ? String(anime.seasonYear) : (tmdbMeta && tmdbMeta.releaseInfo);
+            const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
+            const background = anime.bannerImage || (imdbId && imdbId.startsWith("tt") ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : undefined);
+            const logo = imdbId && imdbId.startsWith("tt") ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined;
 
             const catalogMeta: Meta = {
                 id,
@@ -140,9 +78,9 @@ export class Catalog {
                 poster,
                 background,
                 logo,
-                description,
-                genres,
-                releaseInfo,
+                description: this.cleanDescription(anime.description),
+                genres: anime.genres || [],
+                releaseInfo: anime.seasonYear ? String(anime.seasonYear) : undefined,
             };
 
             if (type === "movie") {
@@ -219,7 +157,7 @@ export class Manifest implements AbstractManifest {
             resources: ["catalog"],
             types: this.types,
             catalogs: this.catalogs,
-            idPrefixes: ["tmdb:", "tt", "kitsu"],
+            idPrefixes: ["tt", "kitsu"],
             lastUpdatedAt: this.lastUpdatedAt,
         }, null, 2));
     }
@@ -268,7 +206,7 @@ export class Manifest implements AbstractManifest {
             obj.logo,
             ["catalog"],
             obj.types,
-            ["tmdb:", "tt", "kitsu"],
+            ["tt", "kitsu"],
             obj.catalogs,
             obj ? obj.lastUpdatedAt : undefined
         );
@@ -276,14 +214,14 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.23.0",
+            version: "1.24.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
             resources: ["catalog"],
             types: ["movie","series"],
             catalogs: [],
-            idPrefixes: ["tmdb:", "tt", "kitsu"]
+            idPrefixes: ["tt", "kitsu"]
           } as AbstractManifest);
     }
     static async fromFile(filePath: string) : Promise<Manifest> {
