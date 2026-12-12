@@ -2,8 +2,11 @@ name: Node.js CI
 
 on:
   schedule:
-    - cron:  '30 4 * * *'
+    - cron: '30 4 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
