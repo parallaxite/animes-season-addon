@@ -126,12 +126,18 @@ export class Catalog {
             const originalName = anime.title.english || anime.title.romaji;
             let fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             let imdbId = await fromAnilist.resolveImdb();
-            let id = imdbId || await fromAnilist.resolveKitsu();
 
             const stremioType = type === "movie" ? "movie" : "series";
             const cmJson = imdbId && imdbId.startsWith("tt") ? await this.fetchJson("https://v3-cinemeta.strem.io/meta/" + stremioType + "/" + imdbId + ".json") : null;
-            const cinemeta = cmJson ? cmJson.meta : null;
+            const rawCinemeta = cmJson ? cmJson.meta : null;
 
+            const isValidAnime = rawCinemeta && Array.isArray(rawCinemeta.genres) && rawCinemeta.genres.includes("Animation");
+            const cinemeta = isValidAnime ? rawCinemeta : null;
+            if (imdbId && !isValidAnime) {
+                imdbId = undefined as any;
+            }
+
+            const id = imdbId || await fromAnilist.resolveKitsu();
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium || anime.bannerImage;
             const background = anime.bannerImage || (cinemeta && cinemeta.background) || (imdbId && imdbId.startsWith("tt") ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : poster);
             const logo = (cinemeta && cinemeta.logo) || (imdbId && imdbId.startsWith("tt") ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined);
