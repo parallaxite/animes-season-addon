@@ -52,6 +52,19 @@ export class Catalog {
             .trim();
     }
 
+    private async isValidAnimeImdb(imdbId: string, type: TitleType): Promise<boolean> {
+        try {
+            const stremioType = type === "movie" ? "movie" : "series";
+            const res = await (globalThis as any).fetch(`https://v3-cinemeta.strem.io/meta/${stremioType}/${imdbId}.json`);
+            if (!res || !res.ok) return false;
+            const json = await res.json();
+            const genres = json && json.meta && json.meta.genres;
+            return Array.isArray(genres) && genres.includes("Animation");
+        } catch {
+            return false;
+        }
+    }
+
     async populate(year: number, season: Season, type: TitleType) {
         const q = query(year, season, Sorting.POPULARITY_DESC, type);
         const anilist = new Anilist();
@@ -63,13 +76,21 @@ export class Catalog {
         for (const anime of results) {
             const originalName = anime.title.english || anime.title.romaji;
             const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
-            const imdbId = await fromAnilist.resolveImdb();
+            let imdbId: string | undefined = await fromAnilist.resolveImdb();
+
+            if (imdbId && imdbId.startsWith("tt")) {
+                const isAnime = await this.isValidAnimeImdb(imdbId, type);
+                if (!isAnime) {
+                    imdbId = undefined;
+                }
+            }
+
             const id = imdbId || (await fromAnilist.resolveKitsu());
             if (!id) continue;
 
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
-            const background = anime.bannerImage || (imdbId && imdbId.startsWith("tt") ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : undefined);
-            const logo = imdbId && imdbId.startsWith("tt") ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined;
+            const background = anime.bannerImage || (imdbId ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : undefined);
+            const logo = imdbId ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined;
 
             const catalogMeta: Meta = {
                 id,
