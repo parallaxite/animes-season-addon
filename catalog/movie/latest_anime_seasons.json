@@ -1,12 +1,10 @@
 {
   "metas": [
     {
-      "id": "tt32496842",
+      "id": "kitsu:49845",
       "type": "movie",
       "name": "Date A Live F Last Date",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
-      "background": "https://images.metahub.space/background/medium/tt32496842/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32496842/img",
       "description": "Sequel to Date A Live V.",
       "genres": [
         "Action",
@@ -19,7 +17,7 @@
       ],
       "releaseInfo": "2027",
       "behaviorHints": {
-        "defaultVideoId": "tt32496842"
+        "defaultVideoId": "kitsu:49845"
       }
     },
     {
