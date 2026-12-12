@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tt29280979",
+    "type": "movie",
+    "name": "The New God Erlang Shen",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx124343-iUhlHLztXsIc.jpg",
+    "background": "https://live.metahub.space/background/medium/tt29280979/img",
+    "logo": "https://live.metahub.space/logo/medium/tt29280979/img",
+    "description": "",
+    "genres": [],
+    "releaseInfo": "2023",
+    "runtime": "70 min",
+    "cast": [
+      "Zhang Rui",
+      "Shi Xuejing",
+      "Liang Chao"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt29280979"
+    }
+  }
+}

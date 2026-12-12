@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt28607487",
+    "type": "movie",
+    "name": "The Concierge",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164226-ijzVauNA4AsN.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/164226-F7xQ3csUvKFM.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt28607487/img",
+    "description": "Welcome to the Hokkyoku Department Store! This unusual shop caters exclusively to animals, furry and feathered alike. Akino is a new concierge in training and she's quickly realizing the high demands of her customers—especially those on the extinct species list. From a sea mink searching for a special gift to a laughing owl looking to please his wife, can she fulfill every request?",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "70 min",
+    "imdbRating": "6.7",
+    "cast": [
+      "Natsumi Kawaida",
+      "Takeo Otsuka",
+      "Kenjiro Tsuda"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt28607487"
+    }
+  }
+}

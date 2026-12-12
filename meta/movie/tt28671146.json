@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt28671146",
+    "type": "movie",
+    "name": "Blue Lock: Episode Nagi",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163147-yyu5aEoO96Jg.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163147-V6c9XjfvGE0M.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt28671146/img",
+    "description": "Seishiro Nagi before he enters the titular Blue Lock facility.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sport"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "91 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Nobunaga Shimazaki",
+      "Yuma Uchida",
+      "Kazuyuki Okitsu"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt28671146"
+    }
+  }
+}

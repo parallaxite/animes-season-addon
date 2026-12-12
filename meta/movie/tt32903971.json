@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "id": "tt32903971",
+    "type": "movie",
+    "name": "Sufunkan no Yell o",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173935-Co2AG8FvMo3f.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/173935-UVkoD4GBE8PR.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt32903971/img",
+    "description": "A high school student who makes music videos encounters a teacher who gave up on music. Inspired, the young creator decides to produce a video featuring the teacher's compositions.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2024",
+    "imdbRating": "6.9",
+    "cast": [
+      "Natsuki Hanae"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32903971"
+    }
+  }
+}

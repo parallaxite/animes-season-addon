@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt25399466",
+    "type": "movie",
+    "name": "SSSS.DYNAZENON Grand Episode",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158991-NQ7Li3cCoVKb.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158991-X0yPFoBL9PsQ.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt25399466/img",
+    "description": "High schooler Yomogi comes across Gauma, a strange drifter claiming to be a Kaiju User. Soon after, a Kaiju attacks, and Gauma summons the giant robot Dynazenon to fight it. Yomogi, his classmate Yume, and local NEET Koyomi are caught in the chaos and join as copilots. Together, they form the Gauma Team. But Kaiju Eugenicists, a secret society of teens with special powers, stand in their way.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "121 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Junya Enoki",
+      "Daiki Hamano",
+      "Shion Wakayama"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt25399466"
+    }
+  }
+}

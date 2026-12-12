@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt33047482",
+    "type": "movie",
+    "name": "Pleasant Goat and Big Big Wolf: The World Guardians",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b131791-nwBkfaYkffmm.png",
+    "background": "https://live.metahub.space/background/medium/tt33047482/img",
+    "logo": "https://live.metahub.space/logo/medium/tt33047482/img",
+    "description": "A kind of magical gemstone maintains the stability and peace of the world, when a mysterious force is on the move and crisis spreads everywhere. Sheep and wolves and new partners to embark on the journey of guarding the world, racing against the mysterious forces of the conspiracy, and in the adventures and breakthroughs in the common growth, and ultimately understand the significance of the guardianship.",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Family"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "98 min",
+    "imdbRating": "6.7",
+    "cast": [
+      "Qing Zu",
+      "Lin Zhang",
+      "Deng Yuting"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt33047482"
+    }
+  }
+}

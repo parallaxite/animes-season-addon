@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt28036417",
+    "type": "movie",
+    "name": "Rascal Does Not Dream of a Knapsack Kid",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161474-ZDfmmlJQQngN.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/161474-QHw3Y93gLwkE.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt28036417/img",
+    "description": "Sakuta attends Mai's graduation and meets a child who looks like Mai. He gets a call about his mom, sees a scar, and wonders about a new syndrome.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "75 min",
+    "imdbRating": "7.8",
+    "cast": [
+      "Aya Endô",
+      "Kaito Ishikawa",
+      "Haruka Jinya"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt28036417"
+    }
+  }
+}

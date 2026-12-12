@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt36206675",
+    "type": "movie",
+    "name": "Gintama on Theater 2D: Kintama Arc",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178436-oTiX9xY2yEJZ.jpg",
+    "background": "https://live.metahub.space/background/medium/tt36206675/img",
+    "logo": "https://live.metahub.space/logo/medium/tt36206675/img",
+    "description": "A compilation film of the Kintama Arc, episodes 1–4 in the third season, featuring additional footage. The movie is a part of the \"Gintama 20th Anniversary Project.\"",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "97 min",
+    "imdbRating": "7.1",
+    "cast": [
+      "Tomokazu Sugita",
+      "Daisuke Sakaguchi",
+      "Rie Kugimiya"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36206675"
+    }
+  }
+}

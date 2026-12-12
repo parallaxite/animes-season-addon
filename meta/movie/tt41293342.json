@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "tt41293342",
+    "type": "movie",
+    "name": "Crayon Shinchan the Movie: Spooky! My Yokai Vacation",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208829-I72LfY7BgEZA.jpg",
+    "background": "https://live.metahub.space/background/medium/tt41293342/img",
+    "logo": "https://live.metahub.space/logo/medium/tt41293342/img",
+    "description": "One summer, strange phenomena are reported across Japan. The Nohara family travels to Hiroshi's hometown in Akita for a visit. While preparing for the trip, a mysterious shadow secretly watches Shin-chan playing monster pretend games. After arriving, Shin-chan finds flyers for \"Yokai Village\" with \"Chocobi All-You-Can-Eat!\" and begs the family to go. On the way, they wander deep into remote mountains and accidentally stumble into a strange space — the entrance to the \"Land of Yokai,\" a realm forbidden to humans.Can Shin-chan and his family survive their biggest crisis ever and make it back to the human world?",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "101 min",
+    "imdbRating": "6.4",
+    "cast": [
+      "Yumiko Kobayashi",
+      "Miki Narahashi",
+      "Toshiyuki Morikawa"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt41293342"
+    }
+  }
+}

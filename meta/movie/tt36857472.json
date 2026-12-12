@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt36857472",
+    "type": "movie",
+    "name": "As One",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187317-oD1Pwu43UVPQ.jpg",
+    "background": "https://live.metahub.space/background/medium/tt36857472/img",
+    "logo": "https://live.metahub.space/logo/medium/tt36857472/img",
+    "description": "The story centers on the melody played by the protagonist (Yoh). When his voice transcends time and space to reach Meguriboshi (another planet far away from Earth), many mysteries that were not told in the original story are revealed.",
+    "genres": [
+      "Animation",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "91 min",
+    "cast": [
+      "Ruki Shiroiwa",
+      "Haruka Shiraishi",
+      "Shunsuke Takeuchi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36857472"
+    }
+  }
+}

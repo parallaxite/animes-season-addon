@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "id": "tt33609048",
+    "type": "series",
+    "name": "TRILLION GAME",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169315-NtbOlSyDtSCZ.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169315-j9dzBgcmRrWJ.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt33609048/img",
+    "description": "Old schoolmates Haru and Gaku will do anything to achieve success. And success to them means earning a trillion dollars! But to do so, they’ll need to take full advantage of their own unique skills. Haru is a persuasive and confident speaker who can connect with anyone, while Gaku, although awkward, is an expert programmer. Will their combined talents be enough to make their dream a reality?",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2024–2025",
+    "runtime": "26 min",
+    "imdbRating": "7.2",
+    "cast": [
+      "Takeo Otsuka",
+      "Shoya Ishige",
+      "Yuki Tanaka"
+    ],
+    "videos": [
+      {
+        "id": "tt33609048:1:1",
+        "title": "The World's Most Selfish Man",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-10-04T00:00:00.000Z",
+        "overview": "Gaku possesses outstanding computer skills but is socially awkward. Haru's only talent is talking. After graduating from university, Haru wants to use Gaku's abilities to fulfill his childhood dream—to earn a trillion dollars.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/1/w780.jpg",
+        "moviedb_id": 4942241
+      },
+      {
+        "id": "tt33609048:1:2",
+        "title": "START UP",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-10-04T00:00:01.000Z",
+        "overview": "After Haru blows their entire startup capital on an expensive office chair, the two young entrepreneurs set out to find a generous investor. There's only one problem: They haven't achieved anything, nor do they have any idea for their business model.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/2/w780.jpg",
+        "moviedb_id": 5598313
+      },
+      {
+        "id": "tt33609048:1:3",
+        "title": "You'll Win, Won't You?",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-10-11T00:00:00.000Z",
+        "overview": "Kirika offers to invest in Haru and Gaku for a 51% shareholding ratio, which would give her control over their company. Haru uses her offer as a weapon and enters a hacking tournament in order to attract other investors.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/3/w780.jpg",
+        "moviedb_id": 5645950
+      },
+      {
+        "id": "tt33609048:1:4",
+        "title": "A Bad Guy",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-10-18T00:00:00.000Z",
+        "overview": "The preliminary phase of the Security Championship is nearing its conclusion. Will Haru and Gaku manage to secure a spot among the top 12 teams and reach the finals?",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/4/w780.jpg",
+        "moviedb_id": 5660005
+      },
+      {
+        "id": "tt33609048:1:5",
+        "title": "The Maiden's Gaze",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-10-25T00:00:00.000Z",
+        "overview": "Haru and Gaku compete as the only second team in the final round of the Security Championship. But right from the start, Haru demonstrates that he can contribute to the duo's victory even without IT skills.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/5/w780.jpg",
+        "moviedb_id": 5660006
+      },
+      {
+        "id": "tt33609048:1:6",
+        "title": "I Want You To the Moon",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-11-01T00:00:00.000Z",
+        "overview": "Gaku and Haru win the Security Championship, but they're disqualified after a complaint over their physical attack against the other competitors. However, investor Kedoin Kazuki is drawn to their abilities and reaches out to them.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/6/w780.jpg",
+        "moviedb_id": 5660007
+      },
+      {
+        "id": "tt33609048:1:7",
+        "title": "Trillion Game, Inc",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-11-08T00:00:00.000Z",
+        "overview": "With the name of the company settled, Haru and Gaku move on to hiring personnel. But which of the five applicants would be most suited to the job, especially when it hasn't been decided what the \"job\" is yet?",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/7/w780.jpg",
+        "moviedb_id": 5733255
+      },
+      {
+        "id": "tt33609048:1:8",
+        "title": "Flowers and Splendor",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-11-15T00:00:00.000Z",
+        "overview": "The trio is trying to launch an online shop where customers receive advice from a seemingly AI that appears as a VTuber avatar. Soon, they also discover which market they can specialize in.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/8/w780.jpg",
+        "moviedb_id": 5755668
+      },
+      {
+        "id": "tt33609048:1:9",
+        "title": "The Flower Way of Kabuki",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-11-22T00:00:00.000Z",
+        "overview": "Haru and Gaku begin working as hosts in Shinjuku's Kabukicho to better understand their target market.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/9/w780.jpg",
+        "moviedb_id": 5775180
+      },
+      {
+        "id": "tt33609048:1:10",
+        "title": "GOLDEN EGG",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-11-29T00:00:00.000Z",
+        "overview": "Haru and Gaku's AI specialty shop catches the attention of Dragon Bank, who uses their media empire to bring them down. Not one to be beaten, Haru immediately begins preparing a counterattack.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/10/w780.jpg",
+        "moviedb_id": 5777052
+      },
+      {
+        "id": "tt33609048:1:11",
+        "title": "The Illusory Man",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-12-06T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. invites investors to a private information session for their new social game project, which includes an appearance from a surprising guest.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/11/w780.jpg",
+        "moviedb_id": 5777058
+      },
+      {
+        "id": "tt33609048:1:12",
+        "title": "Two Bad Guys",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-12-13T00:00:00.000Z",
+        "overview": "Haru and Kedoin visit God Promotion, Kedoin's former employer, to make a deal.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/12/w780.jpg",
+        "moviedb_id": 5777060
+      },
+      {
+        "id": "tt33609048:1:13",
+        "title": "The Decisive Battle!!",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-12-20T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. takes over God Promotion's shareholder meeting, and Gaku learns the shocking truth about Haru's plans for Sakura and his team of game designers.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/13/w780.jpg",
+        "moviedb_id": 5777061
+      },
+      {
+        "id": "tt33609048:1:14",
+        "title": "Haru vs. Gaku",
+        "season": 1,
+        "episode": 14,
+        "number": 14,
+        "released": "2025-01-10T00:00:00.000Z",
+        "overview": "Rinrin is furious when she learns the game development project was merely a pawn, but Gaku stops her from going to speak with Haru. If Gaku must fight Haru, then he'd rather do it his way. He reveals the situation to Sakura's team, and together they plan to create a game that exceeds what Haru planned for them. That said, it's a difficult task for a team that's never produced a hit game before.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/14/w780.jpg",
+        "moviedb_id": 5777062
+      },
+      {
+        "id": "tt33609048:1:15",
+        "title": "With You",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2025-01-17T00:00:00.000Z",
+        "overview": "Gaku goes on a date with Kirihime to an amusement park. Though she seems to be enjoying herself like an ordinary girl, Gaku suspects that their \"date\" is a cover to discuss business.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/15/w780.jpg",
+        "moviedb_id": 5777064
+      },
+      {
+        "id": "tt33609048:1:16",
+        "title": "I LOVE MONEY",
+        "season": 1,
+        "episode": 16,
+        "number": 16,
+        "released": "2025-01-24T00:00:00.000Z",
+        "overview": "Gaku and Rinrin meet with Hebijima, the creator of Dragon Bank's hit game Dragon Musume, to offer him a job at Trillion Game, Inc. Negotiations immediately hit a snag when the topic of pay comes up.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/16/w780.jpg",
+        "moviedb_id": 5777065
+      },
+      {
+        "id": "tt33609048:1:17",
+        "title": "Haru Unparalleled",
+        "season": 1,
+        "episode": 17,
+        "number": 17,
+        "released": "2025-01-31T00:00:00.000Z",
+        "overview": "Haru begins networking and making connections in order to build his media empire. Meanwhile, Rinrin has some bad news to share regarding the financial situation of Trillion Game, Inc.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/17/w780.jpg",
+        "moviedb_id": 5777067
+      },
+      {
+        "id": "tt33609048:1:18",
+        "title": "The IT Cup",
+        "season": 1,
+        "episode": 18,
+        "number": 18,
+        "released": "2025-02-07T00:00:00.000Z",
+        "overview": "Haru fabricates a scandal in order to form a business alliance with Sumeragi Entertainment, the most powerful corporation in the industry.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/18/w780.jpg",
+        "moviedb_id": 5777068
+      },
+      {
+        "id": "tt33609048:1:19",
+        "title": "Look At the Sky Instead of the Peak",
+        "season": 1,
+        "episode": 19,
+        "number": 19,
+        "released": "2025-02-14T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. brainstorms ways to get players to pay for a free mobile game.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/19/w780.jpg",
+        "moviedb_id": 5777069
+      },
+      {
+        "id": "tt33609048:1:20",
+        "title": "The Price of Glory",
+        "season": 1,
+        "episode": 20,
+        "number": 20,
+        "released": "2025-02-21T00:00:00.000Z",
+        "overview": "Gaku meets his high school crush at a class reunion.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/20/w780.jpg",
+        "moviedb_id": 5777071
+      },
+      {
+        "id": "tt33609048:1:21",
+        "title": "The Dragon King's Palm",
+        "season": 1,
+        "episode": 21,
+        "number": 21,
+        "released": "2025-02-28T00:00:00.000Z",
+        "overview": "President Kokuryu of Dragon Bank makes Gaku, Haru, and Kedoin an offer they have no reason to refuse.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/21/w780.jpg",
+        "moviedb_id": 5777072
+      },
+      {
+        "id": "tt33609048:1:22",
+        "title": "ALL IN",
+        "season": 1,
+        "episode": 22,
+        "number": 22,
+        "released": "2025-03-07T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. takes a company trip to Las Vegas.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/22/w780.jpg",
+        "moviedb_id": 5777074
+      },
+      {
+        "id": "tt33609048:1:23",
+        "title": "MEDIA WARS",
+        "season": 1,
+        "episode": 23,
+        "number": 23,
+        "released": "2025-03-14T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. goes head-to-head against Dragon Bank in the media industry.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/23/w780.jpg",
+        "moviedb_id": 5777075
+      },
+      {
+        "id": "tt33609048:1:24",
+        "title": "I LOVE NEWS",
+        "season": 1,
+        "episode": 24,
+        "number": 24,
+        "released": "2025-03-21T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. proposes a partnership with Kawara TV.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/24/w780.jpg",
+        "moviedb_id": 5777076
+      },
+      {
+        "id": "tt33609048:1:25",
+        "title": "THE COLLAR OF MONEY",
+        "season": 1,
+        "episode": 25,
+        "number": 25,
+        "released": "2025-03-28T00:00:00.000Z",
+        "overview": "Trillion Game, Inc. and Kawara TV's Kunugi and Akari get to work producing Trillion News.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/25/w780.jpg",
+        "moviedb_id": 5777077
+      },
+      {
+        "id": "tt33609048:1:26",
+        "title": "GAME CHANGER",
+        "season": 1,
+        "episode": 26,
+        "number": 26,
+        "released": "2025-03-28T00:00:01.000Z",
+        "overview": "Haru engineers a scenario in which Trillion News, Kawara TV, and the Mithril phone's manufacturer all come out ahead.",
+        "thumbnail": "https://episodes.metahub.space/tt33609048/1/26/w780.jpg",
+        "moviedb_id": 5777079
+      }
+    ]
+  }
+}

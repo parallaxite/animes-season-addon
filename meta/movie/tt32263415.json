@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt32263415",
+    "type": "movie",
+    "name": "Oomuro-ke: Dear Sisters",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx167984-vZELUFDNk0Ax.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/167984-yLABbuvPkrCT.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32263415/img",
+    "description": "The first part of a YuruYuri spin-off duology featuring Sakurako and her sisters.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "44 min",
+    "imdbRating": "7.6",
+    "cast": [
+      "Emiri Kato",
+      "Rina Hidaka",
+      "Chiwa Saito"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32263415"
+    }
+  }
+}

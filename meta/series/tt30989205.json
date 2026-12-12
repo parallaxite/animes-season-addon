@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "id": "tt30989205",
+    "type": "series",
+    "name": "Blue Archive the Animation",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160589-tqLLm7trgCSa.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/160589-H6dJMRMEMw44.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt30989205/img",
+    "description": "The city's academies are divided into their own districts and are considered mostly independent.\n\nThe General Student Council acts as a governing board to manage the academies as a whole. However, the group's ability to govern has come to a halt since the mysterious disappearance of the General Student Council president. Countless issues have begun to surface throughout Kivotos in the absence of the president's leadership.\n\nTo avoid disaster, the General Student Council requests assistance from the Federal Investigation Club, otherwise known as Schale. In fact, Schale is the city's newest club and the last to be approved before the president's disappearance.\n\nTo accomplish its task, Schale relies on the guidance of a Sensei who can help them resolve the incidents around Kivotos.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2024–2024",
+    "runtime": "24 min",
+    "imdbRating": "5.4",
+    "cast": [
+      "Yui Ogura",
+      "Yumiri Hanamori",
+      "Ayaka Ohashi"
+    ],
+    "videos": [
+      {
+        "id": "tt30989205:0:1",
+        "title": "New Summer Animation PV",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2022-07-16T00:00:00.000Z",
+        "overview": "This is a short animation commemorating the 1.5th Anniversary of the popular app game \"Blue Archive\" from Yostar.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/1/w780.jpg",
+        "moviedb_id": 5248931
+      },
+      {
+        "id": "tt30989205:0:2",
+        "title": "Beautiful Day Dreamer",
+        "season": 0,
+        "episode": 2,
+        "number": 2,
+        "released": "2022-11-07T00:00:00.000Z",
+        "overview": "The short centers on the Game Development Department of Millennium Science School, and shows Momoi being roped into various activities as she struggles to come up with ideas for a game's story.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/2/w780.jpg",
+        "moviedb_id": 5088611
+      },
+      {
+        "id": "tt30989205:0:3",
+        "title": "Anime PV Full Ver.",
+        "season": 0,
+        "episode": 3,
+        "number": 3,
+        "released": "2022-11-07T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/3/w780.jpg",
+        "moviedb_id": 5434993
+      },
+      {
+        "id": "tt30989205:0:4",
+        "title": "Handyman 68",
+        "season": 0,
+        "episode": 4,
+        "number": 4,
+        "released": "2022-11-07T00:00:02.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/4/w780.jpg",
+        "moviedb_id": 5434994
+      },
+      {
+        "id": "tt30989205:0:5",
+        "title": "Head Prefect Hina's Summer Break",
+        "season": 0,
+        "episode": 5,
+        "number": 5,
+        "released": "2022-11-07T00:00:03.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/5/w780.jpg",
+        "moviedb_id": 5434995
+      },
+      {
+        "id": "tt30989205:0:6",
+        "title": "New Year's Rhapsody No.68",
+        "season": 0,
+        "episode": 6,
+        "number": 6,
+        "released": "2022-11-07T00:00:04.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/6/w780.jpg",
+        "moviedb_id": 5434996
+      },
+      {
+        "id": "tt30989205:0:7",
+        "title": "1st Anniversary Animation PV",
+        "season": 0,
+        "episode": 7,
+        "number": 7,
+        "released": "2022-11-26T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/7/w780.jpg",
+        "moviedb_id": 5434997
+      },
+      {
+        "id": "tt30989205:0:8",
+        "title": "Bunny Girl Toki",
+        "season": 0,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-04-22T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/8/w780.jpg",
+        "moviedb_id": 5434998
+      },
+      {
+        "id": "tt30989205:0:9",
+        "title": "Summer Special Operations!",
+        "season": 0,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-06-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/9/w780.jpg",
+        "moviedb_id": 5434999
+      },
+      {
+        "id": "tt30989205:0:10",
+        "title": "Simplified Chinese Version Release",
+        "season": 0,
+        "episode": 10,
+        "number": 10,
+        "released": "2023-08-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/10/w780.jpg",
+        "moviedb_id": 5435000
+      },
+      {
+        "id": "tt30989205:0:11",
+        "title": "Sunlight Girls' Night Song",
+        "season": 0,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-01-21T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/11/w780.jpg",
+        "moviedb_id": 5435001
+      },
+      {
+        "id": "tt30989205:0:12",
+        "title": "Simplified Chinese Version Half Anniversary",
+        "season": 0,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-02-03T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/12/w780.jpg",
+        "moviedb_id": 5435002
+      },
+      {
+        "id": "tt30989205:0:13",
+        "title": "Understanding Blue Archive in about 1 Minute",
+        "season": 0,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-03-30T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/0/13/w780.jpg",
+        "moviedb_id": 5435003
+      },
+      {
+        "id": "tt30989205:1:1",
+        "title": "Abydos High School Foreclosure Task Force",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-04-07T00:00:00.000Z",
+        "overview": "There are only five students in the whole school. Abydos High School, surrounded by desert, is on the verge of closure. To fight against this, the 5 of them are busy working as a \"task force.\" One day, Shiroko, a student, meets an adult. He was a \"Sensei\" dispatched by the Federal Student Council.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/1/w780.jpg",
+        "moviedb_id": 4182310
+      },
+      {
+        "id": "tt30989205:1:2",
+        "title": "I Will Not Accept You!",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-04-14T00:00:00.000Z",
+        "overview": "After meeting Sensei, the Task Force begins to see hope for preventing the closure of their school. They have even defeated the approaching Helmet Gang, and their hopes are gradually growing. However, only one of them, Serika, seems unable to accept her teacher. Then danger approaches her?!",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/2/w780.jpg",
+        "moviedb_id": 5261613
+      },
+      {
+        "id": "tt30989205:1:3",
+        "title": "Leave It to Problem Solver 68!",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-04-21T00:00:00.000Z",
+        "overview": "The Task Force and Sensei try to solve the problem at hand, but the amount of debt is so huge that they sigh. Unable to come up with a solution, they go into a ramen shop and hit it off with a group of girls who call themselves \"Problem Solver 68,\" a group of outlaws. The next day, however, \"Problem Solver 68\" begins to attack Abydos High School?!",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/3/w780.jpg",
+        "moviedb_id": 5261614
+      },
+      {
+        "id": "tt30989205:1:4",
+        "title": "The Masked Swimsuit Gang⭐︎",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-04-28T00:00:00.000Z",
+        "overview": "The Abydos Task Force heads to the \"Black Market,\" a famously lawless area, in pursuit of clues about the Helmet Gang that attacked them. While investigating with \"Hifumi,\" a girl from Trinity General School that they happened to meet, they discover a possibility that the repaid money was flowing into a black market. There, Shiroko suddenly shouts, \"We're gonna rob the bank!\"",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/4/w780.jpg",
+        "moviedb_id": 5261615
+      },
+      {
+        "id": "tt30989205:1:5",
+        "title": "We're Not Their Friends!",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-05-05T00:00:00.000Z",
+        "overview": "After failing their attack on Abydos, Problem Solver 68 are currently preparing for their next move. On the other hand, their leader, Aru, is struggling with the difference between her ideal and reality. Meanwhile, while Shiroko and her team are running away from Black Market, they decide to leave the large sum of money they inadvertently acquired during their heist. During that time, something big happened at Serika's part-time restaurant, Shiba Seki Ramen.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/5/w780.jpg",
+        "moviedb_id": 5261616
+      },
+      {
+        "id": "tt30989205:1:6",
+        "title": "The Gehenna Prefect Team",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-05-12T00:00:00.000Z",
+        "overview": "Shiroko and the others were confronted by Gehenna Academy's Prefect Team. Their target was Problem Solver 68, a group of problem children at the same school. The Prefect Team demanded they be extradited, but the Task Force refused. Problem Solver 68, who blew up Shiba Seki Ramen, could not be handed over that easily. In the face of the Prefect Team, the Task Force and Problem Solver 68 team up to take action.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/6/w780.jpg",
+        "moviedb_id": 5261617
+      },
+      {
+        "id": "tt30989205:1:7",
+        "title": "I Have to Move Forward",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-05-19T00:00:00.000Z",
+        "overview": "After the battle with the Prefect Team and saying goodbye to Problem Solver 68, daily life finally returned to Abydos. Then, the girls of the Task Force visit the owner of Shiba Seki Ramen and learn a shocking truth. Meanwhile, Hoshino is lost in thought in a different way than usual.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/7/w780.jpg",
+        "moviedb_id": 5261618
+      },
+      {
+        "id": "tt30989205:1:8",
+        "title": "A Secret",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-05-26T00:00:00.000Z",
+        "overview": "At Hoshino's suggestion, the Task Force and Sensei decide to go to the aquarium. The girls spend a peaceful time together, as if the days of battle up to that point had been a lie. Hoshino seemed to enjoy herself as much as the others, but Shiroko felt a slight sense of discomfort. Determined, she took a certain action.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/8/w780.jpg",
+        "moviedb_id": 5261619
+      },
+      {
+        "id": "tt30989205:1:9",
+        "title": "Into the Abydos Desert",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-06-02T00:00:00.000Z",
+        "overview": "The Task Force learns that Abydos land does not belong to Abydos. What is the current owner of the land, Kaiser Corporation, up to? To find out, Shiroko and the others head to the Abydos Desert.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/9/w780.jpg",
+        "moviedb_id": 5261620
+      },
+      {
+        "id": "tt30989205:1:10",
+        "title": "The Only Place That Has Meaning",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-06-09T00:00:00.000Z",
+        "overview": "The letter left by Hoshino describes her past and her feelings. Shiroko runs out of the school without thinking, but at that moment, Kaiser Corporation attacks Abydos High School. When the Task Force finds itself in a tight spot due to the sudden attack, the \"girls\" appear before them.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/10/w780.jpg",
+        "moviedb_id": 5261621
+      },
+      {
+        "id": "tt30989205:1:11",
+        "title": "Because She Is My Student",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-06-16T00:00:00.000Z",
+        "overview": "Sensei has a meeting with Black Suit face-to-face. Black Suit reveals that, just like Sensei, he isn't from Kivotos but is part of an organization called Gematria that researches and discovers Kivotos' secrets. Black Suit invites Sensei to join Gematria, but he refuses. He wants to save Hoshino, who is still his student since he never signed and approved her withdrawal letter. Despite his confusion about why Sensei cares about the students, Black Suit gives up and tells Sensei that Hoshino is being held at the Kaiser PMC base.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/11/w780.jpg",
+        "moviedb_id": 5261622
+      },
+      {
+        "id": "tt30989205:1:12",
+        "title": "I'm Home",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-06-23T00:00:00.000Z",
+        "overview": "The Abydos Task Force and Sensei arrived at the desert with their hearts full. Meanwhile, Hoshino, who is still in captivity, has a certain thought in her mind. The final battle for their school and future comes to a close.",
+        "thumbnail": "https://episodes.metahub.space/tt30989205/1/12/w780.jpg",
+        "moviedb_id": 5261623
+      }
+    ]
+  }
+}

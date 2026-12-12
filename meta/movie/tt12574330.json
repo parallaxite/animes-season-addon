@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt12574330",
+    "type": "movie",
+    "name": "Bokshi",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194706-MJ5gea97481Z.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194706-9fih3eeHiJu4.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt12574330/img",
+    "description": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
+    "genres": [
+      "Horror",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "142 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Prasanna Bisht",
+      "Mansi Multani",
+      "Swaroopa Ghosh"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt12574330"
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "id": "tt26699386",
+    "type": "series",
+    "name": "THE IDOLM@STER CINDERELLA GIRLS U149",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx146975-CUs3i5aU8KsU.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146975-0504hQifYyQK.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt26699386/img",
+    "description": "These small girls are ready to make it big! All 12 or younger and under 149 centimeters tall (4'11\"), these aspiring pop idols dream of performing for thousands of people. But with zero experience, they've got a lot of work to do! With the help of their rookie producer, who's almost just as short, can they stay focused and make it to the top?",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2023–2023",
+    "runtime": "24 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Amina Sato",
+      "Haruka Terui",
+      "Tomoyo Kurosawa"
+    ],
+    "videos": [
+      {
+        "id": "tt26699386:0:1",
+        "title": "Special Recap",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-05-25T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/1/w780.jpg",
+        "moviedb_id": 4462713
+      },
+      {
+        "id": "tt26699386:0:2",
+        "title": "What Jump and Dance, Even When It Can't Be Seen?",
+        "season": 0,
+        "episode": 2,
+        "number": 2,
+        "released": "2023-10-25T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/2/w780.jpg",
+        "moviedb_id": 4555885
+      },
+      {
+        "id": "tt26699386:0:3",
+        "title": "What Blooms When Talking?",
+        "season": 0,
+        "episode": 3,
+        "number": 3,
+        "released": "2023-10-25T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/3/w780.jpg",
+        "moviedb_id": 4867892
+      },
+      {
+        "id": "tt26699386:0:4",
+        "title": "Episode 4",
+        "season": 0,
+        "episode": 4,
+        "number": 4,
+        "released": "2023-10-26T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/4/w780.jpg",
+        "moviedb_id": 5123035
+      },
+      {
+        "id": "tt26699386:0:5",
+        "title": "Episode 5",
+        "season": 0,
+        "episode": 5,
+        "number": 5,
+        "released": "2023-10-26T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/5/w780.jpg",
+        "moviedb_id": 5976819
+      },
+      {
+        "id": "tt26699386:0:6",
+        "title": "Episode 6",
+        "season": 0,
+        "episode": 6,
+        "number": 6,
+        "released": "2023-10-26T00:00:02.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/6/w780.jpg",
+        "moviedb_id": 5976823
+      },
+      {
+        "id": "tt26699386:0:7",
+        "title": "Episode 7",
+        "season": 0,
+        "episode": 7,
+        "number": 7,
+        "released": "2023-10-26T00:00:03.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/7/w780.jpg",
+        "moviedb_id": 7623134
+      },
+      {
+        "id": "tt26699386:0:8",
+        "title": "Episode 8",
+        "season": 0,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-11-01T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/8/w780.jpg",
+        "moviedb_id": 7623135
+      },
+      {
+        "id": "tt26699386:0:9",
+        "title": "Episode 9",
+        "season": 0,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-11-02T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/0/9/w780.jpg",
+        "moviedb_id": 7623136
+      },
+      {
+        "id": "tt26699386:1:1",
+        "title": "When Can't You See Your Own Face in the Mirror?",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-04-06T00:00:00.000Z",
+        "overview": "A young man gets a dream job as producer for an entire unit of idols. There's just one catch, though: they're all in elementary school!",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/1/w780.jpg",
+        "moviedb_id": 4105657
+      },
+      {
+        "id": "tt26699386:1:2",
+        "title": "What says 'I'm Home' even though it's leaving?",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2023-04-13T00:00:00.000Z",
+        "overview": "Nina loses something very important to her, and the entire Third Entertainment Division comes together to help her get it back.",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/2/w780.jpg",
+        "moviedb_id": 4354130
+      },
+      {
+        "id": "tt26699386:1:3",
+        "title": "What Sinks in the Ocean and Doesn't Get Wet?",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2023-04-20T00:00:00.000Z",
+        "overview": "The Third Entertainment Division gets its first public exposure when Miria goes on an internet livestream.",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/3/w780.jpg",
+        "moviedb_id": 4354131
+      },
+      {
+        "id": "tt26699386:1:4",
+        "title": "What Flies With Broken Wings?",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2023-04-27T00:00:00.000Z",
+        "overview": "Momoka gets a request to be on a daytime television show, but the person they want to see isn't who she really is. Is she willing to change who she is to become a star?",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/4/w780.jpg",
+        "moviedb_id": 4354132
+      },
+      {
+        "id": "tt26699386:1:5",
+        "title": "What's Really High But Underground?",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2023-05-04T00:00:00.000Z",
+        "overview": "Risa gets her first shot at being in a movie. She works hard for the audition, but...",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/5/w780.jpg",
+        "moviedb_id": 4354133
+      },
+      {
+        "id": "tt26699386:1:6",
+        "title": "What Gets Cooler The Hotter It Gets?",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2023-05-11T00:00:00.000Z",
+        "overview": "Haru is given a chance to be a backup dancer, but refuses to wear the girly outfit. Is being an idol what she truly wants to do?",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/6/w780.jpg",
+        "moviedb_id": 4354134
+      },
+      {
+        "id": "tt26699386:1:7",
+        "title": "What Speaks Without a Voice?",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2023-05-18T00:00:00.000Z",
+        "overview": "It's a big day for Koharu as she goes to the zoo with her special friend, a pet iguana.",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/7/w780.jpg",
+        "moviedb_id": 4354135
+      },
+      {
+        "id": "tt26699386:1:8",
+        "title": "What Do You Put On To Be Beautiful?",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-06-01T00:00:00.000Z",
+        "overview": "Chie helps out a fashion show, but she's nervous about going on stage. What if she messes up and ruins things for everyone? Can the other girls help her fulfill her catwalk dreams?",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/8/w780.jpg",
+        "moviedb_id": 4354136
+      },
+      {
+        "id": "tt26699386:1:9",
+        "title": "What Has Its Face Come Out When it's Warm?",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-06-08T00:00:00.000Z",
+        "overview": "The producer takes the idols out for a relaxing summer vacation, but he's got something on his mind...",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/9/w780.jpg",
+        "moviedb_id": 4354137
+      },
+      {
+        "id": "tt26699386:1:10",
+        "title": "What Color Gets Bigger the More You Bring It Together?",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2023-06-15T00:00:00.000Z",
+        "overview": "The girls of the Third Entertainment Division perform their first song as they aim for their big debut.",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/10/w780.jpg",
+        "moviedb_id": 4354138
+      },
+      {
+        "id": "tt26699386:1:11",
+        "title": "What's the Difference Between Grown-Ups and Kids?",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2023-06-22T00:00:00.000Z",
+        "overview": "The Third Entertainment Division girls gets a new name for their unit and prepare for their debut, but Arisu has something on her mind...",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/11/w780.jpg",
+        "moviedb_id": 4354139
+      },
+      {
+        "id": "tt26699386:1:12",
+        "title": "What can't be seen when it's bright out, but can be seen when it's nighttime?",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2023-06-29T00:00:00.000Z",
+        "overview": "The senior idols will have a great concert, but the U149 girls won't be able to participate! Can an unusual encounter change this desolate scenario? And if it changes, will everyone be able to get the new idol group on stage in time?!",
+        "thumbnail": "https://episodes.metahub.space/tt26699386/1/12/w780.jpg",
+        "moviedb_id": 4354140
+      }
+    ]
+  }
+}

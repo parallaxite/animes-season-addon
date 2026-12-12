@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt31391111",
+    "type": "movie",
+    "name": "Ba Jie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143560-SOjVgRM4qawZ.jpg",
+    "background": "https://live.metahub.space/background/medium/tt31391111/img",
+    "logo": "https://live.metahub.space/logo/medium/tt31391111/img",
+    "description": "",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "88 min",
+    "cast": [
+      "Zhang Lei",
+      "Ji Guanlin",
+      "Zengzhi Gao"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt31391111"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt35995292",
+    "type": "movie",
+    "name": "Dream Animals the Movie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b180124-Yqk9d9iKiYwo.png",
+    "background": "https://live.metahub.space/background/medium/tt35995292/img",
+    "logo": "https://live.metahub.space/logo/medium/tt35995292/img",
+    "description": "The exciting adventures of Lion, Rabbit, Cat, and other animal friends. They embark on a journey filled with laughter and wonder to save their world or find something precious. Along the way, they meet mysterious new characters and face various challenges that test the strength of their friendship.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "90 min",
+    "imdbRating": "5.6",
+    "cast": [
+      "Genta Matsuda",
+      "Koshi Mizukami",
+      "Akari Takaishi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35995292"
+    }
+  }
+}

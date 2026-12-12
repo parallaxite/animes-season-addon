@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt42939636",
+    "type": "movie",
+    "name": "Sound! Euphonium: The Final Movie, Part 2",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194116-GAC8nkxwQuB4.png",
+    "background": "https://live.metahub.space/background/medium/tt42939636/img",
+    "logo": "https://live.metahub.space/logo/medium/tt42939636/img",
+    "description": "Kitauji High School's brass band finally reaches nationals. However, the soloist rivalry between Kumiko and Mayu fractures the entire ensemble, forcing Kumiko to make a pivotal choice both as band president and a musician.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Music"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "127 min",
+    "imdbRating": "8.8",
+    "cast": [
+      "Tomoyo Kurosawa",
+      "Ayaka Asai",
+      "Moe Toyota"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt42939636"
+    }
+  }
+}

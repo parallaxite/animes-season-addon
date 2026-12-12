@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt38201958",
+    "type": "movie",
+    "name": "Doraemon: New Nobita and the Castle of the Undersea Devil",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198368-uQ4yo55q9teU.jpg",
+    "background": "https://live.metahub.space/background/medium/tt38201958/img",
+    "logo": "https://live.metahub.space/logo/medium/tt38201958/img",
+    "description": "Nobita and friends finds a secret underwater castle packed with mysteries and riches. With Doraemon's high-tech gadgets, they dive into an ocean adventure mixing humor, teamwork, and imagination in a breathtaking aquatic world.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "102 min",
+    "imdbRating": "6.3",
+    "cast": [
+      "Wasabi Mizuta",
+      "Megumi Oohara",
+      "Yumi Kakazu"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38201958"
+    }
+  }
+}

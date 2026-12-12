@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt26224944",
+    "type": "movie",
+    "name": "Psycho-Pass: Providence",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153687-xB2x4toOz5MB.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153687-zzGUxK9faG7O.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt26224944/img",
+    "description": "While attending a meeting as a Chief Inspector of the Public Security Bureau, Akane Tsunemori received a report that an incident had occurred on a foreign vessel, and this was the beginning of a big and unexpected case.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Crime"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "121 min",
+    "imdbRating": "7.0",
+    "cast": [
+      "Z. Charles Bolton",
+      "Bradley Campbell",
+      "Chris Cason"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt26224944"
+    }
+  }
+}

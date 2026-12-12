@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "id": "tt31390266",
+    "type": "series",
+    "name": "TASUKETSU -Fate of the Majority-",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174070-mrec0spMuATz.jpg",
+    "background": "https://live.metahub.space/background/medium/tt31390266/img",
+    "logo": "https://live.metahub.space/logo/medium/tt31390266/img",
+    "description": "When a mysterious survival game called Tasuketsu suddenly begins, Saneatsu Narita and other survivors are forced to live under a brutal rule: the majority will be eliminated. Determined to defy the enigmatic Emperor behind the game, they obtain supernatural Special Rights and join forces to uncover the truth, challenge those controlling the game and reclaim their futures.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Drama",
+      "Mystery"
+    ],
+    "releaseInfo": "2024–2024",
+    "runtime": "23 min",
+    "imdbRating": "4.3",
+    "cast": [
+      "Yuto Uemura",
+      "Anna Nagase",
+      "Daisuke Ono"
+    ],
+    "videos": [
+      {
+        "id": "tt31390266:1:1",
+        "title": "Tomorrow",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-07-03T00:00:00.000Z",
+        "overview": "Saneatsu Narita’s ordinary school life is disrupted by a mysterious yes-or-no message. The following morning, Tokyo is transformed by an unexplained catastrophe, leaving Saneatsu and a handful of classmates searching for answers. They soon discover that they have been drawn into Tasuketsu, a deadly game controlled by the enigmatic Emperor.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/1/w780.jpg",
+        "moviedb_id": 5102414
+      },
+      {
+        "id": "tt31390266:1:2",
+        "title": "Good Intentions",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-07-10T00:00:00.000Z",
+        "overview": "Reeling from the consequences of the latest Tasuketsu vote, the remaining survivors search for the Emperor’s designated postbox and a way to fight back. As they learn more about the mysterious Rights that grant extraordinary abilities, hidden motives begin to emerge and trusting the people around them becomes increasingly difficult.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/2/w780.jpg",
+        "moviedb_id": 5454223
+      },
+      {
+        "id": "tt31390266:1:3",
+        "title": "Motion",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-07-17T00:00:00.000Z",
+        "overview": "After learning that a traitor may be hiding among their allies, Saneatsu secretly works with Saaya to uncover the truth. As they put their plan into motion, the investigation reveals an even greater threat involving a powerful special Right, placing Saneatsu in grave danger.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/3/w780.jpg",
+        "moviedb_id": 5454224
+      },
+      {
+        "id": "tt31390266:1:4",
+        "title": "Transition",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-07-24T00:00:00.000Z",
+        "overview": "Separated from Saneatsu and the others while fleeing, Omi and Kazuhiko are rescued by an eccentric boy with a powerful special Right. As they search for a way to reunite with their companions, the Emperor announces a new stage of Tasuketsu, bringing another dangerous change to the survival game.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/4/w780.jpg",
+        "moviedb_id": 5454225
+      },
+      {
+        "id": "tt31390266:1:5",
+        "title": "Nearby",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-08-14T00:00:00.000Z",
+        "overview": "Iruga demands that Saneatsu and his friends hand over Midō and Omi to him so that he can overthrow the Emperor. In return, he reveals the goal that he and his partner are pursuing. In Nerima, Sudō encounters his teacher, Shinozaki, but also Midō.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/5/w780.jpg",
+        "moviedb_id": 5454226
+      },
+      {
+        "id": "tt31390266:1:6",
+        "title": "Assemble",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-08-21T00:00:00.000Z",
+        "overview": "As Eren suddenly disappears and Rika joins the group, Saneatsu begins questioning why he cannot obtain a Special Right. Omi’s explanation of the Rights and the mysterious detention facility brings them closer to understanding the Emperor’s power, while Eren’s search leads to an unexpected encounter.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/6/w780.jpg",
+        "moviedb_id": 5454227
+      },
+      {
+        "id": "tt31390266:1:7",
+        "title": "Pass Down",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-08-28T00:00:00.000Z",
+        "overview": "Shaken by a series of troubling revelations, Saneatsu considers leaving the group, but his friends refuse to let him face the burden alone. To confirm Sudo’s theory about the Emperor’s whereabouts, they devise a plan to draw out someone who may possess the information they need.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/7/w780.jpg",
+        "moviedb_id": 5454229
+      },
+      {
+        "id": "tt31390266:1:8",
+        "title": "Operation",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-09-04T00:00:00.000Z",
+        "overview": "Saneatsu and the others finally obtain reliable information about the Emperor’s location and learn more about the powers surrounding Tasuketsu. With new allies joining their cause, the group prepares an ambitious operation to confront the Emperor and bring the deadly game to an end.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/8/w780.jpg",
+        "moviedb_id": 5454230
+      },
+      {
+        "id": "tt31390266:1:9",
+        "title": "Emperor",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-09-11T00:00:00.000Z",
+        "overview": "The operation to overthrow the Emperor finally begins. While their allies create a diversion against the vast army of puppets surrounding his tower and target key power stations, Saneatsu, Saaya, Omi and Ryuta use the opportunity to infiltrate the stronghold and move closer to confronting their mysterious enemy.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/9/w780.jpg",
+        "moviedb_id": 5454231
+      },
+      {
+        "id": "tt31390266:1:10",
+        "title": "Closing",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-09-18T00:00:00.000Z",
+        "overview": "Having reached the Emperor’s tower, Saneatsu finally comes face to face with the mastermind behind Tasuketsu. As the final vote begins, he and Saaya stake everything on defeating the Emperor and bringing the deadly survival game to an end.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/10/w780.jpg",
+        "moviedb_id": 5454232
+      },
+      {
+        "id": "tt31390266:1:11",
+        "title": "Foreboding",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-09-25T00:00:00.000Z",
+        "overview": "A month after the battle at the Emperor’s tower, Gobō and his allies struggle to maintain order by using a false Emperor as a deterrent. Their fragile stability is threatened when someone else suddenly claims the Emperor’s name on television, prompting them to investigate the mysterious broadcast.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/11/w780.jpg",
+        "moviedb_id": 5454233
+      },
+      {
+        "id": "tt31390266:1:12",
+        "title": "The Key",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-10-02T00:00:00.000Z",
+        "overview": "Brought to the group’s hideout, Raion comes face to face with the false Emperor and attempts to uncover his allies’ intentions. Before long, he is forced to reveal his own objective, while a mysterious figure calling herself the Queen interrupts a television broadcast with a declaration that threatens the fragile new order.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/12/w780.jpg",
+        "moviedb_id": 5454234
+      },
+      {
+        "id": "tt31390266:1:13",
+        "title": "Shock",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-10-09T00:00:00.000Z",
+        "overview": "After proving his abilities, Raion officially joins Gobō and the others. As the group prepares to confront the Queen’s forces, Raion, Sōma and Nishime head to the broadcasting station, where an unexpected enemy with a dangerous Special Right stands in their way.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/13/w780.jpg",
+        "moviedb_id": 5597213
+      },
+      {
+        "id": "tt31390266:1:14",
+        "title": "The Lie",
+        "season": 1,
+        "episode": 14,
+        "number": 14,
+        "released": "2024-10-16T00:00:00.000Z",
+        "overview": "After suffering a setback, the Queen reorganizes her forces and summons new allies to the fight. As Mutsuki moves against a rival group, Shinozaki grows suspicious of Raion’s remarkable abilities despite his young age, raising new questions about whom the group can truly trust.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/14/w780.jpg",
+        "moviedb_id": 5658532
+      },
+      {
+        "id": "tt31390266:1:15",
+        "title": "Interrogation",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2024-10-23T00:00:00.000Z",
+        "overview": "At the Emperor’s tower, Raion, Omi and Ryuta confront Meguru and Knight as they attempt to force their way inside. While Raion uses deception to gain the upper hand, Ryuta struggles against Knight’s formidable abilities, until unexpected reinforcements arrive and shift the balance of the fight.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/15/w780.jpg",
+        "moviedb_id": 5678202
+      },
+      {
+        "id": "tt31390266:1:16",
+        "title": "Comrade",
+        "season": 1,
+        "episode": 16,
+        "number": 16,
+        "released": "2024-10-30T00:00:00.000Z",
+        "overview": "Yagihashi and Sudo interrogate Mutsuki in hopes of uncovering more about the Queen and her forces. As Raion reflects on his place within the group, new information allows the others to reassess the situation and begin preparing their next major operation.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/16/w780.jpg",
+        "moviedb_id": 5678203
+      },
+      {
+        "id": "tt31390266:1:17",
+        "title": "The Scenario",
+        "season": 1,
+        "episode": 17,
+        "number": 17,
+        "released": "2024-11-06T00:00:00.000Z",
+        "overview": "As the Queen prepares for an all-out confrontation, unexpected allies join her cause. Meanwhile, Jin shares new information about a mysterious way of summoning Special Rights, and Sudo launches an ambitious operation to seal off Tokyo. The plan initially progresses, but a new power threatens to overturn their advantage.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/17/w780.jpg",
+        "moviedb_id": 5678204
+      },
+      {
+        "id": "tt31390266:1:18",
+        "title": "Covertness",
+        "season": 1,
+        "episode": 18,
+        "number": 18,
+        "released": "2024-11-13T00:00:00.000Z",
+        "overview": "With morale shaken after their failed operation, Gobō and the others receive unexpected information about the Queen’s forces. Their situation grows more dangerous when the Emperor resumes Tasuketsu, while a secret scheme within the Queen’s camp begins to create new tensions.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/18/w780.jpg",
+        "moviedb_id": 5678205
+      },
+      {
+        "id": "tt31390266:1:19",
+        "title": "Innocence",
+        "season": 1,
+        "episode": 19,
+        "number": 19,
+        "released": "2024-11-20T00:00:00.000Z",
+        "overview": "Raion questions Yagihashi and Sudo’s increasingly ruthless methods as tensions grow within the group. Meanwhile, the Emperor begins hunting down holders of powerful Rights across Tokyo, prompting Sudo to send Raion and Ryuta to confront the growing threat before his forces become even stronger.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/19/w780.jpg",
+        "moviedb_id": 5754039
+      },
+      {
+        "id": "tt31390266:1:20",
+        "title": "Loyalty",
+        "season": 1,
+        "episode": 20,
+        "number": 20,
+        "released": "2024-11-27T00:00:00.000Z",
+        "overview": "Working as a double agent, Raion infiltrates the Queen’s forces and uses Gobō’s ability to narrow down the location of their hideout. His mission becomes far more dangerous when the Queen tests his loyalty by ordering him to bring Sōma to her, forcing the group to consider a risky response.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/20/w780.jpg",
+        "moviedb_id": 5754040
+      },
+      {
+        "id": "tt31390266:1:21",
+        "title": "Either Fate, or a Miracle",
+        "season": 1,
+        "episode": 21,
+        "number": 21,
+        "released": "2024-12-04T00:00:00.000Z",
+        "overview": "Raion is devastated by the outcome of the operation to rescue Hikari and struggles with guilt over his role in the plan. Meanwhile, Hirayama and Fukami make their move within the Queen’s camp, but Kirishima’s intervention places their dangerous scheme in jeopardy.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/21/w780.jpg",
+        "moviedb_id": 5754041
+      },
+      {
+        "id": "tt31390266:1:22",
+        "title": "The Battlefront",
+        "season": 1,
+        "episode": 22,
+        "number": 22,
+        "released": "2024-12-11T00:00:00.000Z",
+        "overview": "New revelations about the origins of the Special Rights bring the conflict closer to its decisive stage. As the Queen and Emperor make their next move, the opposing forces converge on the Emperor’s tower, where the long-awaited final battle begins.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/22/w780.jpg",
+        "moviedb_id": 5818361
+      },
+      {
+        "id": "tt31390266:1:23",
+        "title": "Showdown",
+        "season": 1,
+        "episode": 23,
+        "number": 23,
+        "released": "2024-12-18T00:00:00.000Z",
+        "overview": "As the final battle intensifies, the false Emperor’s team uses carefully coordinated tactics to push through the Queen’s forces. Meanwhile, Raion joins Iruga in confronting the formidable Kirishima, putting a dangerous plan into motion that could determine the outcome of the conflict.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/23/w780.jpg",
+        "moviedb_id": 5829496
+      },
+      {
+        "id": "tt31390266:1:24",
+        "title": "Towards the Light",
+        "season": 1,
+        "episode": 24,
+        "number": 24,
+        "released": "2024-12-25T00:00:00.000Z",
+        "overview": "As the final battle reaches its climax, both sides turn to their most powerful remaining abilities. While the Queen prepares a decisive move, Raion makes one last attempt to reach the Emperor, hoping his words can change the course of the conflict before it is too late.",
+        "thumbnail": "https://episodes.metahub.space/tt31390266/1/24/w780.jpg",
+        "moviedb_id": 5829497
+      }
+    ]
+  }
+}

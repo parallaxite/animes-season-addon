@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt34810833",
+    "type": "movie",
+    "name": "Yohane the Parhelion: Sunshine in the Mirror Movie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178782-mku5CEwIWOhO.jpg",
+    "background": "https://live.metahub.space/background/medium/tt34810833/img",
+    "logo": "https://live.metahub.space/logo/medium/tt34810833/img",
+    "description": "As a spirited young girl, Yohane ventured into the big city with ambitious dreams of becoming a star. Two years later, she has yet to pass a single audition. Since Yohane cannot support herself alone, her mother invites her back home to discover something new that only she can do. With limited options and an empty wallet, Yohane reluctantly returns to Numazu, her hometown.  In the seaside town, Yohane reunites with her canine companion, Lailaps, and slowly settles in, opening a fortune-telling shop. She reconnects with old friends she had forgotten and meets new ones, all of whom help in her search for a unique purpose and meaningful path in life.  Unfortunately, all is not well for Yohane and the people of Numazu: a mysterious power is affecting the town and disrupting nature and wildlife. While forging stronger bonds with her newfound allies, Yohane devotes her summer to finding the magic that may help save Numazu.",
+    "genres": [
+      "Fantasy",
+      "Animation"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "99 min",
+    "cast": [
+      "Aika Kobayashi",
+      "Yoko Hikasa",
+      "Rikako Aida"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt34810833"
+    }
+  }
+}

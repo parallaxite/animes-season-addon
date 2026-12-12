@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "tt53363664",
+    "type": "movie",
+    "name": "Soreike! Anpanman: Pantan to Yakusoku no Hoshi",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206682-4WTTVkPfiVPh.png",
+    "background": "https://images.metahub.space/background/medium/tt53363664/img",
+    "logo": "https://images.metahub.space/logo/medium/tt53363664/img",
+    "description": "Pantan is a red panda who seeks to find the treasure thought to be in a rainbow star in the night sky, in order to keep a promise made to an adventurer long ago. When Pantan and Anpanman encounter each other, Anpanman lends his abilities to help out Pantan. (Source: Anime News Network)",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2026",
+    "cast": [
+      "Daiki Kanechika",
+      "Ryusei Nakao",
+      "Rintaro"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt53363664"
+    }
+  }
+}

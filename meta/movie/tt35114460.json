@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt35114460",
+    "type": "movie",
+    "name": "Scarlet",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185773-N7dLeWyB14VA.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185773-oshTxFDv12LH.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt35114460/img",
+    "description": "A medieval princess on a quest to avenge her father's death awakens in a realm between life and death, where she encounters an idealistic young man from the present day who shows her the possibility of a future free of bitterness ...",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "112 min",
+    "imdbRating": "6.2",
+    "cast": [
+      "Mana Ashida",
+      "Masaki Okada",
+      "Masachika Ichimura"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35114460"
+    }
+  }
+}

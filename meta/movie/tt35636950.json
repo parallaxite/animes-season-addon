@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt35636950",
+    "type": "movie",
+    "name": "Kaiju No. 8: Mission Recon",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179998-2QNb7f6oXGUI.jpg",
+    "background": "https://live.metahub.space/background/medium/tt35636950/img",
+    "logo": "https://live.metahub.space/logo/medium/tt35636950/img",
+    "description": "In a Kaiju-filled Japan, Kafka Hibino works in monster disposal. After reuniting with his childhood friend Mina Ashiro, a rising star in the anti-Kaiju Defense Force, he decides to pursue his abandoned dream of joining the Force, when he suddenly transforms into the powerful \"Kaiju No. 8.\" An action-packed recap of the first season of Kaiju No. 8 and a new original episode, Hoshina's Day Off.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "110 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Masaya Fukunishi",
+      "Wataru Katoh",
+      "Fairouz Ai"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35636950"
+    }
+  }
+}

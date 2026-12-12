@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "id": "tt38895862",
+    "type": "series",
+    "name": "Yowayowa Sensei",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185211-ewfgT5Cn99k0.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185211-2wkjFD6tz7l3.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt38895862/img",
+    "description": "Hiyori Hiwamura is known as the \"Scary Teacher,\" and if you offend her, she'll put a curse on you! Or at least that's what everyone believes. She's secretly a total softy who's deeply misunderstood, and once you see her sweet side, she'll put a different kind of spell on you.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2026–2026",
+    "imdbRating": "6.1",
+    "cast": [
+      "Kakeru Hatano",
+      "Marika Kouno"
+    ],
+    "videos": [
+      {
+        "id": "tt38895862:1:1",
+        "title": "Spooky Scary Sensei",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2026-04-11T00:00:00.000Z",
+        "overview": "Abikura is looking forward to a perfectly ordinary, uncomplicated school year. Unfortunately, his new teacher is anything but.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/1/w780.jpg",
+        "moviedb_id": 5983548
+      },
+      {
+        "id": "tt38895862:1:2",
+        "title": "Weak and Wimpy After School",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2026-04-18T00:00:00.000Z",
+        "overview": "Clearing up misunderstandings is easier said than done.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/2/w780.jpg",
+        "moviedb_id": 7139421
+      },
+      {
+        "id": "tt38895862:1:3",
+        "title": "Communicating By Touch",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2026-04-25T00:00:00.000Z",
+        "overview": "How can Akihito convince a truant student to come to school?",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/3/w780.jpg",
+        "moviedb_id": 7139423
+      },
+      {
+        "id": "tt38895862:1:4",
+        "title": "A Weak and Wimpy School Camp",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2026-05-02T00:00:00.000Z",
+        "overview": "Surely there would be numerous opportunities for Hiyori to grow closer to her students during a school camping trip. What could go wrong?",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/4/w780.jpg",
+        "moviedb_id": 7139424
+      },
+      {
+        "id": "tt38895862:1:5",
+        "title": "A Weak and Wimpy Date",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2026-05-09T00:00:00.000Z",
+        "overview": "Nothing untoward will occur once swimsuits are worn, right?",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/5/w780.jpg",
+        "moviedb_id": 7139425
+      },
+      {
+        "id": "tt38895862:1:6",
+        "title": "Weak and Wimpy Blackmail",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2026-05-16T00:00:00.000Z",
+        "overview": "Blackmail is such an ugly word. Kuguri prefers to think of it as getting the Photography Club up and running.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/6/w780.jpg",
+        "moviedb_id": 7139426
+      },
+      {
+        "id": "tt38895862:1:7",
+        "title": "A Weak and Wimpy Photography Training Camp (1)",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2026-05-23T00:00:00.000Z",
+        "overview": "The Photography Club is on a mission to take a photo of the best summer ever!",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/7/w780.jpg",
+        "moviedb_id": 7139427
+      },
+      {
+        "id": "tt38895862:1:8",
+        "title": "A Weak and Wimpy Photography Training Camp (2)",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2026-05-30T00:00:00.000Z",
+        "overview": "Mizuki and Akihito have a heart-to-heart. Later Hiyori deals with a sunburn.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/8/w780.jpg",
+        "moviedb_id": 7139428
+      },
+      {
+        "id": "tt38895862:1:9",
+        "title": "A Weak and Wimpy Fireworks Display",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2026-06-06T00:00:00.000Z",
+        "overview": "Hiyori confesses something that makes Akihito question how she really feels about him.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/9/w780.jpg",
+        "moviedb_id": 7139429
+      },
+      {
+        "id": "tt38895862:1:10",
+        "title": "A Weak and Wimpy \"Best Summer Ever\"",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2026-06-13T00:00:00.000Z",
+        "overview": "The best summer ever isn't about one moment. It's about spending time together.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/10/w780.jpg",
+        "moviedb_id": 7139431
+      },
+      {
+        "id": "tt38895862:1:11",
+        "title": "Strong and Sturdy Feelings",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2026-06-20T00:00:00.000Z",
+        "overview": "While Akihito's injury turns into a spectacle, Mizuki grapples with her feelings.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/11/w780.jpg",
+        "moviedb_id": 7139432
+      },
+      {
+        "id": "tt38895862:1:12",
+        "title": "A Weak and Wimpy Jump Rope Tournament",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2026-06-27T00:00:00.000Z",
+        "overview": "Hiyori is bound and determined to help her students win the sports day jump rope contest. Unfortunately for her, keeping up proves harder than expected.",
+        "thumbnail": "https://episodes.metahub.space/tt38895862/1/12/w780.jpg",
+        "moviedb_id": 7139433
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "id": "tt29141921",
+    "type": "series",
+    "name": "Tying the Knot with an Amagami Sister",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164172-GY2aqItIuqtR.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/164172-ceuofxXerReI.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt29141921/img",
+    "description": "Uryu Kamihate is a high school student hoping to enroll in Kyoto University’s medical school. After being taken in by the chief priest at Amagami Shrine, he is told he must marry one of three maiden sisters—Yae, Yuna, or Asahi—to live at, and one day inherit, the Amagami Shrine. Kamihate will need to sweep one of the maidens off her feet in this story of romance, friendship, and fun.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2024–2025",
+    "runtime": "24 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Ryota Suzuki",
+      "Sumire Uesaka",
+      "Kaede Hondo"
+    ],
+    "videos": [
+      {
+        "id": "tt29141921:1:1",
+        "title": "The Miracle Begins",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-10-02T00:00:00.000Z",
+        "overview": "A young man begins a new life at Amagami shrine, and meets the three sisters who live there.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/1/w780.jpg",
+        "moviedb_id": 5163003
+      },
+      {
+        "id": "tt29141921:1:2",
+        "title": "String Cranes at Midday",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-10-09T00:00:00.000Z",
+        "overview": "The sisters plot to drive Uryu away by making him do all the chores.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/2/w780.jpg",
+        "moviedb_id": 5415889
+      },
+      {
+        "id": "tt29141921:1:3",
+        "title": "A Tryst with the Gods",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-10-16T00:00:00.000Z",
+        "overview": "Uryu has marriage meetings with all three of the sisters.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/3/w780.jpg",
+        "moviedb_id": 5415890
+      },
+      {
+        "id": "tt29141921:1:4",
+        "title": "The Amagami Shrine Festival ~Connections~",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-10-23T00:00:00.000Z",
+        "overview": "The sisters are forced to get 5,000 people to come to their upcoming festival, or they'll have to sell the shrine.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/4/w780.jpg",
+        "moviedb_id": 5415892
+      },
+      {
+        "id": "tt29141921:1:5",
+        "title": "The Amagami Shrine Festival ~Blossoming~",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-10-30T00:00:00.000Z",
+        "overview": "Trouble strikes on the day of the festival! Will enough people come to save the shrine?",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/5/w780.jpg",
+        "moviedb_id": 5415893
+      },
+      {
+        "id": "tt29141921:1:6",
+        "title": "From Dawn till Dusk",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-11-06T00:00:00.000Z",
+        "overview": "Uryu reflects on what happened after the shrine festival, and Asahi offers to help find the answer to his question.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/6/w780.jpg",
+        "moviedb_id": 5415895
+      },
+      {
+        "id": "tt29141921:1:7",
+        "title": "Dream and Moon and Dream ~New Moon~",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-11-13T00:00:00.000Z",
+        "overview": "The sisters seek help from the priestess who trained them, but are met with an unexpected demand.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/7/w780.jpg",
+        "moviedb_id": 5415896
+      },
+      {
+        "id": "tt29141921:1:8",
+        "title": "Dream and Moon and Dream ~Half Moon~",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-11-20T00:00:00.000Z",
+        "overview": "Yae wonders about her future, while Asahi thinks of moving away.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/8/w780.jpg",
+        "moviedb_id": 5415897
+      },
+      {
+        "id": "tt29141921:1:9",
+        "title": "Dream and Moon and Dream ~Full Moon~",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-11-27T00:00:00.000Z",
+        "overview": "The girls give Yomiko the answer, and Uryu promises to support their dreams.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/9/w780.jpg",
+        "moviedb_id": 5415898
+      },
+      {
+        "id": "tt29141921:1:10",
+        "title": "Changing Clothes, Changing Hearts",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-12-04T00:00:00.000Z",
+        "overview": "With spring break over, Uryu unexpectedly finds himself at the same school as Yuna.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/10/w780.jpg",
+        "moviedb_id": 5415900
+      },
+      {
+        "id": "tt29141921:1:11",
+        "title": "The Real Reason for Staying Up Late ~Prelude~",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-12-11T00:00:00.000Z",
+        "overview": "As the sisters and Uryu go out for a late-night trip, Uryu wonders about something strange he found...",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/11/w780.jpg",
+        "moviedb_id": 5415902
+      },
+      {
+        "id": "tt29141921:1:12",
+        "title": "The Real Reason for Staying Up Late ~Connections~",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-12-18T00:00:00.000Z",
+        "overview": "The sisters, Makoto, and Uryu arrive at Inari Shrine, where Uryu has a strange experience.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/12/w780.jpg",
+        "moviedb_id": 5415903
+      },
+      {
+        "id": "tt29141921:1:13",
+        "title": "The Real Reason for Staying Up Late ~Love~",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-12-25T00:00:00.000Z",
+        "overview": "Uryu remembers how he first met Yae, and Yae makes a big decision.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/13/w780.jpg",
+        "moviedb_id": 5415904
+      },
+      {
+        "id": "tt29141921:1:14",
+        "title": "The Scales That Hold Wishes ~Loop~",
+        "season": 1,
+        "episode": 14,
+        "number": 14,
+        "released": "2025-01-15T00:00:00.000Z",
+        "overview": "Asahi is training for a marathon, but an unexpected rainstorm moves it to the day of a big festival at the shrine.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/14/w780.jpg",
+        "moviedb_id": 5415905
+      },
+      {
+        "id": "tt29141921:1:15",
+        "title": "The Scales That Hold Wishes ~Going Back~",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2025-01-22T00:00:00.000Z",
+        "overview": "After failing to escape from the time loop, Uryu is forced to consider what it is that Asahi really wants.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/15/w780.jpg",
+        "moviedb_id": 5415906
+      },
+      {
+        "id": "tt29141921:1:16",
+        "title": "The Scales That Hold Wishes ~Going Forward~",
+        "season": 1,
+        "episode": 16,
+        "number": 16,
+        "released": "2025-01-29T00:00:00.000Z",
+        "overview": "Asahi realizes what it is she really wants as the loop comes to an end.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/16/w780.jpg",
+        "moviedb_id": 5415907
+      },
+      {
+        "id": "tt29141921:1:17",
+        "title": "The Send-Off Fires and the Vow With the Gods",
+        "season": 1,
+        "episode": 17,
+        "number": 17,
+        "released": "2025-02-05T00:00:00.000Z",
+        "overview": "When Uryu's grades start to slip, the sisters make a decision.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/17/w780.jpg",
+        "moviedb_id": 5415908
+      },
+      {
+        "id": "tt29141921:1:18",
+        "title": "Nadeshiko Hide-and-Seek ~Switch~",
+        "season": 1,
+        "episode": 18,
+        "number": 18,
+        "released": "2025-02-12T00:00:00.000Z",
+        "overview": "Yuna and Uryu are forced to deal with a shocking occurrence.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/18/w780.jpg",
+        "moviedb_id": 5415909
+      },
+      {
+        "id": "tt29141921:1:19",
+        "title": "Nadeshiko Hide-and-Seek ~Worry~",
+        "season": 1,
+        "episode": 19,
+        "number": 19,
+        "released": "2025-02-19T00:00:00.000Z",
+        "overview": "While Yuna and Uryu get used to their new life, Yuna's best friend notices something is wrong.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/19/w780.jpg",
+        "moviedb_id": 5415910
+      },
+      {
+        "id": "tt29141921:1:20",
+        "title": "Nadeshiko Hide-and-Seek ~Attraction~",
+        "season": 1,
+        "episode": 20,
+        "number": 20,
+        "released": "2025-02-26T00:00:00.000Z",
+        "overview": "As the culture festival comes to a close, Yuna reflects on what really drives her.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/20/w780.jpg",
+        "moviedb_id": 5415912
+      },
+      {
+        "id": "tt29141921:1:21",
+        "title": "Shirahi's Mirage ~Divergence~",
+        "season": 1,
+        "episode": 21,
+        "number": 21,
+        "released": "2025-03-05T00:00:00.000Z",
+        "overview": "Shirahi is heartbroken when she sees the growing relationship between Uryu and the sisters.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/21/w780.jpg",
+        "moviedb_id": 5415913
+      },
+      {
+        "id": "tt29141921:1:22",
+        "title": "Shirahi's Mirage ~Feelings~",
+        "season": 1,
+        "episode": 22,
+        "number": 22,
+        "released": "2025-03-12T00:00:00.000Z",
+        "overview": "Uryu finds himself trapped in another world where he lives with Shirahi.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/22/w780.jpg",
+        "moviedb_id": 5415915
+      },
+      {
+        "id": "tt29141921:1:23",
+        "title": "Shirahi's Mirage ~Ties~",
+        "season": 1,
+        "episode": 23,
+        "number": 23,
+        "released": "2025-03-19T00:00:00.000Z",
+        "overview": "Uryu discovers the truth about what led him to this world.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/23/w780.jpg",
+        "moviedb_id": 5415917
+      },
+      {
+        "id": "tt29141921:1:24",
+        "title": "Tying the Knot with an Amagami Sister",
+        "season": 1,
+        "episode": 24,
+        "number": 24,
+        "released": "2025-03-26T00:00:00.000Z",
+        "overview": "Uryu and Shirahi make a choice about their future.",
+        "thumbnail": "https://episodes.metahub.space/tt29141921/1/24/w780.jpg",
+        "moviedb_id": 5415918
+      }
+    ]
+  }
+}

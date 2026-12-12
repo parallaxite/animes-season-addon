@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt22474136",
+    "type": "movie",
+    "name": "Digimon Adventure 02: The Beginning",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137310-vs8V9IrCHIZ2.jpg",
+    "background": "https://images.metahub.space/background/medium/tt22474136/img",
+    "logo": "https://images.metahub.space/logo/medium/tt22474136/img",
+    "description": "Daisuke, Miyako, Iori, Takeru Takashi, Hikari, and Ken must reconcile new responsibilities with their Digimon partners. But Rui Owada, a mysterious young man, appears claiming to be the first human to partner with a Digimon.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "87 min",
+    "imdbRating": "6.2",
+    "cast": [
+      "Fukujurou Katayama",
+      "Junko Noda",
+      "Arthur Lounsbery"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt22474136"
+    }
+  }
+}

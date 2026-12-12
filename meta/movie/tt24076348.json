@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt24076348",
+    "type": "movie",
+    "name": "The Feast of Amrita",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114606-QL8O50ivpnFy.jpg",
+    "background": "https://live.metahub.space/background/medium/tt24076348/img",
+    "logo": "https://live.metahub.space/logo/medium/tt24076348/img",
+    "description": "The story centers on a high school girl named Tamahi, who encounters strange creatures while navigating a gigantic apartment building.",
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Fantasy",
+      "Horror"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "48 min",
+    "imdbRating": "5.3",
+    "cast": [
+      "Maaya Uchida",
+      "Mamiko Noto",
+      "Kana Hanazawa"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt24076348"
+    }
+  }
+}

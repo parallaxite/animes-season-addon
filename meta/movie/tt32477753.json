@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt32477753",
+    "type": "movie",
+    "name": "Zegapain STA",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168998-8IbwA7PFfgIt.jpg",
+    "background": "https://live.metahub.space/background/medium/tt32477753/img",
+    "logo": "https://live.metahub.space/logo/medium/tt32477753/img",
+    "description": "Reminiscence compiles the events of the TV show and compilation film. Olta Moda brings us a new story set after the end of Zegapain.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Romance",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "90 min",
+    "imdbRating": "5.2",
+    "cast": [
+      "Shintaro Asanuma",
+      "Kana Hanazawa",
+      "Ayako Kawasumi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32477753"
+    }
+  }
+}

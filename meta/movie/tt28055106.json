@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt28055106",
+    "type": "movie",
+    "name": "Kaina of the Great Snow Sea: Star Sage",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159886-1P6KzRTSsX5E.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159886-E2G7bRmTmm0p.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt28055106/img",
+    "description": "Kaina returns to the icy Canopy, unsure of what he should do next. He and Ririha have brought peace to Atland and Valghia through an alliance. Now supplies run low, and the people need answers. Kaina, Ririha, and their small party set out to cross the snow in search of the great orbital spire tree. This is the first step to saving their people. Join Kaina on an expedition to save mankind!",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "100 min",
+    "imdbRating": "6.4",
+    "cast": [
+      "Yoshimasa Hosoya",
+      "Rie Takahashi",
+      "Ayumu Murase"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt28055106"
+    }
+  }
+}

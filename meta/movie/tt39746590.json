@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "tt39746590",
+    "type": "movie",
+    "name": "First Line",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211328-iaJOg7W0JeTO.jpg",
+    "background": "https://live.metahub.space/background/medium/tt39746590/img",
+    "logo": "https://live.metahub.space/logo/medium/tt39746590/img",
+    "description": "Young animator Mito feels trapped between the demands of a difficult sequence, a tight deadline, debilitating self-doubt, and a seemingly deranged director. Sometimes the only way to get to the other side is to charge right through.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "9 min",
+    "cast": [
+      "Mutsumi Tamura",
+      "Shirou Saitou"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt39746590"
+    }
+  }
+}

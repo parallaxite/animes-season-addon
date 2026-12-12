@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt36551651",
+    "type": "movie",
+    "name": "Dragon Heart: Adventures Beyond This World",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186935-WPDw5KNiCSGb.png",
+    "background": "https://live.metahub.space/background/medium/tt36551651/img",
+    "logo": "https://live.metahub.space/logo/medium/tt36551651/img",
+    "description": "Two teenagers get drowned in the river. To come back to life, they have to explore the spirit world and find their purpose and mission in life. Their adventure starts from hell and continues into Shambhala and beyond. Can they come back to life?",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Family"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "119 min",
+    "imdbRating": "4.9",
+    "cast": [
+      "Yusuke Kobayashi",
+      "Masumi Asano",
+      "Shigeru Chiba"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36551651"
+    }
+  }
+}

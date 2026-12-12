@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt28284668",
+    "type": "movie",
+    "name": "Go! Anpanman: Roboly and the Warming Present",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b175152-YXxZfWW0PmBk.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/175152-CgDVXXWIBZZk.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt28284668/img",
+    "description": "",
+    "genres": [
+      "Animation",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "64 min",
+    "cast": [
+      "Mirei Kiritani",
+      "Keiko Toda",
+      "Ryusei Nakao"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt28284668"
+    }
+  }
+}

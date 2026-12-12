@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "id": "tt27187061",
+    "type": "movie",
+    "name": "Pretty Cure All Stars F",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159429-qxuWHkvSyTHz.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159429-FHQdTtIatyZU.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt27187061/img",
+    "description": "Pretty Cure All Stars F is a Japanese magical girl anime film and a part of the Pretty Cure franchise, celebrating its 20th anniversary.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "73 min",
+    "imdbRating": "6.4",
+    "cast": [
+      "Akira Sekine",
+      "Ai Kakuma",
+      "Maaya Sakamoto"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt27187061"
+    }
+  }
+}

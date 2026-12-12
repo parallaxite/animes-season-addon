@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "tt42411584",
+    "type": "movie",
+    "name": "Watashi wa Anata o Shiranai",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176373-355WYOUefrCt.jpg",
+    "background": "https://images.metahub.space/background/medium/tt42411584/img",
+    "logo": "https://images.metahub.space/logo/medium/tt42411584/img",
+    "description": "Yuhei Nishiyama is all alone in his life, with nobody around him including any family. He works quietly, but diligently and lives according to his own routine. He has lived without ever feeling lonely. However, his life changes af...",
+    "genres": [
+      "Supernatural"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "125 min",
+    "imdbRating": "6.2",
+    "cast": [],
+    "behaviorHints": {
+      "defaultVideoId": "tt42411584"
+    }
+  }
+}

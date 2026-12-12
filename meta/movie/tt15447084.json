@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt15447084",
+    "type": "movie",
+    "name": "My Next Life as a Villainess: All Routes Lead to Doom! The Movie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx139359-JiHbeMddI3mx.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139359-cMY4oZv7Vra3.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt15447084/img",
+    "description": "Catarina comes across a traveling circus and meets Aaqil. She must uncover the truth and avoid doom flags!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Fantasy",
+      "Romance"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "90 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Maaya Uchida",
+      "Shouta Aoi",
+      "Miho Okasaki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt15447084"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt43598694",
+    "type": "movie",
+    "name": "Umamusume: Pretty Derby - Road to the Top Movie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176299-gh7aI0EkiVLT.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176299-dtVaXMPJWVrF.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt43598694/img",
+    "description": "Theatrical version of Uma Musume: Pretty Derby - ROAD TO THE TOP which includes new extra scenes.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "98 min",
+    "imdbRating": "8.4",
+    "cast": [
+      "Kanna Nakamura",
+      "Hitomi Sasaki",
+      "Sora Tokui"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt43598694"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt32591517",
+    "type": "movie",
+    "name": "Into the Mortal World",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185117-xHOWz2E7f0K1.jpg",
+    "background": "https://images.metahub.space/background/medium/tt32591517/img",
+    "logo": "https://images.metahub.space/logo/medium/tt32591517/img",
+    "description": "Adaptation of the classic fairy tale, the descendants of Niu Lang and Zhi Nv continue to write a new adventure.",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "118 min",
+    "imdbRating": "7.0",
+    "cast": [
+      "Xin Li",
+      "Xiaoyu Liu",
+      "Tom Fu"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32591517"
+    }
+  }
+}

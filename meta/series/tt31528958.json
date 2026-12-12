@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "id": "tt31528958",
+    "type": "series",
+    "name": "Honey Lemon Soda",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx175443-QpmlCJt47Rp9.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/175443-g0uKvQh9uFe1.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt31528958/img",
+    "description": "After middle school, with its bullying and nicknames, Uka Ishimori is excited for a fresh start at Hachimitsu High School. Kai Miura, a cool and uninhibited boy, sits next to her in class. Uka remembers she met Kai in middle school and with a single word, he had convinced her to attend Hachimitsu. Though he’s popular, Kai supports Uka in her efforts to fit in with her new classmates.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2025–2025",
+    "runtime": "23 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Kana Ichinose",
+      "Shogo Yano",
+      "Rie Takahashi"
+    ],
+    "videos": [
+      {
+        "id": "tt31528958:1:1",
+        "title": "Because I Met You",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2025-01-09T00:00:00.000Z",
+        "overview": "After a bad experience in junior high, where her social anxiety was worsened by bullying, Uka Ishimori decides to change herself and the way she lives her life. Her first step is applying to Hachimitsu High School. Its attractions? A more relaxed school atmosphere, and the gruff but handsome Kai Miura.",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/1/w780.jpg",
+        "moviedb_id": 5185531
+      },
+      {
+        "id": "tt31528958:1:2",
+        "title": "Turning Into a Treasure",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2025-01-16T00:00:00.000Z",
+        "overview": "Uka displays some hidden talents that even she didn't know about. Meanwhile, Kai is being strangely mean to her her for some reason... Is it a misguided attempt to keep her safe?",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/2/w780.jpg",
+        "moviedb_id": 5871892
+      },
+      {
+        "id": "tt31528958:1:3",
+        "title": "Our Little Secret",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2025-01-23T00:00:00.000Z",
+        "overview": "Uka's happier than she ever dreamed. It's all new friends and new miracles until an incident on a school trip.",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/3/w780.jpg",
+        "moviedb_id": 5871893
+      },
+      {
+        "id": "tt31528958:1:4",
+        "title": "However Distant We May Be",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2025-01-30T00:00:00.000Z",
+        "overview": "Uka struggles to open up to her class about her past. A friend of Kai's undermines her confidence further.",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/4/w780.jpg",
+        "moviedb_id": 5871894
+      },
+      {
+        "id": "tt31528958:1:5",
+        "title": "A Great Person",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2025-02-06T00:00:00.000Z",
+        "overview": "Uka has a revelation about her own psychology thanks to Serina, Kai's ex-girlfriend.",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/5/w780.jpg",
+        "moviedb_id": 5871895
+      },
+      {
+        "id": "tt31528958:1:6",
+        "title": "In the Future, Too...",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2025-02-13T00:00:00.000Z",
+        "overview": "Uka and her friends are working hard on the culture festival. She's determined to make their café a success!",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/6/w780.jpg",
+        "moviedb_id": 5871896
+      },
+      {
+        "id": "tt31528958:1:7",
+        "title": "I’m Sorry I Love Him",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2025-02-20T00:00:00.000Z",
+        "overview": "Uka and Serina struggle to open up about their feelings. Can they figure it out over summer break?",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/7/w780.jpg",
+        "moviedb_id": 5871897
+      },
+      {
+        "id": "tt31528958:1:8",
+        "title": "Summon the Courage",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2025-02-27T00:00:00.000Z",
+        "overview": "It's summer break! Uka, Serina, and Kai all summon their courage and communicate.",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/8/w780.jpg",
+        "moviedb_id": 5871898
+      },
+      {
+        "id": "tt31528958:1:9",
+        "title": "Goodbye, Bumbling Self",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2025-03-06T00:00:00.000Z",
+        "overview": "Uka's father is concerned about Hachimitsu High again. Can he be convinced that it's the right place for her?",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/9/w780.jpg",
+        "moviedb_id": 5871899
+      },
+      {
+        "id": "tt31528958:1:10",
+        "title": "The Side of You No One Knows",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2025-03-13T00:00:00.000Z",
+        "overview": "Uka ponders the nature of her relationship with Kai. What are they to each other?",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/10/w780.jpg",
+        "moviedb_id": 5871900
+      },
+      {
+        "id": "tt31528958:1:11",
+        "title": "Feelings Burst Free",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2025-03-20T00:00:00.000Z",
+        "overview": "Everyone in Uka's class is discussing love. Is it better to hide your feelings, or let them fly free?",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/11/w780.jpg",
+        "moviedb_id": 5871901
+      },
+      {
+        "id": "tt31528958:1:12",
+        "title": "Honey Lemon Soda",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2025-03-27T00:00:00.000Z",
+        "overview": "Uka and Kai try to figure out the new development in their relationship... as the whole school watches.",
+        "thumbnail": "https://episodes.metahub.space/tt31528958/1/12/w780.jpg",
+        "moviedb_id": 5871902
+      }
+    ]
+  }
+}

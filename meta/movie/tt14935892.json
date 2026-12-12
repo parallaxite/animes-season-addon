@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt14935892",
+    "type": "movie",
+    "name": "Maboroshi",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136149-jUxwgmQ5Rite.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/136149-p8EcrlUdaanh.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt14935892/img",
+    "description": "Following an explosion at a factory that mysteriously freezes a town in time, two students encounter a mysterious feral child, spurring an impulse of love fueled by the frustration of their daily lives that begins to upend their w...",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "112 min",
+    "imdbRating": "6.4",
+    "cast": [
+      "Jun&apos;ya Enoki",
+      "Reina Ueda",
+      "Misaki Kuno"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt14935892"
+    }
+  }
+}

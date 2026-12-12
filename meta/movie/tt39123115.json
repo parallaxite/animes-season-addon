@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt39123115",
+    "type": "movie",
+    "name": "Detective Conan: Fallen Angel of the Highway",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198369-80jGPuTziEa7.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198369-MmvnBvHzuB3D.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt39123115/img",
+    "description": "When a string of deadly highway incidents begin, Conan Edogawa's investigations point towards an orchestrated plot rather than mere accidents. As he uncovers a conspiracy involving hidden identities and advanced technology, the case escalates into a high-speed race against time to stop a calculating mastermind before more lives are lost.",
+    "genres": [
+      "Action",
+      "Animation",
+      "Mystery",
+      "Crime"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "109 min",
+    "imdbRating": "6.1",
+    "cast": [
+      "Minami Takayama",
+      "Miyuki Sawashiro",
+      "Wakana Yamazaki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt39123115"
+    }
+  }
+}

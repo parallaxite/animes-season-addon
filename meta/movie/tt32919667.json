@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt32919667",
+    "type": "movie",
+    "name": "Love Live! Nijigasaki High School Idol Club Final Chapter Part 1",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166476-2MRsdtwMRZxR.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166476-kdLxHyubeMja.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32919667/img",
+    "description": "The first in a trilogy of Love Live! Nijigasaki Gakuen School Idol Doukoukai films that continues the story beyond season two and the OVA.",
+    "genres": [
+      "Music",
+      "Animation"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "67 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Hinaki Yano",
+      "Aguri Oonishi",
+      "Mayu Sagara"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32919667"
+    }
+  }
+}

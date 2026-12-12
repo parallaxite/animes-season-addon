@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt27521477",
+    "type": "movie",
+    "name": "Detective Conan: Black Iron Submarine",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx156841-eCdzTqfaqNb7.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156841-BV1wjpf495Lp.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt27521477/img",
+    "description": "After the Black Organization kidnaps his friend Ai Haibara, Detective Conan is forced to rescue her on a mysterious submarine while uncovering the organization's secrets within the confined space.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "110 min",
+    "imdbRating": "7.2",
+    "cast": [
+      "Minami Takayama",
+      "Megumi Hayashibara",
+      "Rikiya Koyama"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt27521477"
+    }
+  }
+}

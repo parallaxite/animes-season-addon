@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt35658228",
+    "type": "movie",
+    "name": "Zombie Land Saga: Yumeginga Paradise",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx140337-8EtbiPurofcC.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140337-4bbYMgRfHPEe.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt35658228/img",
+    "description": "It’s an alien vs. zombie showdown! Zombie idol group Franchouchou is ready to rock the upcoming Saga Expo—until an alien spaceship appears and rains destruction. As if things couldn’t get any worse, the legendary Tae Yamada regains consciousness and announces her intention to go solo to stop the invasion. With Franchouchou scattered and Earth in peril, can the group reunite in time to save Saga?",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Music",
+      "Action"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "121 min",
+    "imdbRating": "7.6",
+    "cast": [
+      "Kaede Hondo",
+      "Asami Tano",
+      "Risa Taneda"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35658228"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "id": "tt21962510",
+    "type": "series",
+    "name": "Ayakashi Triangle",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142849-TXRh2tW2fu08.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142849-TvVtaMcbqQdJ.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt21962510/img",
+    "description": "Japan may be brimming with mysterious monsters called ayakashi, but they have a special exorcist ninja force to counter the threat! Young exorcist ninja Matsuri spends his days fighting ayakashi to protect his childhood friend Suzu. But when an ayakashi cat named Shirogane shows up, things get turned upside down!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2023–2023",
+    "runtime": "24 min",
+    "imdbRating": "5.7",
+    "cast": [
+      "Shoya Chiba",
+      "Miyu Tomita",
+      "Kana Ichinose"
+    ],
+    "videos": [
+      {
+        "id": "tt21962510:0:1",
+        "title": "Special Recap",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-03-21T00:00:00.000Z",
+        "overview": "Shirogane presents this recap episode, filled with his greatest (?) moments. After these 24 minutes, you will understand how truly great his is… maybe.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/0/1/w780.jpg",
+        "moviedb_id": 4308308
+      },
+      {
+        "id": "tt21962510:1:1",
+        "title": "Matsuri, Suzu, and Ayakashi",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-01-10T00:00:00.000Z",
+        "overview": "Matsuri, an exorcist ninja, encounters Shirogane, an ayakashi targeting his childhood friend, Suzu, who seems to have something \"special\" about her.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/1/w780.jpg",
+        "moviedb_id": 3398271
+      },
+      {
+        "id": "tt21962510:1:2",
+        "title": "Girl Friend",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2023-01-17T00:00:00.000Z",
+        "overview": "Having had Gender Swap Awakened cast on him, Matsuri enters high school as a girl. There, Shirogane attacks in a bid to take the God-Sealing Scroll, but the ayakashi Tadare goes after Suzu instead. Matsuri saves her and decides to become on of Suzu's girl friends.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/2/w780.jpg",
+        "moviedb_id": 4150135
+      },
+      {
+        "id": "tt21962510:1:3",
+        "title": "The Speedster Exorcist Ninja",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2023-01-24T00:00:00.000Z",
+        "overview": "Suzu makes Suzu-dumplings, trying to become friends with Shirogane. Matsuri sees her and reminisces about the times he admired her for her ability to befriend ayakashi. That's when they get a visit from the Lightning-Fast Exorcist Ninja, Ninokuru Souga.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/3/w780.jpg",
+        "moviedb_id": 4150136
+      },
+      {
+        "id": "tt21962510:1:4",
+        "title": "The Melancholy of the Ayakashi Medium",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2023-01-31T00:00:00.000Z",
+        "overview": "Matsuri does his best to fit in as one of Suzu's girl friends, but he doesn't know how to act around Yayoi and Lucy. Yayoi, in turn, wants to get to know Matsuri better too, but she keeps tripping and getting up close and personal, which complciates matters. She believes Matsuri despises her now, but the cause was actually an ayakashi!",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/4/w780.jpg",
+        "moviedb_id": 4150137
+      },
+      {
+        "id": "tt21962510:1:5",
+        "title": "Omokage",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2023-03-07T00:00:00.000Z",
+        "overview": "The Suzu that showed up in Matsuri's room was actually an omokage shadow, a cloning ayakashi. What's more, it's still wandering around somewhere, which poses a real threat to Suzu's life. Matsuri and Shirogane frantically scour the town for it.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/5/w780.jpg",
+        "moviedb_id": 4150138
+      },
+      {
+        "id": "tt21962510:1:6",
+        "title": "Those Who See, and Those Who Can't",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2023-03-14T00:00:00.000Z",
+        "overview": "Lucy shows Matsuri and Suzu a photo she took, which seems to be a spirit photo! Captured in it is an \"Ikon\" a cluster of human resentment, which then proceeds to possess Lucy herself. Matsuri must find a way to exorcise the ayakashi and protect her!",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/6/w780.jpg",
+        "moviedb_id": 4150139
+      },
+      {
+        "id": "tt21962510:1:7",
+        "title": "Utagawa Garaku",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2023-08-22T00:00:00.000Z",
+        "overview": "Matsuri and Suzu receive a visit from a traveling artist, and he has a surprise or two in store for them!",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/7/w780.jpg",
+        "moviedb_id": 4150140
+      },
+      {
+        "id": "tt21962510:1:8",
+        "title": "Her First",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-08-29T00:00:00.000Z",
+        "overview": "Suzu's experiment leads to Matsuri's gear malfunctioning, so they decide to pay a visit to expert artisan, Korogi Reo.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/8/w780.jpg",
+        "moviedb_id": 4150141
+      },
+      {
+        "id": "tt21962510:1:9",
+        "title": "An Encounter With 'Him'?",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-09-05T00:00:00.000Z",
+        "overview": "UFOs, catnip, incense, and alerts galore! After the visit to the Korogi store, Matsuri has high expectations for his new ninja gear. But he doesn't expect what happens while he's trying it out!",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/9/w780.jpg",
+        "moviedb_id": 4150142
+      },
+      {
+        "id": "tt21962510:1:10",
+        "title": "The Enticing Boy",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2023-09-12T00:00:00.000Z",
+        "overview": "A pretty boy transfers into school and asks Suzu for help with an ayakashi, but things take a scary turn.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/10/w780.jpg",
+        "moviedb_id": 4150143
+      },
+      {
+        "id": "tt21962510:1:11",
+        "title": "The Spirit of Harmony",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2023-09-19T00:00:00.000Z",
+        "overview": "The battle with the Jinyo intensifies, and Shirogane has to fend him off with Suzu in tow!",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/11/w780.jpg",
+        "moviedb_id": 4150144
+      },
+      {
+        "id": "tt21962510:1:12",
+        "title": "Kanade Suzu, the King of Ayakashi",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2023-09-26T00:00:00.000Z",
+        "overview": "Having lost his powers, Shirogane now has a problem he has to deal with, and a proposition for Suzu and Matsuri.",
+        "thumbnail": "https://episodes.metahub.space/tt21962510/1/12/w780.jpg",
+        "moviedb_id": 4150145
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt22868844",
+    "type": "movie",
+    "name": "Black Clover: Sword of the Wizard King",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131680-gjs8mMQPmkOQ.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131680-6jyC01S1Gila.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt22868844/img",
+    "description": "In a world where magic is everything, Asta, a boy who was born with no magic, aims to become the \"Wizard King\" to overcome adversity, prove his power and keep his oath with his friends.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "113 min",
+    "imdbRating": "7.4",
+    "cast": [
+      "Gakuto Kajiwara",
+      "Nobunaga Shimazaki",
+      "Kana Yûki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt22868844"
+    }
+  }
+}

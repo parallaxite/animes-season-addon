@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt3398540",
+    "type": "movie",
+    "name": "Mookie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153658-KVnjW77cQw3y.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153658-7MePQPgSHrH1.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt3398540/img",
+    "description": "A talking chimp, a jolly monk and a boxer on the run make an unlikely team in this French comedy for children. Brother Benoit, a French monk working with underprivileged youth in Mexico, one day finds a sick chimpanzee in need of water and medical attention. He brings the chimp back to his mission and nurses her back to health, naming her Mookie. A year later, Brother Benoit discovers Mookie can not only play basketball, but she can talk, the result of an exposure to radiation from a meteor crash. Primate experts from America are eager to get their hands on the little ape, but the Brother will allow no experiments to be performed on her. The Brother recruits Antoine, a boxer down on his luck, to help Mookie and the Brother flee to Mexico City, but when it turns out Antoine is wanted by the Mexican Mafia for not throwing a fight, all three must make tracks to insure their safety.",
+    "genres": [
+      "Comedy"
+    ],
+    "releaseInfo": "1998",
+    "runtime": "87 min",
+    "imdbRating": "8.7",
+    "cast": [
+      "Éric Cantona",
+      "Jacques Villeret",
+      "Emiliano Suarez"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt3398540"
+    }
+  }
+}

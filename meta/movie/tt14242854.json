@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt14242854",
+    "type": "movie",
+    "name": "House In Time",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169375-ikuyrUsZf3u4.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169375-EVWqdpiqFY4n.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt14242854/img",
+    "description": "A single mother recovering from a nervous breakdown returns to her childhood home and unexpectedly discovers doorways through time into her past.",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "83 min",
+    "imdbRating": "6.9",
+    "cast": [
+      "Mindy Gilkerson",
+      "Chimmie Hernandez",
+      "Scott Hix"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt14242854"
+    }
+  }
+}

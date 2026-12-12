@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt16369708",
+    "type": "movie",
+    "name": "The Imaginary",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142494-HsEsBP0sgsa2.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142494-ZaKLoBbhC3ZH.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt16369708/img",
+    "description": "Rudger is a boy no one can see, imagined by Amanda to share her thrilling make-believe adventures. When Rudger arrives alone at The Town of Imaginaries, where forgotten Imaginaries live and find work, he faces a mysterious threat.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "108 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Kokoro Terada",
+      "Rio Suzuki",
+      "Sakura Andô"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt16369708"
+    }
+  }
+}

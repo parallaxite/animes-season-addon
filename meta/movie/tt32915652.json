@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt32915652",
+    "type": "movie",
+    "name": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113971-GIit95PnSGvt.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113971-7eng3KOIdzqS.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32915652/img",
+    "description": "Hathaway Noa plans his attack on the Adelaide Conference while Federation officer Kenneth Sleg prepares to defend it. With each man pursuing his own goal, Gigi Andalucia heads to Hong Kong to fulfill a role of her own.",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "War",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "115 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Kensho Ono",
+      "Reina Ueda",
+      "Junichi Suwabe"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32915652"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "tt33615466",
+    "type": "movie",
+    "name": "Nintama Rantarō: Invincible Master of the Dokutake Ninja",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx175138-SLaKyfkWnY0y.png",
+    "background": "https://live.metahub.space/background/medium/tt33615466/img",
+    "logo": "https://live.metahub.space/logo/medium/tt33615466/img",
+    "description": "At the Ninjutsu Academy, Doi teaches young ninjas known as \"Nintama.\" One day, he goes out for a battle against a ninja from the rival clan, but vanishes without a trace. The Nintamas worry for Doi's safety. At the same time, the Academy receives troubling news that their rivals at Dokutake Castle may be scheming something.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Drama",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "90 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Minami Takayama",
+      "Mayumi Tanaka",
+      "Teiyu Ichiryusai"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt33615466"
+    }
+  }
+}

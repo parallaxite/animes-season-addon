@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt14523706",
+    "type": "movie",
+    "name": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx133007-5gOUXDvzxy9S.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133007-NkSVqsR7CTgT.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt14523706/img",
+    "description": "After the events of Rebellion, the world appears to be in balance—but that peace is fragile. As a new threat connected to Walpurgisnacht emerges, Homura Akemi is forced to face the consequences of her choices and question how far she is willing to go to protect Madoka.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Mystery",
+      "Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "120 min",
+    "cast": [
+      "Aoi Yuki",
+      "Chiwa Saito",
+      "Eri Kitamura"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt14523706"
+    }
+  }
+}

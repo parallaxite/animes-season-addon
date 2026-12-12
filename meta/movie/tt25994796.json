@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt25994796",
+    "type": "movie",
+    "name": "Detective Conan: Episode of Ai Haibara - Black Iron Mystery Train",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158997-9HkllZFhiV5K.png",
+    "background": "https://images.metahub.space/background/medium/tt25994796/img",
+    "logo": "https://images.metahub.space/logo/medium/tt25994796/img",
+    "description": "The movie will focus on Ai Haibara's past and will reconstruct the Mystery Train arc from the television anime.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Crime"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "91 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Megumi Hayashibara",
+      "Yukitoshi Hori",
+      "Ken&apos;ichi Ogata"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt25994796"
+    }
+  }
+}

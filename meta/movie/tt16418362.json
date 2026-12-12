@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt16418362",
+    "type": "movie",
+    "name": "Gridman Universe",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142684-Ce7iZaaqO35y.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142684-bP6AQuVuEDxy.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt16418362/img",
+    "description": "Follows Yuta who repeatedly drew and then erased Gridman in his notebook, which he vaguely remembers. Then he decided to confess his feelings to Rikka, and their life in such a peaceful world begins to crumble with a roar.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "118 min",
+    "imdbRating": "6.9",
+    "cast": [
+      "Chika Anzai",
+      "Miyuu Ayase",
+      "Nobutoshi Canna"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt16418362"
+    }
+  }
+}

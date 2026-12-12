@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt18562094",
+    "type": "movie",
+    "name": "Mr. Osomatsu: The Soulful Takoyaki Party and the Legendary Sleepover",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx135178-nWYVn4A5ftWe.jpg",
+    "background": "https://live.metahub.space/background/medium/tt18562094/img",
+    "logo": "https://live.metahub.space/logo/medium/tt18562094/img",
+    "description": "The Matsuno sextuplets invite Totoko to their house for a takoyaki party that ends up turning into a sleepover.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "59 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Takahiro Sakurai",
+      "Yuichi Nakamura",
+      "Hiroshi Kamiya"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt18562094"
+    }
+  }
+}

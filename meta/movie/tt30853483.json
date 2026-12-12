@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt30853483",
+    "type": "movie",
+    "name": "Collar x Malice Movie: Deep Cover",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109821-CmsUKhwlaMW3.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/109821-08T8HCP9SB70.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt30853483/img",
+    "description": "Shinjuku descends into mayhem when a sinister underground group terrorizes its citizens. Civil order threatens to collapse from the chaos.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "55 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Masakazu Morita",
+      "Yûki Kaji",
+      "Soma Saito"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt30853483"
+    }
+  }
+}

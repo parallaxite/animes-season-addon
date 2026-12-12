@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt27626792",
+    "type": "movie",
+    "name": "Komada – A Whisky Family",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164293-cO2azRMUFry8.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/164293-1ZEskbpX5zTh.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt27626792/img",
+    "description": "Kotaro visits Komada Distillery for a project on Japanese craft whisky. Led by young female president Rui, who took over the family business, the distillery works hard to reproduce its signature whisky, Koma, which they had to stop making years ago. However, not to mention financial backing, too many clues are missing to revive the once lost whisky.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "91 min",
+    "imdbRating": "6.5",
+    "cast": [
+      "Saori Hayami",
+      "Kensho Ono",
+      "Maaya Uchida"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt27626792"
+    }
+  }
+}

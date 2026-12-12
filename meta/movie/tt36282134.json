@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt36282134",
+    "type": "movie",
+    "name": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179874-XT4IXUuAeixL.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179874-0ImYSGAc7kcX.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt36282134/img",
+    "description": "When tragedy strikes within the walls of the Ōoku, twisted human passions and festering grudges spawn the Medicine Seller's most fearsome opponent yet.",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Mystery"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "88 min",
+    "imdbRating": "7.1",
+    "cast": [
+      "Hiroshi Kamiya",
+      "Atsumi Tanezaki",
+      "Miyu Irino"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36282134"
+    }
+  }
+}

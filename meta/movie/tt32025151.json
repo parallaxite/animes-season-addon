@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt32025151",
+    "type": "movie",
+    "name": "SINoALICE: The Very Last Story",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186764-xza3eXsvxNz2.png",
+    "background": "https://live.metahub.space/background/medium/tt32025151/img",
+    "logo": "https://live.metahub.space/logo/medium/tt32025151/img",
+    "description": "The characters from SinoAlice face off against Parrah and Noya.",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Drama"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "64 min",
+    "imdbRating": "6.2",
+    "cast": [
+      "Mao Ichimichi",
+      "Reina Ueda",
+      "Rika Tachibana"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32025151"
+    }
+  }
+}

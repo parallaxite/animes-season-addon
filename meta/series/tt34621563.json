@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "id": "tt34621563",
+    "type": "series",
+    "name": "Sorairo Utility",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174596-GbgKrUtBBuIg.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174596-SAOws7ULFCTo.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt34621563/img",
+    "description": "High schooler Minami, ready to become the protagonist in her own story, runs away from school and finds golf at a driving range.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2025–2025",
+    "runtime": "24 min",
+    "imdbRating": "6.5",
+    "cast": [
+      "Miyu Takagi",
+      "Yurina Amami",
+      "Ayasa Goto"
+    ],
+    "videos": [
+      {
+        "id": "tt34621563:0:1",
+        "title": "Sorairo Utility x Birdie Wing: Golf Girls' Story Mini Anime 1",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2025-02-12T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/0/1/w780.jpg",
+        "moviedb_id": 5978295
+      },
+      {
+        "id": "tt34621563:0:2",
+        "title": "Sorairo Utility x Birdie Wing: Golf Girls' Story Mini Anime 2",
+        "season": 0,
+        "episode": 2,
+        "number": 2,
+        "released": "2025-02-13T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/0/2/w780.jpg",
+        "moviedb_id": 5978296
+      },
+      {
+        "id": "tt34621563:1:1",
+        "title": "Special Encounters",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2025-01-04T00:00:00.000Z",
+        "overview": "It's game over for one hobby and game on for a new one. High schooler Minami puts down a video game and picks up golf!",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/1/w780.jpg",
+        "moviedb_id": 5133259
+      },
+      {
+        "id": "tt34621563:1:2",
+        "title": "Special Friend",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2025-01-11T00:00:00.000Z",
+        "overview": "Haruka provides Minami some guidance. Minami’s first shot ever on a golf course is one to remember.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/2/w780.jpg",
+        "moviedb_id": 5875453
+      },
+      {
+        "id": "tt34621563:1:3",
+        "title": "Special Job",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2025-01-18T00:00:00.000Z",
+        "overview": "Haruka gives Minami her old golf set. Minami is excited to have the \"ultimate equipment\" but realizes the driving range costs a lot of money. She gets a part-time job.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/3/w780.jpg",
+        "moviedb_id": 5875454
+      },
+      {
+        "id": "tt34621563:1:4",
+        "title": "Special Club",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2025-01-25T00:00:00.000Z",
+        "overview": "Minami steps into her very first golf shop. She bursts with excitement at the cute golf covers and golf wear. What really catches her attention is the \"utility\" golf club.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/4/w780.jpg",
+        "moviedb_id": 5875455
+      },
+      {
+        "id": "tt34621563:1:5",
+        "title": "Special Training",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2025-02-01T00:00:00.000Z",
+        "overview": "Minami is full of excitement; however, she isn't feeling any rapid progress. Meanwhile, her midterm exams lay ahead.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/5/w780.jpg",
+        "moviedb_id": 5875456
+      },
+      {
+        "id": "tt34621563:1:6",
+        "title": "Special Round",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2025-02-08T00:00:00.000Z",
+        "overview": "Minami is in for a lot of firsts! She heads towards her very first round at her very first golf course and she hits her first shot with the utility.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/6/w780.jpg",
+        "moviedb_id": 5875457
+      },
+      {
+        "id": "tt34621563:1:7",
+        "title": "Special Finishing Move!",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2025-02-15T00:00:00.000Z",
+        "overview": "Minami borrows a light novel from her classmate, Izumi. She unintentionally gains a hint on how to level up her golf game.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/7/w780.jpg",
+        "moviedb_id": 5875458
+      },
+      {
+        "id": "tt34621563:1:8",
+        "title": "Special Caddie",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2025-02-22T00:00:00.000Z",
+        "overview": "Ayaka suggests they use prize money to play golf on a gorgeous course. Meanwhile, there appears to be something going on between Haruka and Megumi.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/8/w780.jpg",
+        "moviedb_id": 5875459
+      },
+      {
+        "id": "tt34621563:1:9",
+        "title": "Special Buzz",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2025-03-01T00:00:00.000Z",
+        "overview": "Minami realizes she and Haruka have not seen Ayaka for some time now. Ayaka stopped posting on her social media. What's going on?",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/9/w780.jpg",
+        "moviedb_id": 5875460
+      },
+      {
+        "id": "tt34621563:1:10",
+        "title": "Special Milady!?",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2025-03-08T00:00:00.000Z",
+        "overview": "On a rainy day Minami and Ayaka start practicing simulation golf. However, a small challenge barges into their game.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/10/w780.jpg",
+        "moviedb_id": 5875461
+      },
+      {
+        "id": "tt34621563:1:11",
+        "title": "Special Doubles Match",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2025-03-15T00:00:00.000Z",
+        "overview": "The foursome is split up into teams consisting of Minami with Hina, and Haruka with Ayaka, to play a round using doubles rules.",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/11/w780.jpg",
+        "moviedb_id": 5875462
+      },
+      {
+        "id": "tt34621563:1:12",
+        "title": "Special 'Special'",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2025-03-22T00:00:00.000Z",
+        "overview": "A divine message, or just a dream? There's only one way to find out, and Minami knows where to look for answers... but is she brave enough to go solo for the first time?",
+        "thumbnail": "https://episodes.metahub.space/tt34621563/1/12/w780.jpg",
+        "moviedb_id": 5875463
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "id": "tt32333015",
+    "type": "series",
+    "name": "MAYONAKA PUNCH",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174044-HBvsyKjDVPyO.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174044-XZqt8MkBIwph.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32333015/img",
+    "description": "Meet Masaki, the now former member of the popular NewTuber group, Harikiri Sisters. After a career setback, aka getting fired unexpectedly via a livestream, she joins forces with Live, a partner with superhuman abilities. Together, they aim to create sensational content and reach 1 million subscribers. Will they reach their content dreams or be hit with the block button?",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2024–2024",
+    "runtime": "24 min",
+    "imdbRating": "6.7",
+    "cast": [
+      "Ikumi Hasegawa",
+      "Fairouz Ai",
+      "Yuina Ito"
+    ],
+    "videos": [
+      {
+        "id": "tt32333015:0:1",
+        "title": "Episode 1",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-07-09T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/1/w780.jpg",
+        "moviedb_id": 5828242
+      },
+      {
+        "id": "tt32333015:0:2",
+        "title": "Episode 2",
+        "season": 0,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-07-16T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/2/w780.jpg",
+        "moviedb_id": 5828243
+      },
+      {
+        "id": "tt32333015:0:3",
+        "title": "Episode 3",
+        "season": 0,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-07-23T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/3/w780.jpg",
+        "moviedb_id": 5828245
+      },
+      {
+        "id": "tt32333015:0:4",
+        "title": "Episode 4",
+        "season": 0,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-07-30T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/4/w780.jpg",
+        "moviedb_id": 5828246
+      },
+      {
+        "id": "tt32333015:0:5",
+        "title": "Episode 5",
+        "season": 0,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-08-06T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/5/w780.jpg",
+        "moviedb_id": 5828247
+      },
+      {
+        "id": "tt32333015:0:6",
+        "title": "Episode 6",
+        "season": 0,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-08-13T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/6/w780.jpg",
+        "moviedb_id": 5828248
+      },
+      {
+        "id": "tt32333015:0:7",
+        "title": "Episode 7",
+        "season": 0,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-08-20T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/7/w780.jpg",
+        "moviedb_id": 5828249
+      },
+      {
+        "id": "tt32333015:0:8",
+        "title": "Episode 8",
+        "season": 0,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-08-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/8/w780.jpg",
+        "moviedb_id": 5828250
+      },
+      {
+        "id": "tt32333015:0:9",
+        "title": "Episode 9",
+        "season": 0,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-09-03T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/9/w780.jpg",
+        "moviedb_id": 5828252
+      },
+      {
+        "id": "tt32333015:0:10",
+        "title": "Episode 10",
+        "season": 0,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-09-10T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/10/w780.jpg",
+        "moviedb_id": 5828253
+      },
+      {
+        "id": "tt32333015:0:11",
+        "title": "Episode 11",
+        "season": 0,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-09-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/11/w780.jpg",
+        "moviedb_id": 5828255
+      },
+      {
+        "id": "tt32333015:0:12",
+        "title": "Episode 12",
+        "season": 0,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-09-24T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/12/w780.jpg",
+        "moviedb_id": 5828257
+      },
+      {
+        "id": "tt32333015:0:13",
+        "title": "Introducing Ramen I \"Respect\"",
+        "season": 0,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-09-24T00:00:01.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/13/w780.jpg",
+        "moviedb_id": 5828263
+      },
+      {
+        "id": "tt32333015:0:14",
+        "title": "The Scariest!? Tokage's Ghost Stories",
+        "season": 0,
+        "episode": 14,
+        "number": 14,
+        "released": "2024-09-24T00:00:02.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/14/w780.jpg",
+        "moviedb_id": 5828265
+      },
+      {
+        "id": "tt32333015:0:15",
+        "title": "Ichiko! First Errand in Town",
+        "season": 0,
+        "episode": 15,
+        "number": 15,
+        "released": "2024-09-24T00:00:03.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/15/w780.jpg",
+        "moviedb_id": 5828269
+      },
+      {
+        "id": "tt32333015:0:16",
+        "title": "Fuu's 3 Personal Manga Recommendations",
+        "season": 0,
+        "episode": 16,
+        "number": 16,
+        "released": "2024-09-24T00:00:04.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/16/w780.jpg",
+        "moviedb_id": 5828270
+      },
+      {
+        "id": "tt32333015:0:17",
+        "title": "Yukirinko's Look Book",
+        "season": 0,
+        "episode": 17,
+        "number": 17,
+        "released": "2024-09-24T00:00:05.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/0/17/w780.jpg",
+        "moviedb_id": 5828271
+      },
+      {
+        "id": "tt32333015:1:1",
+        "title": "The Canceled Girl and the Sleepy Vampire",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-07-08T00:00:00.000Z",
+        "overview": "After an on-stream altercation, Masaki is unceremoniously booted from her group NewTube channel. Now her fate lies with a vampire who has just awoken from a deep slumber.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/1/w780.jpg",
+        "moviedb_id": 5101669
+      },
+      {
+        "id": "tt32333015:1:2",
+        "title": "Starting a Channel! Good Morning From the Dead of Night!",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-07-15T00:00:00.000Z",
+        "overview": "Masaki begins uploading videos to a new channel with Live, Ichiko, and Fu. However, their meteoric rise to NewTube fame attracts some unwanted attention.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/2/w780.jpg",
+        "moviedb_id": 5464041
+      },
+      {
+        "id": "tt32333015:1:3",
+        "title": "A New Member Joins! DEAD or ALIVE",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-07-22T00:00:00.000Z",
+        "overview": "While struggling with content creator's block, Masaki comes across Tokage, a vampire strapped for cash and looking to strike it rich through NewTube videos.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/3/w780.jpg",
+        "moviedb_id": 5464042
+      },
+      {
+        "id": "tt32333015:1:4",
+        "title": "The Star of the Next Video Is Who?",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-07-29T00:00:00.000Z",
+        "overview": "Masaki discovers an old cassette tape that could lead to MayoPan's next big hit; however, it also holds memories for Fu that she'd rather not remember.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/4/w780.jpg",
+        "moviedb_id": 5464044
+      },
+      {
+        "id": "tt32333015:1:5",
+        "title": "Blood-or-Die! Desert Island Survival",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-08-05T00:00:00.000Z",
+        "overview": "Annoyed at their lack of commitment, Masaki sends Live and the others to a desert island to spend a week thinking up and filming their own video.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/5/w780.jpg",
+        "moviedb_id": 5464045
+      },
+      {
+        "id": "tt32333015:1:6",
+        "title": "Ichiko's Wish",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-08-12T00:00:00.000Z",
+        "overview": "A rowdy night of drinking ends in massive property damage. Now it's up to Ichiko to talk Mother out of tearing down Banpai Manor, their beloved home.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/6/w780.jpg",
+        "moviedb_id": 5464048
+      },
+      {
+        "id": "tt32333015:1:7",
+        "title": "Your Faves Are Adorbs, Hit That Subscribe",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-08-19T00:00:00.000Z",
+        "overview": "With only six months to hit a million subs, Masaki struggles to grow the channel. Meanwhile, Fu enters a parasocial relationship with an unlikely pair of content creators.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/7/w780.jpg",
+        "moviedb_id": 5464247
+      },
+      {
+        "id": "tt32333015:1:8",
+        "title": "Starring in TSUMA FES Extreme!",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-08-26T00:00:00.000Z",
+        "overview": "Mayonaka Punch are invited to take part in a NewTuber festival. Masaki soon finds out, however, that a live stage event won't go as planned so easily!",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/8/w780.jpg",
+        "moviedb_id": 5464253
+      },
+      {
+        "id": "tt32333015:1:9",
+        "title": "Welcome. This Is Your New Family Home!",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-09-02T00:00:00.000Z",
+        "overview": "A family emergency brings Masaki back home to babysit her little sister, leaving the members of MayoPan to their own devices in shooting new videos.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/9/w780.jpg",
+        "moviedb_id": 5464264
+      },
+      {
+        "id": "tt32333015:1:10",
+        "title": "Rampage x Fateful Showdown!",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-09-09T00:00:00.000Z",
+        "overview": "A cryptic video hinting at a future new member goes up on the Mayonaka Punch channel, prompting Yuki to make a sudden visit to Banpai Manor.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/10/w780.jpg",
+        "moviedb_id": 5464268
+      },
+      {
+        "id": "tt32333015:1:11",
+        "title": "Annoucement: Gone Missing",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-09-16T00:00:00.000Z",
+        "overview": "The cat's out of the bag about Masaki's involvement with Mayonaka Punch, and the ensuing online reaction leaves Masaki at a loss for what to do.",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/11/w780.jpg",
+        "moviedb_id": 5464269
+      },
+      {
+        "id": "tt32333015:1:12",
+        "title": "The Last Live Stream",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-09-23T00:00:00.000Z",
+        "overview": "With Live still nowhere to be found, the only hope for Mayonaka Punch is to bet it all on hitting a million subscribers in a single night!",
+        "thumbnail": "https://episodes.metahub.space/tt32333015/1/12/w780.jpg",
+        "moviedb_id": 5464271
+      }
+    ]
+  }
+}

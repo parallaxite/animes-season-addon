@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt37437800",
+    "type": "movie",
+    "name": "Tooi-san wa Seishun Shitai! Baka to Smartphone to Romance to",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193623-t9k2EmmT8G8E.png",
+    "background": "https://live.metahub.space/background/medium/tt37437800/img",
+    "logo": "https://live.metahub.space/logo/medium/tt37437800/img",
+    "description": "Tooi, an ordinary high school girl, was expecting a normal school life—until everything changed on her very first day. After catching the attention of the unpredictable and overly energetic classmate Jel, she's suddenly roped into the mysterious \"Youth Romance Club,\" a bizarre school group dedicated to chasing down anything that feels \"youthful\" or \"romantic.\" What should've been a carefree club quickly spirals into chaotic antics, with Tooi constantly playing the straight man to everyone's nonsense. To make things even wilder, the club's antics start getting streamed online! Between laughter, unexpected twists, and even a mysterious incident, this unpredictable school life is just getting started.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "90 min",
+    "imdbRating": "8.0",
+    "cast": [
+      "Jel",
+      "Aki Toyosaki",
+      "Yuma Uchida"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt37437800"
+    }
+  }
+}

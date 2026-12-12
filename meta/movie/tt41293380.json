@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt41293380",
+    "type": "movie",
+    "name": "You, Fireworks, and Our Promise",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206819-9VJOdSC6yFET.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206819-4oLkAimSr18r.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt41293380/img",
+    "description": "The coming-of-age romance is set during the Nagaoka Festival Grand Fireworks Show, one of Japan's three major fireworks shows that draws several hundred thousand visitors to Niigata Prefecture every year. What connects Makoto (a Tokyo high school boy without social skills or self-confidence) and Aki (a popular high school girl and class president with beauty and talent) is a drawing of a fireworks display. At the mercy of the drawing's mystery and fate itself, the two have to make a choice in a limited amount of time.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.7",
+    "cast": [
+      "Shori Sato",
+      "Nanoka Hara",
+      "Rie Takahashi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt41293380"
+    }
+  }
+}

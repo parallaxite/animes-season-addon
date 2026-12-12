@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt37707957",
+    "type": "movie",
+    "name": "Strawberry Prince Movie: The Beginning - Strawberry School Festival!!!",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176319-0OJr8H2XUls2.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176319-0CVaJ9LHpY8V.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt37707957/img",
+    "description": "An anime movie based on the boy band Strawberry Prince.",
+    "genres": [
+      "Animation",
+      "Music"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "83 min",
+    "cast": [
+      "Rinu",
+      "Root",
+      "Colon"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt37707957"
+    }
+  }
+}

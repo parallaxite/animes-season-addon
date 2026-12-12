@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt38491451",
+    "type": "movie",
+    "name": "Placówka",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198188-h3w6uICVNhqh.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198188-rIqUa8loin9T.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt38491451/img",
+    "description": "The problem of the Polish population displacement from their land within the limits of the Prussian partition. Germans come to the village harassing a wealthy peasant Snail, leading to the tragedy. Slug's cottage burns, his wife dies. The peasant does not give up, defending his inheritance. He sticks on a patch of his Polish soil and protects it like a soldier his post.",
+    "genres": [
+      "Drama"
+    ],
+    "releaseInfo": "1979",
+    "runtime": "84 min",
+    "imdbRating": "7.9",
+    "cast": [
+      "Teresa Lipowska",
+      "Franciszek Pieczka",
+      "Andrzej Kozak"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38491451"
+    }
+  }
+}

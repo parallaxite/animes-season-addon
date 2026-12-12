@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt35684792",
+    "type": "movie",
+    "name": "Peleliu: Guernica of Paradise",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx132776-uZLvjGAa4qup.jpg",
+    "background": "https://live.metahub.space/background/medium/tt35684792/img",
+    "logo": "https://live.metahub.space/logo/medium/tt35684792/img",
+    "description": "In 1944 on Peleliu, Tamaru writes fake heroic tales of Japanese soldiers' deaths to families. In the hell of bombs, hunger, thirst and disease, he bonds with Yoshiki. Together they cling to life in this atrocious war of attrition. Only 34 survive. What do these two young men witness in the madness?",
+    "genres": [
+      "Animation",
+      "Drama",
+      "War"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "106 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Rihito Itagaki",
+      "Tomoya Nakamura",
+      "Hirosato Amano"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35684792"
+    }
+  }
+}

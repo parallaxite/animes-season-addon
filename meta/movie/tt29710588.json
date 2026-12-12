@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt29710588",
+    "type": "movie",
+    "name": "Sylvanian Families: The Movie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187051-9PSrTfUKVYuK.png",
+    "background": "https://live.metahub.space/background/medium/tt29710588/img",
+    "logo": "https://live.metahub.space/logo/medium/tt29710588/img",
+    "description": "In the enchanting village of Sylvania, Freya, a sweet Chocolate Rabbit girl, tackles two fun tasks for the Star Festival: picking the \"Tree of the Year\" and finding a birthday gift for her mom. With her adorable animal friends, she goes on a joyful adventure, learning about friendship and giving.",
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "66 min",
+    "imdbRating": "5.5",
+    "cast": [
+      "Yuina Kuroshima",
+      "Inori Minase",
+      "Satoshi Hino"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt29710588"
+    }
+  }
+}

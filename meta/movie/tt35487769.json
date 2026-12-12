@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt35487769",
+    "type": "movie",
+    "name": "Dive in Wonderland",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186181-DhRuSGRg4oTL.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186181-jqwble45eQX8.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt35487769/img",
+    "description": "Rise Azumino is a university student who has lost in her life. One day, guided by an invitation letter left behind by her late grandmother, she enters “Wonderland”. She meets a girl named Alice there and they travel together.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Family"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "96 min",
+    "imdbRating": "6.2",
+    "cast": [
+      "Nanoka Hara",
+      "Maika Pugh",
+      "Mayu Matsuoka"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35487769"
+    }
+  }
+}

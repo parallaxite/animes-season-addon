@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt36639436",
+    "type": "movie",
+    "name": "Another World",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184351-iVieRSswcAT1.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184351-yLieesoVSD3J.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt36639436/img",
+    "description": "Gudo is a Soul Keeper, a spirit who guides human souls into their next life. When he befriends a young girl named Yuri, he discovers that her untimely death has left her cursed with unresolved rage and regret. As Yuri’s soul teeters on the edge of annihilation, Gudo embarks on a dangerous journey to stop her from unleashing horrible destruction on both the human world and the spirit realm.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "112 min",
+    "imdbRating": "7.1",
+    "cast": [
+      "Chung Suet-ying",
+      "Christy Choi Hiu-Tung",
+      "Louis Cheung"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36639436"
+    }
+  }
+}

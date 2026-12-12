@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "tt23638846",
+    "type": "movie",
+    "name": "Princess Principal Crown Handler: Chapter 3",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx137612-O5DYroQX6Tv5.jpg",
+    "background": "https://live.metahub.space/background/medium/tt23638846/img",
+    "logo": "https://live.metahub.space/logo/medium/tt23638846/img",
+    "description": "While the funeral of the assassinated Prince Edward, who was the first in line to succeed the throne, is being held, the nobles of the Kingdom of Albion discuss topics such as whether the second-in-line Princess Mary or the third-in-line Duke of Arkham, Prince Richard, will succeed the throne, and how the Duke of Normandy will act.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Drama",
+      "Mystery"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "60 min",
+    "imdbRating": "8.1",
+    "cast": [
+      "Aoi Koga",
+      "Akira Sekine",
+      "You Taichi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt23638846"
+    }
+  }
+}

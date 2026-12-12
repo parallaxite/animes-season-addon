@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "tt43625959",
+    "type": "movie",
+    "name": "Unanswered//butterfly",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208754-333Nyh5abrqS.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208754-tFRZktdK4A2o.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt43625959/img",
+    "description": "In Sword Art Online, the first full-dive VRMMO, dying in the game means dying in real life. Emirun and Rex, who knew each other before entering the game, reunite by chance and join forces to survive. After their team is slaughtered by the mysterious PK known as the Black Swordsman, the two resolve to become stronger. Determined to avenge their fallen comrades, they seek out the legendary swordswoman Asuna and begin an intense training regimen. In a deadly game where even fellow players can become enemies, what fate awaits them at the end of this journey?",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "118 min",
+    "imdbRating": "6.7",
+    "cast": [
+      "Koki Uchiyama",
+      "Tomoyo Kurosawa",
+      "Yoshitsugu Matsuoka"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt43625959"
+    }
+  }
+}

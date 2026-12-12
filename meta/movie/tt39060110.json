@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "id": "tt39060110",
+    "type": "movie",
+    "name": "Himitsu no AiPri Movie: Mankai Buzzlume Live!",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203100-RBKJFcTcGS82.jpg",
+    "background": "https://live.metahub.space/background/medium/tt39060110/img",
+    "logo": "https://live.metahub.space/logo/medium/tt39060110/img",
+    "description": "The first Himitsu no AiPri movie. The Ring Princess invites everyone to participate in a \"Spring Float Race,\" but an incident occurs during the contest.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2026",
+    "cast": [
+      "Minori Fujidera",
+      "Sae Hiratsuka",
+      "Yurika Kubo"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt39060110"
+    }
+  }
+}

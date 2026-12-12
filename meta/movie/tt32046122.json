@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt32046122",
+    "type": "movie",
+    "name": "i☆Ris the Movie - Full Energy!! -",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx156727-dySorVrt1aEz.jpg",
+    "background": "https://live.metahub.space/background/medium/tt32046122/img",
+    "logo": "https://live.metahub.space/logo/medium/tt32046122/img",
+    "description": "A movie inspired by the 10th anniversary celebrations of i☆Ris voice actress idol unit.",
+    "genres": [
+      "Animation",
+      "Music"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "60 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Saki Yamakita",
+      "Yu Serizawa",
+      "Himika Akaneya"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32046122"
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "id": "tt26140070",
+    "type": "series",
+    "name": "Malevolent Spirits: Mononogatari",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163205-s9TZY5bb99oB.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163205-TApFSSDPUBGz.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt26140070/img",
+    "description": "Filled with rage against spirits known as tsukumogami, Kunato Hyoma is sent to live with Nagatsuki Botan to help him see a different side. Though both are part of a clan that return the spirits back to their world with divine powers, their experiences with the otherworldly vessels are vastly different. Kunato, robbed of a loved one, and Nagatsuki, saved by them. Can she get through to him?",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2023–2023",
+    "runtime": "24 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Takeo Otsuka",
+      "Yuuki Takada",
+      "Chikahiro Kobayashi"
+    ],
+    "videos": [
+      {
+        "id": "tt26140070:1:1",
+        "title": "Hyoma",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-01-10T00:00:00.000Z",
+        "overview": "Kunato Hyoma, who harbors a hatred for tsukumogami, is forced to live with a house full of them and their enigmatic mistress, Nagatsuki Botan.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/1/w780.jpg",
+        "moviedb_id": 3343198
+      },
+      {
+        "id": "tt26140070:1:2",
+        "title": "Shoreline",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2023-01-17T00:00:00.000Z",
+        "overview": "A bad first impression threatens to get Hyoma kicked out of his new home after only three days if he can't win over his tsukumogami hosts.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/2/w780.jpg",
+        "moviedb_id": 4150288
+      },
+      {
+        "id": "tt26140070:1:3",
+        "title": "Overflow",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2023-01-24T00:00:00.000Z",
+        "overview": "Hyoma has one more tsukumogami's support to earn before he'll be allowed to stay in the Nagatsuki household... but Yu seems completely unyielding.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/3/w780.jpg",
+        "moviedb_id": 4150289
+      },
+      {
+        "id": "tt26140070:1:4",
+        "title": "Arrangement",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2023-01-31T00:00:00.000Z",
+        "overview": "Having earned his right to remain in the Nagatsuki residence for a year, Hyoma learns about the ulterior motive behind his stay.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/4/w780.jpg",
+        "moviedb_id": 4150290
+      },
+      {
+        "id": "tt26140070:1:5",
+        "title": "Suspicions",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2023-02-07T00:00:00.000Z",
+        "overview": "An overly cautious Hyoma is forced to remove protective talismans he set up around the town, and learns more about Nagatsuki Botan in the process.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/5/w780.jpg",
+        "moviedb_id": 4150292
+      },
+      {
+        "id": "tt26140070:1:6",
+        "title": "Botan",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2023-02-14T00:00:00.000Z",
+        "overview": "After his cryptic encounter with Aogi, Hyoma is determined to learn more about Botan. Haori is happy to explain, if only he'll be willing to listen...",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/6/w780.jpg",
+        "moviedb_id": 4150294
+      },
+      {
+        "id": "tt26140070:1:7",
+        "title": "Quickening",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2023-02-21T00:00:00.000Z",
+        "overview": "Hyoma visits the Saenome of Kyoto, the Kadomori Clan, to get permission to act on their territory. But the Kadomoris have their own intentions...",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/7/w780.jpg",
+        "moviedb_id": 4150295
+      },
+      {
+        "id": "tt26140070:1:8",
+        "title": "Circumstances",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-02-28T00:00:00.000Z",
+        "overview": "A curveball thrown at Hyoma by Kadomori Taiju forces him to confront some of the ways he's changed.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/8/w780.jpg",
+        "moviedb_id": 4150297
+      },
+      {
+        "id": "tt26140070:1:9",
+        "title": "Fire",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-03-07T00:00:00.000Z",
+        "overview": "Hyoma teams up with Yu and Tsubaki to fight a gang of tsukumogami who've begun targeting Kadomoris for torture.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/9/w780.jpg",
+        "moviedb_id": 4150299
+      },
+      {
+        "id": "tt26140070:1:10",
+        "title": "Radiance",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2023-03-14T00:00:00.000Z",
+        "overview": "Tsubaki makes Hyoma an offer he might not be able to refuse, and the Nagatsuki tsukumogami hold a party.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/10/w780.jpg",
+        "moviedb_id": 4150300
+      },
+      {
+        "id": "tt26140070:1:11",
+        "title": "Ambush",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2023-03-21T00:00:00.000Z",
+        "overview": "Hyoma looks into acquiring some better defenses, but acquiring Saenome armor requires him to pass a test.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/11/w780.jpg",
+        "moviedb_id": 4150302
+      },
+      {
+        "id": "tt26140070:1:12",
+        "title": "Efflorescence",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2023-03-28T00:00:00.000Z",
+        "overview": "The battle with Kai reveals secrets that the Nagatsukis would rather leave unknown.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/12/w780.jpg",
+        "moviedb_id": 4150304
+      },
+      {
+        "id": "tt26140070:1:13",
+        "title": "Entrance",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2023-07-04T00:00:00.000Z",
+        "overview": "While Botan reflects on Hyoma's six months with the family, a stir at Kyoto's famous Aoi Festival leads to the revelation of new tsukumogami in town.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/13/w780.jpg",
+        "moviedb_id": 4499010
+      },
+      {
+        "id": "tt26140070:1:14",
+        "title": "Duet",
+        "season": 1,
+        "episode": 14,
+        "number": 14,
+        "released": "2023-07-11T00:00:00.000Z",
+        "overview": "Kagami takes Hyoma for a day on the town, while the Bureau of Traditional Music makes their presence known.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/14/w780.jpg",
+        "moviedb_id": 4562302
+      },
+      {
+        "id": "tt26140070:1:15",
+        "title": "Specter",
+        "season": 1,
+        "episode": 15,
+        "number": 15,
+        "released": "2023-07-18T00:00:00.000Z",
+        "overview": "Botan's friends continue to pry into her relationship with Hyoma, while a mysterious tsukumogami stalks them from the shadows.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/15/w780.jpg",
+        "moviedb_id": 4576989
+      },
+      {
+        "id": "tt26140070:1:16",
+        "title": "Draconic",
+        "season": 1,
+        "episode": 16,
+        "number": 16,
+        "released": "2023-07-25T00:00:00.000Z",
+        "overview": "Hyoma faces off against an entity that may be the one he's seeking, but soon learns that there's more at stake than merely his revenge.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/16/w780.jpg",
+        "moviedb_id": 4587102
+      },
+      {
+        "id": "tt26140070:1:17",
+        "title": "Moonset",
+        "season": 1,
+        "episode": 17,
+        "number": 17,
+        "released": "2023-08-01T00:00:00.000Z",
+        "overview": "The fallout from the battle with the paper umbrella forces Hyoma to face a difficult truth in order to unlock his true power.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/17/w780.jpg",
+        "moviedb_id": 4587103
+      },
+      {
+        "id": "tt26140070:1:18",
+        "title": "Vow",
+        "season": 1,
+        "episode": 18,
+        "number": 18,
+        "released": "2023-08-08T00:00:00.000Z",
+        "overview": "With the Bridal Trousseau departing, Botan seeks a way to make the best of the limitations placed on her by the Kadomori Saenome.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/18/w780.jpg",
+        "moviedb_id": 4587104
+      },
+      {
+        "id": "tt26140070:1:19",
+        "title": "Turbulence",
+        "season": 1,
+        "episode": 19,
+        "number": 19,
+        "released": "2023-08-15T00:00:00.000Z",
+        "overview": "As rogue tsukumogami apply pressure outside the Kyoto Saenome headquarters to get to Botan, the paper umbrella's comrades make their move.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/19/w780.jpg",
+        "moviedb_id": 4587105
+      },
+      {
+        "id": "tt26140070:1:20",
+        "title": "Unseasonal",
+        "season": 1,
+        "episode": 20,
+        "number": 20,
+        "released": "2023-08-22T00:00:00.000Z",
+        "overview": "The Kadomori rally to stop the enemy tsukumogami, who are being manipulated by a puppet master. Hyoma stands his ground until help arrives from an unexpected source.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/20/w780.jpg",
+        "moviedb_id": 4587106
+      },
+      {
+        "id": "tt26140070:1:21",
+        "title": "Advent",
+        "season": 1,
+        "episode": 21,
+        "number": 21,
+        "released": "2023-08-29T00:00:00.000Z",
+        "overview": "The fight with the enemy tsukumogami continues. As the paper umbrellas join the fight, Tsubaki, Hyoma, and Botan are all pushed to the brink...",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/21/w780.jpg",
+        "moviedb_id": 4587107
+      },
+      {
+        "id": "tt26140070:1:22",
+        "title": "Dance",
+        "season": 1,
+        "episode": 22,
+        "number": 22,
+        "released": "2023-09-05T00:00:00.000Z",
+        "overview": "The marebito within Botan awakens, and it seems all is lost. Hyoma is forced to make a last-ditch effort to try and prevent the worst from coming to pass.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/22/w780.jpg",
+        "moviedb_id": 4587108
+      },
+      {
+        "id": "tt26140070:1:23",
+        "title": "Sparks",
+        "season": 1,
+        "episode": 23,
+        "number": 23,
+        "released": "2023-09-12T00:00:00.000Z",
+        "overview": "The remaining tsukumogami of the Bridal Trousseau and the Bureau of Traditional Music square off, with Warazamawashi waiting in the wings.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/23/w780.jpg",
+        "moviedb_id": 4587109
+      },
+      {
+        "id": "tt26140070:1:24",
+        "title": "Fluttering",
+        "season": 1,
+        "episode": 24,
+        "number": 24,
+        "released": "2023-09-19T00:00:00.000Z",
+        "overview": "Hyoma faces Tenjitsu, forced to rely on the power of his own door pulls. In the aftermath, all of the supernatural forces in Kyoto come together to choose sides in the conflict with Warazamawashi.",
+        "thumbnail": "https://episodes.metahub.space/tt26140070/1/24/w780.jpg",
+        "moviedb_id": 4587110
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt32508210",
+    "type": "movie",
+    "name": "Batman Ninja vs. Yakuza League",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177778-LF9pwTXJRY0R.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177778-R1k0WEVjyeoz.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt32508210/img",
+    "description": "Batman is confronted by an invasion from an alternate world of Japan, that has its own version of the Justice League.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "90 min",
+    "imdbRating": "6.2",
+    "cast": [
+      "Daisuke Ono",
+      "Yûki Kaji",
+      "Akio Otsuka"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32508210"
+    }
+  }
+}

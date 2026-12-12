@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt41830798",
+    "type": "movie",
+    "name": "We Are Aliens",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202429-RwSR4o3WmD04.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202429-Yrm8F0olxdCF.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt41830798/img",
+    "description": "One summer in the third grade, a quiet boy named Tsubasa meets Gyotaro, a boy everyone in the class looked up to, and the two become close friends. Within their small world, they share irreplaceable moments—until a small incident suddenly tears them apart.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "117 min",
+    "imdbRating": "7.6",
+    "cast": [
+      "Ryota Bando",
+      "Amane Okayama",
+      "Yūto Maki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt41830798"
+    }
+  }
+}

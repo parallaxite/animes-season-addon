@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt38507195",
+    "type": "movie",
+    "name": "Labyrinth",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195384-mi810JewTu08.jpg",
+    "background": "https://live.metahub.space/background/medium/tt38507195/img",
+    "logo": "https://live.metahub.space/logo/medium/tt38507195/img",
+    "description": "Shiori is a typical high school student who dreams of online stardom, but struggles to capture attention. After an embarrassing video of her goes viral, she gets trapped in her smartphone and replaced by a charismatic alter ego. As the doppelganger charms the internet and devises a nefarious plot to replace mankind with brainrot, Shiori must partner with other online outcasts to stop her digital counterpart and reclaim her life in the real world.",
+    "genres": [
+      "Animation",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "116 min",
+    "imdbRating": "5.8",
+    "cast": [
+      "SUZUKA",
+      "Taizo Harada",
+      "Aoi Ito"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38507195"
+    }
+  }
+}

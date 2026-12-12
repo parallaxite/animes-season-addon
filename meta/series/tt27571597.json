@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "id": "tt27571597",
+    "type": "series",
+    "name": "My Tiny Senpai",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx155730-1dE2C3K8VFdW.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155730-rmbNc1Zs44Q8.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt27571597/img",
+    "description": "When Shinozaki started his new job, he didn’t expect his superior to be so…cute!? He struggled to learn the ropes until Katase, his tiny and kind senpai, took him under her wing. But as they grow closer, he hopes her attention might mean something more.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2023–2023",
+    "runtime": "23 min",
+    "imdbRating": "6.7",
+    "cast": [
+      "Hina Tachibana",
+      "Yuuki Shin",
+      "Yumiri Hanamori"
+    ],
+    "videos": [
+      {
+        "id": "tt27571597:0:1",
+        "title": "Mini Anime 1",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-07-08T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/1/w780.jpg",
+        "moviedb_id": 5585464
+      },
+      {
+        "id": "tt27571597:0:2",
+        "title": "Mini Anime 2",
+        "season": 0,
+        "episode": 2,
+        "number": 2,
+        "released": "2023-07-12T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/2/w780.jpg",
+        "moviedb_id": 5585489
+      },
+      {
+        "id": "tt27571597:0:3",
+        "title": "Mini Anime 3",
+        "season": 0,
+        "episode": 3,
+        "number": 3,
+        "released": "2023-07-19T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/3/w780.jpg",
+        "moviedb_id": 5585491
+      },
+      {
+        "id": "tt27571597:0:4",
+        "title": "Mini Anime 4",
+        "season": 0,
+        "episode": 4,
+        "number": 4,
+        "released": "2023-08-02T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/4/w780.jpg",
+        "moviedb_id": 5585495
+      },
+      {
+        "id": "tt27571597:0:5",
+        "title": "Mini Anime 5",
+        "season": 0,
+        "episode": 5,
+        "number": 5,
+        "released": "2023-08-16T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/5/w780.jpg",
+        "moviedb_id": 5585504
+      },
+      {
+        "id": "tt27571597:0:6",
+        "title": "Mini Anime 6",
+        "season": 0,
+        "episode": 6,
+        "number": 6,
+        "released": "2023-08-23T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/6/w780.jpg",
+        "moviedb_id": 5585512
+      },
+      {
+        "id": "tt27571597:0:7",
+        "title": "Mini Anime 7",
+        "season": 0,
+        "episode": 7,
+        "number": 7,
+        "released": "2023-08-30T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/7/w780.jpg",
+        "moviedb_id": 5585525
+      },
+      {
+        "id": "tt27571597:0:8",
+        "title": "Mini Anime 8",
+        "season": 0,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-09-06T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/8/w780.jpg",
+        "moviedb_id": 5585527
+      },
+      {
+        "id": "tt27571597:0:9",
+        "title": "Mini Anime 9",
+        "season": 0,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-09-13T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/9/w780.jpg",
+        "moviedb_id": 5585531
+      },
+      {
+        "id": "tt27571597:0:10",
+        "title": "Mini Anime 10",
+        "season": 0,
+        "episode": 10,
+        "number": 10,
+        "released": "2023-09-20T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/10/w780.jpg",
+        "moviedb_id": 5585534
+      },
+      {
+        "id": "tt27571597:0:11",
+        "title": "Mini Anime 11",
+        "season": 0,
+        "episode": 11,
+        "number": 11,
+        "released": "2023-09-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/11/w780.jpg",
+        "moviedb_id": 5585535
+      },
+      {
+        "id": "tt27571597:0:12",
+        "title": "Mini Anime 12",
+        "season": 0,
+        "episode": 12,
+        "number": 12,
+        "released": "2023-10-04T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/0/12/w780.jpg",
+        "moviedb_id": 5585542
+      },
+      {
+        "id": "tt27571597:1:1",
+        "title": "My Senpai Is Small and Cute",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2023-07-02T00:00:00.000Z",
+        "overview": "Shinozaki Takuma is in his first year of employment at his new job, and is encountering a lot of the same struggles most new workers run into. But the presence of a cute, doting senpai named Katase Shiori might make the job worth it, no matter how tough it gets.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/1/w780.jpg",
+        "moviedb_id": 4130578
+      },
+      {
+        "id": "tt27571597:1:2",
+        "title": "Despite Appearances, I'm More the Big Sister Type",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2023-07-09T00:00:00.000Z",
+        "overview": "After their manager's attempt to arrange a romantic dinner for the two of them, a rainy day leaves Shinozaki feeling under the weather, and Shiori decides to check in on him.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/2/w780.jpg",
+        "moviedb_id": 4559612
+      },
+      {
+        "id": "tt27571597:1:3",
+        "title": "Is This How I Look to You?",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2023-07-16T00:00:00.000Z",
+        "overview": "Shinozaki and Shiori reminisce over past experiences at work during lunch with Akina. On their way back to the office they happen upon a crane game with plushies that remind them of one another.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/3/w780.jpg",
+        "moviedb_id": 4559613
+      },
+      {
+        "id": "tt27571597:1:4",
+        "title": "When It Comes to Him, I'm Not Sure Yet...",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2023-07-30T00:00:00.000Z",
+        "overview": "Chinatsu has plans to attend a cosplay event on a day off from work and doesn't want her coworkers to know. While on her way she happens to bump into her manager. Later on, Katase has a piece of chocolate for Halloween that contains alcohol.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/4/w780.jpg",
+        "moviedb_id": 4559614
+      },
+      {
+        "id": "tt27571597:1:5",
+        "title": "Shall We Go Somewhere Before We Head Home?",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2023-08-06T00:00:00.000Z",
+        "overview": "On their way back to the office from a client meeting, Shinozaki and Shiori are approached by a reporter looking to do a story on a couple and, after some discussion, the pair decide to pretend to be a couple for her video.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/5/w780.jpg",
+        "moviedb_id": 4559615
+      },
+      {
+        "id": "tt27571597:1:6",
+        "title": "I Can’t Resist My Instincts!",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2023-08-20T00:00:00.000Z",
+        "overview": "It's the end of the year, and as Shinozaki and Shiori are filled with anticipation for a new year, Chinatsu is staring down a deadline for her new dojinshi, with her only help coming from an unexpected individual.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/6/w780.jpg",
+        "moviedb_id": 4559616
+      },
+      {
+        "id": "tt27571597:1:7",
+        "title": "You Sure You Don’t Want One?",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2023-08-27T00:00:00.000Z",
+        "overview": "Returning to work after New Year's Shiori thinks she's gotten taller and she asks Shinozaki if he notices anything different about her. Later, Yutaka swipes her brother's phone and sends a message to Shiori asking for a picture.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/7/w780.jpg",
+        "moviedb_id": 4559617
+      },
+      {
+        "id": "tt27571597:1:8",
+        "title": "Isn’t It Time for Good Boys to Go to Sleep?",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2023-09-03T00:00:00.000Z",
+        "overview": "The office gang decide to use some of their paid time off to go on a hot springs vacation. At the inn's pool Shinozaki finds out that Shiori can't swim so he wants to help teach her.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/8/w780.jpg",
+        "moviedb_id": 4559618
+      },
+      {
+        "id": "tt27571597:1:9",
+        "title": "He Wants to Talk Privately…",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2023-09-10T00:00:00.000Z",
+        "overview": "Shinozaki and Shiori are asked to get some old Meowtaro merchandise from the basement storage. While looking through things a couple co-workers wander in looking for some alone time and Shinozaki and Shiori quickly hide.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/9/w780.jpg",
+        "moviedb_id": 4559619
+      },
+      {
+        "id": "tt27571597:1:10",
+        "title": "Even If We're Just Playing, He's My Kohai...",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2023-09-17T00:00:00.000Z",
+        "overview": "It's Sunpick's 40th anniversary and the new hire competition is about to kick off. The prize is a vacation to Okinawa for the winner's department. Shinozaki is aiming to win, but Dev Group 1's chief, Akina's old rival, has other plans.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/10/w780.jpg",
+        "moviedb_id": 4559620
+      },
+      {
+        "id": "tt27571597:1:11",
+        "title": "Can I Give You a Big Hug?",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2023-09-24T00:00:00.000Z",
+        "overview": "With the new hire competition in full swing, Shinozaki is worried about the pressure Kurusu is dealing with and asks Shiori to help cheer her up. The groups then give their presentations. Who will win the Most Valuable New Hire Award?",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/11/w780.jpg",
+        "moviedb_id": 4559621
+      },
+      {
+        "id": "tt27571597:1:12",
+        "title": "A Story About the Tiny Senpai Where I Work",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2023-10-01T00:00:00.000Z",
+        "overview": "Yamagishi has finished working on her Meowtaro game and wants Shinozaki to play it. Things become stressful for Shinozaki and Shiori when some of the game's dialog hits too close to home. Later on everyone tries to make plans together for Golden Week.",
+        "thumbnail": "https://episodes.metahub.space/tt27571597/1/12/w780.jpg",
+        "moviedb_id": 4559623
+      }
+    ]
+  }
+}

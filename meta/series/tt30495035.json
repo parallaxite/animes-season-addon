@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "id": "tt30495035",
+    "type": "series",
+    "name": "Meiji Gekken: 1874",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171144-t8VQOhdBTSEy.png",
+    "background": "https://live.metahub.space/background/medium/tt30495035/img",
+    "logo": "https://live.metahub.space/logo/medium/tt30495035/img",
+    "description": "A former samurai, a yakuza bodyguard, a devious spy, and a geisha assassin try to find their place in the rapidly evolving Meiji-era while escaping the sins of their pasts.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2024–2024",
+    "imdbRating": "5.8",
+    "cast": [
+      "Yuichi Nakamura",
+      "Satoshi Mikami",
+      "Tomoyo Kurosawa"
+    ],
+    "videos": [
+      {
+        "id": "tt30495035:1:1",
+        "title": "Tokyo",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-01-14T00:00:00.000Z",
+        "overview": "Shizuma, a former warrior from the Aizu Domain, is now a humble rickshaw driver in Tokyo, but the spirit of the samurai lives on within him. He searches for his fiancée, Sumie, who vanished during the Boshin War.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/1/w780.jpg",
+        "moviedb_id": 2174043
+      },
+      {
+        "id": "tt30495035:1:2",
+        "title": "Way of the Streets",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-01-21T00:00:00.000Z",
+        "overview": "Impressed by Shizuma's contributions while helping the police with a case, Chief Superintendent Kawaji insists that he joins the force, and Shizuma soon finds himself working alongside Osanai as a police officer on patrol.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/2/w780.jpg",
+        "moviedb_id": 5075966
+      },
+      {
+        "id": "tt30495035:1:3",
+        "title": "Hunters",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-02-04T00:00:00.000Z",
+        "overview": "In the course of their investigations, Osanai and Shizuma hear of something called the \"hunting club,\" a group that abducts people and hunts them for sport.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/3/w780.jpg",
+        "moviedb_id": 5092059
+      },
+      {
+        "id": "tt30495035:1:4",
+        "title": "Gekken",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-02-18T00:00:00.000Z",
+        "overview": "Kyoushirou is tasked with spearheading the Japan Gekkenkai fencing tournament. Shizuma is assigned to participate in the tournament to investigate a seemingly random attack.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/4/w780.jpg",
+        "moviedb_id": 5107466
+      },
+      {
+        "id": "tt30495035:1:5",
+        "title": "Fight to the Death",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-02-25T00:00:00.000Z",
+        "overview": "The finals of the Japan Gekkenkai fencing tournament are underway, but a last-minute announcement sees the event contested with real swords instead of wooden ones.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/5/w780.jpg",
+        "moviedb_id": 5138559
+      },
+      {
+        "id": "tt30495035:1:6",
+        "title": "Surprise Attack",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-03-03T00:00:00.000Z",
+        "overview": "After fighting Koto, Shizuma decides she can't have been the attacker he is looking for, but before he can turn his attention to other suspects, he receives some devastating news.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/6/w780.jpg",
+        "moviedb_id": 5153717
+      },
+      {
+        "id": "tt30495035:1:7",
+        "title": "Fateful Bonds",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-03-10T00:00:00.000Z",
+        "overview": "Fujita saves Kyoushirou from the trap Hiramatsu Buhei has set for him. Intrigued to know more about the bad blood between the two, Fujita asks Kyoushirou why he is doggedly pursuing Hiramatsu.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/7/w780.jpg",
+        "moviedb_id": 5169217
+      },
+      {
+        "id": "tt30495035:1:8",
+        "title": "Furious Clashes",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-03-17T00:00:00.000Z",
+        "overview": "Shizuma manages to thwart an assassination attempt on Ohkubo Toshimichi in the nick of time. While he's recuperating, there’s a strange incident where the moon is blotted out late at night and wooden fish fall from the sky.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/8/w780.jpg",
+        "moviedb_id": 5189819
+      },
+      {
+        "id": "tt30495035:1:9",
+        "title": "Night Skies",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-03-24T00:00:00.000Z",
+        "overview": "Ohkubo and Chief Superintendent Kawaji catch wind of Hiramatsu’s conspiracy against the government, but Aizu's former military adviser still has a major surprise for them up his sleeve.",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/9/w780.jpg",
+        "moviedb_id": 5204277
+      },
+      {
+        "id": "tt30495035:1:10",
+        "title": "The River Never Stops, nor Carries the Same Water Twice",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-03-24T00:00:01.000Z",
+        "overview": "Hiramatsu plans is to conduct a night raid on the Imperial palace and abduct the emperor. Can Shizuma stop him and prevent war from breaking out in Japan once more?",
+        "thumbnail": "https://episodes.metahub.space/tt30495035/1/10/w780.jpg",
+        "moviedb_id": 5206839
+      }
+    ]
+  }
+}

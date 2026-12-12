@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "id": "tt38631545",
+    "type": "series",
+    "name": "Kaya-chan Isn't Scary",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183660-B6o9cMfSfScX.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/183660-RmcBY27wn8A4.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt38631545/img",
+    "description": "Kaya-chan attends Hanamugi Kindergarten, and she has an incredibly strong sixth sense. She secretly beats up the ghosts that stalk her friends and family, but in turn, she’s treated like a troublemaker since nobody understands her strange behavior. Everything changes when her teacher, Chie, discovers her secret. Kaya-chan's fists will go flying at any sinister spirits that show up!",
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026–2026",
+    "imdbRating": "7.2",
+    "cast": [
+      "Azusa Tachibana",
+      "Maaya Uchida",
+      "Azusa Tadokoro"
+    ],
+    "videos": [
+      {
+        "id": "tt38631545:1:1",
+        "title": "Kaya-chan Isn't Scary?",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2026-01-11T00:00:00.000Z",
+        "overview": "Kaya-chan is the strongest kindergartener psychic, and she protects everyone from evil ghosts.",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/1/w780.jpg",
+        "moviedb_id": 5725371
+      },
+      {
+        "id": "tt38631545:1:2",
+        "title": "Invisible Things Aren't Scary / Parks Aren't Scary / Strangers Aren't Scary?",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2026-01-18T00:00:00.000Z",
+        "overview": "Rumors began spreading about a suspicious person lurking around the kindergarten. And Kaya is approached by...",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/2/w780.jpg",
+        "moviedb_id": 6835839
+      },
+      {
+        "id": "tt38631545:1:3",
+        "title": "Mirrors Aren't Scary / The Pool Isn't Scary / Uncle Mob Isn't Scary?",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2026-01-25T00:00:00.000Z",
+        "overview": "Mob shows up out of nowhere and approaches Chie, saying he wants to talk about Kaya. Chie ignores him and...",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/3/w780.jpg",
+        "moviedb_id": 6835840
+      },
+      {
+        "id": "tt38631545:1:4",
+        "title": "Lost Kids Aren't Scary / Dolls Aren't Scary / Home Visits Aren't Scary?",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2026-02-01T00:00:00.000Z",
+        "overview": "Chie hears from Mob that something is inside Kaya’s house, and it’s time for her to do home visits.",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/4/w780.jpg",
+        "moviedb_id": 6835841
+      },
+      {
+        "id": "tt38631545:1:5",
+        "title": "Trains Aren't Scary / Grandma Isn't Scary?",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2026-02-08T00:00:00.000Z",
+        "overview": "On Kaya's field trip, a specter separates her and Chie-sensei from others along the way.",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/5/w780.jpg",
+        "moviedb_id": 6835842
+      },
+      {
+        "id": "tt38631545:1:6",
+        "title": "Shopping Malls Aren't Scary / The Punishment Room Isn't Scary?",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2026-02-15T00:00:00.000Z",
+        "overview": "Kaya visits a shopping mall with her father, and Mobuo casually follows them. When a specter appears...",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/6/w780.jpg",
+        "moviedb_id": 6835843
+      },
+      {
+        "id": "tt38631545:1:7",
+        "title": "Hospitals Aren't Scary / Playground Equipment Isn't Scary / Staying Home Alone Isn't Scary?",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2026-02-22T00:00:00.000Z",
+        "overview": "Kaya's dad asks Nana to step in when he can't pick her up. Chie and Nana meet at the kindergarten, and...",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/7/w780.jpg",
+        "moviedb_id": 6835844
+      },
+      {
+        "id": "tt38631545:1:8",
+        "title": "Backwards Isn't Scary / The Sandbox Isn't Scary / Nice People Aren't Scary?",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2026-03-01T00:00:00.000Z",
+        "overview": "Chie-sensei gets a call that Mobuo has suddenly gone missing. Is it related to the mysterious voice she heard?",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/8/w780.jpg",
+        "moviedb_id": 6835845
+      },
+      {
+        "id": "tt38631545:1:9",
+        "title": "People Who Can See Them Aren't Scary / Chie-sensei Isn't Scary?",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2026-03-08T00:00:00.000Z",
+        "overview": "Chie-sensei rushes over to stop Namu, but Namu reveals Kaya's secret.",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/9/w780.jpg",
+        "moviedb_id": 6835846
+      },
+      {
+        "id": "tt38631545:1:10",
+        "title": "Hide-and-Seek Isn't Scary / Cameras Aren't Scary / Aunt Nana Isn't Scary?",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2026-03-15T00:00:00.000Z",
+        "overview": "After what happened at the festival, Kaya lost her confidence in facing specters.",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/10/w780.jpg",
+        "moviedb_id": 6835847
+      },
+      {
+        "id": "tt38631545:1:11",
+        "title": "Mommy's House Isn't Scary / Little Sisters Aren't Scary? / The Ebisumori Family Isn't Scary?",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2026-03-22T00:00:00.000Z",
+        "overview": "Chie-sensei is contacted by Nana and heads to the Ebisumori residence with Kaya.",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/11/w780.jpg",
+        "moviedb_id": 6835848
+      },
+      {
+        "id": "tt38631545:1:12",
+        "title": "Kaya-chan Isn't Scary",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2026-03-29T00:00:00.000Z",
+        "overview": "Can Chie-sensei keep Kaya safe as Mirai’s fury spirals, and can Kaya stop her mother?",
+        "thumbnail": "https://episodes.metahub.space/tt38631545/1/12/w780.jpg",
+        "moviedb_id": 6835849
+      }
+    ]
+  }
+}

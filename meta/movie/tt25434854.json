@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt25434854",
+    "type": "movie",
+    "name": "Deep Sea",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx126289-bxeA4PUEBuLn.jpg",
+    "background": "https://images.metahub.space/background/medium/tt25434854/img",
+    "logo": "https://images.metahub.space/logo/medium/tt25434854/img",
+    "description": "A girl strays into the dreamy deep sea world. In the deepest part of the sea, all secrets are hidden.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "112 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Xin Su",
+      "Tingwen Wang",
+      "Kuixing Teng"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt25434854"
+    }
+  }
+}

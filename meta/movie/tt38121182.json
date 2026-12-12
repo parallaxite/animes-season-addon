@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt38121182",
+    "type": "movie",
+    "name": "Jujutsu Kaisen: Execution",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204066-Gb5k7j6Cpbng.jpg",
+    "background": "https://images.metahub.space/background/medium/tt38121182/img",
+    "logo": "https://images.metahub.space/logo/medium/tt38121182/img",
+    "description": "A veil abruptly descends over the busy Shibuya area amid the bustling Halloween crowds, trapping countless civilians inside. In the aftermath, ten colonies across Japan are transformed into dens of curses.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "88 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Jun&apos;ya Enoki",
+      "Yuma Uchida",
+      "Shigeru Chiba"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt38121182"
+    }
+  }
+}

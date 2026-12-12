@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt36461929",
+    "type": "movie",
+    "name": "The Keeper of the Camphor Tree",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189956-6CFMaDqxTTNl.jpg",
+    "background": "https://live.metahub.space/background/medium/tt36461929/img",
+    "logo": "https://live.metahub.space/logo/medium/tt36461929/img",
+    "description": "Reito Naoi, a young man fired unfairly from his day job, finds himself hitting rock bottom when he's arrested after a desperate attempt to get back on his feet. With nothing left to him, he surrendered himself to fate, giving up on any hopes for the future, and lost the will to make his own choices in life. But one day, a chance encounter threw him a lifeline that could change his fate forever.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Mystery",
+      "Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "114 min",
+    "imdbRating": "6.3",
+    "cast": [
+      "Fumiya Takahashi",
+      "Yuki Amami",
+      "Asuka Saito"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36461929"
+    }
+  }
+}

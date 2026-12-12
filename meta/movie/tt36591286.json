@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt36591286",
+    "type": "movie",
+    "name": "The Square",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206500-8Zks97lLikes.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206500-ECNXm9MyLS2T.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt36591286/img",
+    "description": "Isak Borg is the first secretary of Swedish Embassy in Pyongyang. Even though he's a diplomat, he is secretly dating Bok-joo, a local traffic officer. One day, after a shady man was seen at their secret meeting spot, Bok-joo goes missing. With his departure date approaching, Borg searches for Bok-joo and begins to get suspicious of his interpreter, Lee Myeong-jun.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "74 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Jeon Woon-jong",
+      "Lee Chan-yong",
+      "Lee Ga-young"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt36591286"
+    }
+  }
+}

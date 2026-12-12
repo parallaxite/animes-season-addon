@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt30400536",
+    "type": "movie",
+    "name": "Crayon Shin-chan: Our Dinosaur Diary",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171145-tvVUfRjbD4AZ.png",
+    "background": "https://images.metahub.space/background/medium/tt30400536/img",
+    "logo": "https://images.metahub.space/logo/medium/tt30400536/img",
+    "description": "After a theme park that revives extinct dinosaurs is opened in Tokyo, Shinnosuke's pet dog, Shiro, crosses paths with a small dinosaur. The two befriend each other, but their friendship might affect the existence of the park.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "106 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Yumiko Kobayashi",
+      "Miki Narahashi",
+      "Toshiyuki Morikawa"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt30400536"
+    }
+  }
+}

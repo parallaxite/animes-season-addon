@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt29092780",
+    "type": "movie",
+    "name": "Sasaki and Miyano: Graduation",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx146743-MQNPLbWH0mI9.jpg",
+    "background": "https://live.metahub.space/background/medium/tt29092780/img",
+    "logo": "https://live.metahub.space/logo/medium/tt29092780/img",
+    "description": "As Sasaki prepares for his college entrance exams, Miyano tries to make the most of their limited time together while grappling with his own emotions.",
+    "genres": [
+      "Animation",
+      "Romance"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "50 min",
+    "imdbRating": "7.9",
+    "cast": [
+      "Yusuke Shirai",
+      "Soma Saito",
+      "Yoshitsugu Matsuoka"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt29092780"
+    }
+  }
+}

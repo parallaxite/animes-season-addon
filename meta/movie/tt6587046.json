@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt6587046",
+    "type": "movie",
+    "name": "The Boy and the Heron",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109979-BRHXpBkCw4oc.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/109979-eeUPfBXMEflG.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt6587046/img",
+    "description": "In the wake of his mother's death and his father's remarriage, a headstrong boy ventures into a dreamlike world shared by the living and the dead in search of his missing stepmother.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "124 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Soma Santoki",
+      "Masaki Suda",
+      "Kô Shibasaki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt6587046"
+    }
+  }
+}

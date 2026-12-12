@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt16270512",
+    "type": "movie",
+    "name": "The Birth of Kitaro: The Mystery of GeGeGe",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx130622-teeWBNWE9RPk.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/130622-UcfxL5Jerll2.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt16270512/img",
+    "description": "1955. Kitaro's father, Medama Oyaji, comes to Yagura Village in search of his missing wife. The village was ruled by the Ryuga clan, which controls Japan's political and business circles behind the scenes. Mizuki, who works at a blood bank, visits the village with a secret mission to mourn the death of the head of his family, and meets Kitaro's father. While an ugly fight unfolds over the succession of the head of the family, a member of the family is brutally murdered at the village shrine. It was the beginning of a terrifying chain of events.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Mystery",
+      "Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "104 min",
+    "imdbRating": "7.2",
+    "cast": [
+      "Miyuki Sawashiro",
+      "Masako Nozawa",
+      "Toshihiko Seki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt16270512"
+    }
+  }
+}

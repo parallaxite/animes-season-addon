@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "id": "tt35995459",
+    "type": "series",
+    "name": "Hotel Inhumans",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184034-gjIi5TIHJpZv.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184034-iqhrtWaMTlwA.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt35995459/img",
+    "description": "The best hotels must meet certain standards, including the finest cuisine, ways to relax, and entertainment. Of course, they also need the best selection of weapons, reliable ways to falsify one's identity, and ways to dispose of evidence. In this hotel at the border of death stand two concierges, Ikuro Hoshi and Sara Haizaki. What kinds of requests will the assassins have for them next?",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2025–",
+    "runtime": "24 min",
+    "imdbRating": "6.1",
+    "cast": [
+      "Yusuke Kobayashi",
+      "Hinano Shirahama"
+    ],
+    "videos": [
+      {
+        "id": "tt35995459:1:1",
+        "title": "Sister Sister",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2025-07-06T00:00:00.000Z",
+        "overview": "A wounded man flees to Hotel Inhumans, where they cater to a certain clientele and the concierges are skilled.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/1/w780.jpg",
+        "moviedb_id": 5738140
+      },
+      {
+        "id": "tt35995459:1:2",
+        "title": "Dying Service 1",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2025-07-13T00:00:00.000Z",
+        "overview": "Kase is a hitman who stays at the hotel when he escapes the life others believe he leads.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/2/w780.jpg",
+        "moviedb_id": 6358809
+      },
+      {
+        "id": "tt35995459:1:3",
+        "title": "Dying Service 2",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2025-07-20T00:00:00.000Z",
+        "overview": "Kase's wound is dire. As his consciousness fades, memories of his wife, and one last request, fill his mind.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/3/w780.jpg",
+        "moviedb_id": 6372131
+      },
+      {
+        "id": "tt35995459:1:4",
+        "title": "Corpse Reviver",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2025-07-27T00:00:00.000Z",
+        "overview": "Nina has been raised to kill. One night, at the hotel bar, she listens to her next target's newest song.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/4/w780.jpg",
+        "moviedb_id": 6372132
+      },
+      {
+        "id": "tt35995459:1:5",
+        "title": "Remember Me",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2025-08-03T00:00:00.000Z",
+        "overview": "A couple arrives at the hotel. As Ikuro offers to take their weapons, Sara stops him for a surprising reason.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/5/w780.jpg",
+        "moviedb_id": 6391463
+      },
+      {
+        "id": "tt35995459:1:6",
+        "title": "A Last Supper 1",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2025-08-10T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/6/w780.jpg",
+        "moviedb_id": 6391464
+      },
+      {
+        "id": "tt35995459:1:7",
+        "title": "A Last Supper 2",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2025-08-17T00:00:00.000Z",
+        "overview": "Sara and Ikuro fight in their own ways for the sake of their guest, Ringo, as her condition quickly worsens.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/7/w780.jpg",
+        "moviedb_id": 6424176
+      },
+      {
+        "id": "tt35995459:1:8",
+        "title": "Spider",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2025-08-24T00:00:00.000Z",
+        "overview": "A reporter who specializes in scandals tails a gunman from a murder scene to a hotel that isn't on any map.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/8/w780.jpg",
+        "moviedb_id": 6424177
+      },
+      {
+        "id": "tt35995459:1:9",
+        "title": "Risk Management",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2025-08-31T00:00:00.000Z",
+        "overview": "An old man claiming to be a regular arrives at the hotel, but his last stay there was twenty years ago!",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/9/w780.jpg",
+        "moviedb_id": 6478028
+      },
+      {
+        "id": "tt35995459:1:10",
+        "title": "Another Sky 1",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2025-09-07T00:00:00.000Z",
+        "overview": "Sniper Danica and spotter Chetana are a sought after team, but they first met when Danica was betrayed.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/10/w780.jpg",
+        "moviedb_id": 6478029
+      },
+      {
+        "id": "tt35995459:1:11",
+        "title": "Another Sky 2",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2025-09-14T00:00:00.000Z",
+        "overview": "Chetana has disappeared. Will Danica act to save her, or will she keep the promise they made to each other?",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/11/w780.jpg",
+        "moviedb_id": 6518287
+      },
+      {
+        "id": "tt35995459:1:12",
+        "title": "Another Sky 3",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2025-09-21T00:00:00.000Z",
+        "overview": "Chetana finds out that Danica has been forced into a contract. Meanwhile, Danica and Palan prepare for a kill.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/12/w780.jpg",
+        "moviedb_id": 6523728
+      },
+      {
+        "id": "tt35995459:1:13",
+        "title": "Another Sky 4",
+        "season": 1,
+        "episode": 13,
+        "number": 13,
+        "released": "2025-09-28T00:00:00.000Z",
+        "overview": "Ikuro and Sara's rescue mission is not without consequences. Later, they return to their duties at the hotel.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/1/13/w780.jpg",
+        "moviedb_id": 6523729
+      },
+      {
+        "id": "tt35995459:2:1",
+        "title": "Piano Lesson 1",
+        "season": 2,
+        "episode": 1,
+        "number": 1,
+        "released": "2026-10-04T00:00:00.000Z",
+        "overview": "A teenaged hired killer stays at Hotel Inhumans while infiltrating a high school for a job.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/1/w780.jpg",
+        "moviedb_id": 7903977
+      },
+      {
+        "id": "tt35995459:2:2",
+        "title": "Piano Lesson 2",
+        "season": 2,
+        "episode": 2,
+        "number": 2,
+        "released": "2026-10-11T00:00:00.000Z",
+        "overview": "A teenaged hired killer learns about what it takes to play piano and what it takes to be a friend.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/2/w780.jpg",
+        "moviedb_id": 7903979
+      },
+      {
+        "id": "tt35995459:2:3",
+        "title": "A Sweet Job 1",
+        "season": 2,
+        "episode": 3,
+        "number": 3,
+        "released": "2026-10-18T00:00:00.000Z",
+        "overview": "There’s a new arrival at Hotel Inhumans, and a treasured companion goes missing.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/3/w780.jpg",
+        "moviedb_id": 7903980
+      },
+      {
+        "id": "tt35995459:2:4",
+        "title": "A Sweet Job 2, First Guest",
+        "season": 2,
+        "episode": 4,
+        "number": 4,
+        "released": "2026-10-25T00:00:00.000Z",
+        "overview": "Time is running out to find a treasured companion, and a first time guest makes a last minute booking.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/4/w780.jpg",
+        "moviedb_id": 7903981
+      },
+      {
+        "id": "tt35995459:2:5",
+        "title": "Follow-up",
+        "season": 2,
+        "episode": 5,
+        "number": 5,
+        "released": "2026-11-01T00:00:00.000Z",
+        "overview": "On her way home from cram school, a fourth grader gets help from a kind stranger.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/5/w780.jpg",
+        "moviedb_id": 7903982
+      },
+      {
+        "id": "tt35995459:2:6",
+        "title": "Don't Cry, Baby",
+        "season": 2,
+        "episode": 6,
+        "number": 6,
+        "released": "2026-11-08T00:00:00.000Z",
+        "overview": "Sara finds herself in a difficult situation after going to pick up a hotel guest.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/6/w780.jpg",
+        "moviedb_id": 7903983
+      },
+      {
+        "id": "tt35995459:2:7",
+        "title": "Motorcycle Diaries 1",
+        "season": 2,
+        "episode": 7,
+        "number": 7,
+        "released": "2026-11-15T00:00:00.000Z",
+        "overview": "Koshiba frequents a convenience store where the artistically inclined Hikaru works part time.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/7/w780.jpg",
+        "moviedb_id": 7903984
+      },
+      {
+        "id": "tt35995459:2:8",
+        "title": "Motorcycles Diaries 2",
+        "season": 2,
+        "episode": 8,
+        "number": 8,
+        "released": "2026-11-22T00:00:00.000Z",
+        "overview": "Hikaru is desperate to regain something she lost and she enlists Koshiba's help to recover it.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/8/w780.jpg",
+        "moviedb_id": 7903985
+      },
+      {
+        "id": "tt35995459:2:9",
+        "title": "Wandering Bird",
+        "season": 2,
+        "episode": 9,
+        "number": 9,
+        "released": "2026-11-29T00:00:00.000Z",
+        "overview": "Murdoch prides himself on only targeting villains, but when a job cuts close to home, it questions everything.",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/9/w780.jpg",
+        "moviedb_id": 7903986
+      },
+      {
+        "id": "tt35995459:2:10",
+        "title": "Episode 10",
+        "season": 2,
+        "episode": 10,
+        "number": 10,
+        "released": "2026-12-06T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/10/w780.jpg",
+        "moviedb_id": 7903988
+      },
+      {
+        "id": "tt35995459:2:11",
+        "title": "Episode 11",
+        "season": 2,
+        "episode": 11,
+        "number": 11,
+        "released": "2026-12-13T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/11/w780.jpg",
+        "moviedb_id": 7903989
+      },
+      {
+        "id": "tt35995459:2:12",
+        "title": "Episode 12",
+        "season": 2,
+        "episode": 12,
+        "number": 12,
+        "released": "2026-12-20T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/12/w780.jpg",
+        "moviedb_id": 7903990
+      },
+      {
+        "id": "tt35995459:2:13",
+        "title": "Episode 13",
+        "season": 2,
+        "episode": 13,
+        "number": 13,
+        "released": "2026-12-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt35995459/2/13/w780.jpg",
+        "moviedb_id": 7903991
+      }
+    ]
+  }
+}

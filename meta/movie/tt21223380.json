@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt21223380",
+    "type": "movie",
+    "name": "Doraemon the Movie: Nobita's Sky Utopia",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151896-F9HNSlTPpN9h.jpg",
+    "background": "https://images.metahub.space/background/medium/tt21223380/img",
+    "logo": "https://images.metahub.space/logo/medium/tt21223380/img",
+    "description": "Doraemon, Nobita and his friends go to find Utopia, a perfect land in the sky where everyone lives with happiness, using an airship having a time warp function.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "107 min",
+    "imdbRating": "6.7",
+    "cast": [
+      "Wasabi Mizuta",
+      "Megumi Ôhara",
+      "Yumi Kakazu"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt21223380"
+    }
+  }
+}

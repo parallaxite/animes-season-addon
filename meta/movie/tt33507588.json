@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt33507588",
+    "type": "movie",
+    "name": "Senpai Is an Otokonoko Movie: Sunshine After the Rain",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182158-ztLTD2FKPnrd.jpg",
+    "background": "https://live.metahub.space/background/medium/tt33507588/img",
+    "logo": "https://live.metahub.space/logo/medium/tt33507588/img",
+    "description": "During spring break, Saki visits her father and has a close encounter with a whale. / Makoto confronts a former classmate. Meanwhile, Saki must make a difficult decision. / Saki is upset after spending the day at her mother's house. Makoto, meanwhile, decides to take a step forward. / After much thought, Saki finally makes a decision.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Romance",
+      "Drama"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "83 min",
+    "imdbRating": "7.6",
+    "cast": [
+      "Shuichiro Umeda",
+      "Akira Sekine",
+      "Yuma Uchida"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt33507588"
+    }
+  }
+}

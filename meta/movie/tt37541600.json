@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt37541600",
+    "type": "movie",
+    "name": "Shinbi's Haunted House: One More Summon",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b206856-K3T38n8LQJRh.png",
+    "background": "https://live.metahub.space/background/medium/tt37541600/img",
+    "logo": "https://live.metahub.space/logo/medium/tt37541600/img",
+    "description": "10 years later — Shinbi's Haunted House returns! Hari is now a college student, and Shinbi has become a global superstar! By chance, Shinbi reveals himself to the world… and becomes incredibly famous. With Shinbi's appearance, Dokkaebi who had long been hiding across the globe begin to emerge one by one. They gather in Seoul to throw a World Dokkaebi Festival. But just as the celebration reaches its peak... He, who had been asleep for ages, finally awakens! In an instant, the festival turns into a living nightmare...",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure",
+      "Family"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "87 min",
+    "imdbRating": "8.0",
+    "cast": [
+      "Kim Young-eun",
+      "Cho Hyun-jung",
+      "Shin Yong-woo"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt37541600"
+    }
+  }
+}

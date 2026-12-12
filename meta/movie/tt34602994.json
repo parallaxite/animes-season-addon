@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "tt34602994",
+    "type": "movie",
+    "name": "Binan Kouko Chikyuu Bouei-bu Eternal Love!",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179838-qCOaqbhZ8eFX.jpg",
+    "background": "https://images.metahub.space/background/medium/tt34602994/img",
+    "logo": "https://images.metahub.space/logo/medium/tt34602994/img",
+    "description": "A new film announced for the 10th anniversary of Binan Koukou Chikyuu Bouei-bu.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "81 min",
+    "cast": [
+      "Takuya Eguchi",
+      "Jun Fukuyama",
+      "Shôta Hayama"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt34602994"
+    }
+  }
+}

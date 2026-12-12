@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt41611916",
+    "type": "movie",
+    "name": "Summer Pockets Season 1: Omnibus - Across the Seven Seas",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206609-yjGQHzfaBqWC.jpg",
+    "background": "https://live.metahub.space/background/medium/tt41611916/img",
+    "logo": "https://live.metahub.space/logo/medium/tt41611916/img",
+    "description": "A theatrical compilation film covering episodes 3–6 of the TV anime Summer Pockets.  Hairi arrives on Torishirojima Island, where he meets a girl, Kamome, who dreams of going on an adventure.",
+    "genres": [
+      "Animation",
+      "Romance",
+      "Mystery",
+      "Drama"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "86 min",
+    "cast": [
+      "Konomi Kohara",
+      "Shoya Chiba",
+      "Aimi Tanaka"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt41611916"
+    }
+  }
+}

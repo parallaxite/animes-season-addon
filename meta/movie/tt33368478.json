@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt33368478",
+    "type": "movie",
+    "name": "Girl on Edge",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b199354-ZunL66n4MWmY.jpg",
+    "background": "https://live.metahub.space/background/medium/tt33368478/img",
+    "logo": "https://live.metahub.space/logo/medium/tt33368478/img",
+    "description": "Figure skater Jiang struggles to salvage her career under the ruthless eye of her mother and coach, Wang. At the rink, she finds a kindred spirit in Zhong. But when Wang begins to train Zhong, tension builds and Jiang’s ambition spirals into destructive obsession.",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "105 min",
+    "imdbRating": "6.4",
+    "cast": [
+      "Zhang Zifeng",
+      "Ma Yili",
+      "Ding Xiangyuan"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt33368478"
+    }
+  }
+}

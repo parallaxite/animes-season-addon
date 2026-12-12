@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt39123173",
+    "type": "movie",
+    "name": "Love Live! Hasunosora Girls' High School Idol Club Bloom Garden Party",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194167-kPUIZQFObAau.jpg",
+    "background": "https://live.metahub.space/background/medium/tt39123173/img",
+    "logo": "https://live.metahub.space/logo/medium/tt39123173/img",
+    "description": "Hasunosora is hosting the Bloom Garden Party, a cultural festival headlined by the School Idol Club; the 102nd class also returns to perform alongside the club's active members while the 103rd class prepares for their final live.",
+    "genres": [
+      "Animation",
+      "Music"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "75 min",
+    "imdbRating": "8.4",
+    "cast": [
+      "Nozomi Nirei",
+      "Kokona Nonaka",
+      "Kanna Kan"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt39123173"
+    }
+  }
+}

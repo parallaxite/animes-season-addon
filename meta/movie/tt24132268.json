@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "id": "tt24132268",
+    "type": "movie",
+    "name": "Fafner: Behind the Line",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143201-UZk4gT07EWb5.jpg",
+    "background": "https://live.metahub.space/background/medium/tt24132268/img",
+    "logo": "https://live.metahub.space/logo/medium/tt24132268/img",
+    "description": "Takes place between Soukyuu no Fafner Heaven and Earth and Soukyuu no Fafner Exodus.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "53 min",
+    "imdbRating": "6.8",
+    "cast": [
+      "Makoto Ishii",
+      "Kohei Kiyasu",
+      "Marika Matsumoto"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt24132268"
+    }
+  }
+}

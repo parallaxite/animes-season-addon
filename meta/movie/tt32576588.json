@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt32576588",
+    "type": "movie",
+    "name": "BOCCHI THE ROCK! Recap Part 2",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171099-JexoHylkSZ6r.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171099-10pR2uCW5Kah.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32576588/img",
+    "description": "Hitori Gotoh, aka Bocchi-chan, plays guitar in hopes of joining a band. And while she's famous online, what's holding her back is that she's incredibly introverted. That is, until a desperate drummer gets Bocchi-chan out of her shell and onto the stage.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Music"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "76 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Yoshino Aoyama",
+      "Sayumi Suzushiro",
+      "Saku Mizuno"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32576588"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "id": "tt37533007",
+    "type": "series",
+    "name": "Dead Account",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187901-T91HmZAaNwOF.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187901-03I5T8QVX1FG.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt37533007/img",
+    "description": "When people die, their social media can sometimes become \"ghost accounts,\" manifesting their owners as digital specters. While trying to pay for his sister's medical bills, Soji Enishiro awakens cyberkinesis and is dragged to Miden Academy, a secret school where spirit mediums train to fight digitized ghosts. Now Soji must master his powers before the online afterlife spills into the real world!",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026–2026",
+    "imdbRating": "6.1",
+    "cast": [
+      "Nobuhiko Okamoto",
+      "Koki Uchiyama",
+      "Fairouz Ai"
+    ],
+    "videos": [
+      {
+        "id": "tt37533007:1:1",
+        "title": "He's a Flamebaiter",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2026-01-10T00:00:00.000Z",
+        "overview": "Soji Enishiro streams inflammatory content to make money for his family. Until one day, everything changes...",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/1/w780.jpg",
+        "moviedb_id": 6044206
+      },
+      {
+        "id": "tt37533007:1:2",
+        "title": "Miden Academy",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2026-01-17T00:00:00.000Z",
+        "overview": "Soji wakes up at Miden Academy, a training facility for exorcists that wants to recruit him.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/2/w780.jpg",
+        "moviedb_id": 6786465
+      },
+      {
+        "id": "tt37533007:1:3",
+        "title": "Cyberkinesis Output Test",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2026-01-24T00:00:00.000Z",
+        "overview": "In order to attend Miden Academy and achieve his goal, Soji must learn to control his flame.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/3/w780.jpg",
+        "moviedb_id": 6834906
+      },
+      {
+        "id": "tt37533007:1:4",
+        "title": "The Worst Trio Possible",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2026-01-31T00:00:00.000Z",
+        "overview": "Soji's first mission alongside bickering Kasubata and Urusugawa runs into an unforeseen complication.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/4/w780.jpg",
+        "moviedb_id": 6834907
+      },
+      {
+        "id": "tt37533007:1:5",
+        "title": "The Anachronistic Exorcist",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2026-02-07T00:00:00.000Z",
+        "overview": "An ambush by Sad Boy K has Soji on the ropes until a timely run-in by a powerful exorcist.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/5/w780.jpg",
+        "moviedb_id": 6834908
+      },
+      {
+        "id": "tt37533007:1:6",
+        "title": "An Encounter In the Mountains",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2026-02-14T00:00:00.000Z",
+        "overview": "Soji gets training from Haijima and learns more about his team in preparation for a major school contest.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/6/w780.jpg",
+        "moviedb_id": 6834909
+      },
+      {
+        "id": "tt37533007:1:7",
+        "title": "The A-B Battle",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2026-02-21T00:00:00.000Z",
+        "overview": "The grudge match between, with Class 1-B hoping to make up for an earlier, devastating loss to Class 1-A.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/7/w780.jpg",
+        "moviedb_id": 6834910
+      },
+      {
+        "id": "tt37533007:1:8",
+        "title": "Open the Window, and...",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2026-02-28T00:00:00.000Z",
+        "overview": "When Class 1-B ends up divided, Hasumi struggles to reunite with Kasubata before all hope is lost.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/8/w780.jpg",
+        "moviedb_id": 6834911
+      },
+      {
+        "id": "tt37533007:1:9",
+        "title": "The Battle at Sainokawara",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2026-03-07T00:00:00.000Z",
+        "overview": "While Hasumi races to save Kasubata, Soji and Urusugawa face off against their rivals.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/9/w780.jpg",
+        "moviedb_id": 6834912
+      },
+      {
+        "id": "tt37533007:1:10",
+        "title": "He's a Freezer-type",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2026-03-14T00:00:00.000Z",
+        "overview": "Soji and Kasubata's battles resolve, but a fearsome enemy still awaits the weakened squad.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/10/w780.jpg",
+        "moviedb_id": 6834913
+      },
+      {
+        "id": "tt37533007:1:11",
+        "title": "The A-B Alliance",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2026-03-21T00:00:00.000Z",
+        "overview": "Soji's options continue to narrow as he faces a fallen former classmate.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/11/w780.jpg",
+        "moviedb_id": 6834914
+      },
+      {
+        "id": "tt37533007:1:12",
+        "title": "The Hot Springs Town After the Thaw",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2026-03-28T00:00:00.000Z",
+        "overview": "The battle with the ghost account reaches its climax, and the survivors deal with the aftermath.",
+        "thumbnail": "https://episodes.metahub.space/tt37533007/1/12/w780.jpg",
+        "moviedb_id": 6834915
+      }
+    ]
+  }
+}

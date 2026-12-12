@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "id": "tt38412257",
+    "type": "series",
+    "name": "Li'l Miss Vampire Can't Suck Right",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186524-JSsyFR3FqTO8.jpg",
+    "background": "https://live.metahub.space/background/medium/tt38412257/img",
+    "logo": "https://live.metahub.space/logo/medium/tt38412257/img",
+    "description": "With her cool, mysterious aura, transfer student Ishikawa Luna is already the most popular girl in class. Ohtori, on the other hand, is so average he's practically a background character. The thought of ever speaking with Luna never even crossed his mind—until he accidentally discovers her secret: She’s a vampire…who's absolutely terrible at sucking blood!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2025–2025",
+    "runtime": "24 min",
+    "imdbRating": "6.2",
+    "cast": [
+      "Minami Tanaka",
+      "Kensho Ono",
+      "Mao Ichimichi"
+    ],
+    "videos": [
+      {
+        "id": "tt38412257:1:1",
+        "title": "Li'l Miss Vampire Is Very Bad",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2025-10-12T00:00:00.000Z",
+        "overview": "The new transfer student, Luna Ishikawa, is a vampire with a secret: she can't suck blood to save her life!",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/1/w780.jpg",
+        "moviedb_id": 5964240
+      },
+      {
+        "id": "tt38412257:1:2",
+        "title": "Li'l Miss Vampire and Sakuma-san",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2025-10-19T00:00:00.000Z",
+        "overview": "Ishikawa's classmate, Eiko Sakuma, stumbles upon her practice session with Otori in the school library.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/2/w780.jpg",
+        "moviedb_id": 6597690
+      },
+      {
+        "id": "tt38412257:1:3",
+        "title": "Li'l Miss Vampire and the Sports Tournament / Li'l Miss Vampire and the Club Search",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2025-10-26T00:00:00.000Z",
+        "overview": "Ishikawa battles an empty stomach in the middle of a basketball match. Ishikawa looks for a club to join.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/3/w780.jpg",
+        "moviedb_id": 6597691
+      },
+      {
+        "id": "tt38412257:1:4",
+        "title": "Li'l Miss Vampire and Cooking Class / Li'l Miss Vampire's Day Out",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2025-11-02T00:00:00.000Z",
+        "overview": "Ishikawa bakes a pound cake for an assignment in class. Otori and Ishikawa go to the mall to eat udon.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/4/w780.jpg",
+        "moviedb_id": 6597692
+      },
+      {
+        "id": "tt38412257:1:5",
+        "title": "Li'l Miss Vampire and Kusunoki-san / Li'l Miss Vampire's Birthday",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2025-11-09T00:00:00.000Z",
+        "overview": "Ishikawa learns more about her classmate, Misa Kusunoki. The students in 2-A celebrate Ishikawa's birthday.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/5/w780.jpg",
+        "moviedb_id": 6597693
+      },
+      {
+        "id": "tt38412257:1:6",
+        "title": "Li'l Miss Vampire's Interview / Li'l Miss Vampire Visits Otori-kun",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2025-11-16T00:00:00.000Z",
+        "overview": "Ishikawa is interviewed by the local newspaper. Ishikawa visits Otori's house to look at his paintings.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/6/w780.jpg",
+        "moviedb_id": 6597694
+      },
+      {
+        "id": "tt38412257:1:7",
+        "title": "Li'l Miss Vampire and Swimsuits",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2025-11-23T00:00:00.000Z",
+        "overview": "With finals over and summer vacation on the horizon, Ishikawa goes shopping for a swimsuit with the girls.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/7/w780.jpg",
+        "moviedb_id": 6597695
+      },
+      {
+        "id": "tt38412257:1:8",
+        "title": "Li'l Miss Vampire and the Beach",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2025-11-30T00:00:00.000Z",
+        "overview": "Otori, Ishikawa, and the rest of their class go on a day trip to the beach.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/8/w780.jpg",
+        "moviedb_id": 6597696
+      },
+      {
+        "id": "tt38412257:1:9",
+        "title": "Li'l Miss Vampire and the Start of Summer Vacation",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2025-12-07T00:00:00.000Z",
+        "overview": "Summer vacation has begun, but the whole school is busy getting ready for the upcoming school festival.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/9/w780.jpg",
+        "moviedb_id": 6597697
+      },
+      {
+        "id": "tt38412257:1:10",
+        "title": "Li'l Miss Vampire and the School Festival",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2025-12-14T00:00:00.000Z",
+        "overview": "It's time for Kashinokidai High School's annual festival, with food, games, and performances galore!",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/10/w780.jpg",
+        "moviedb_id": 6597698
+      },
+      {
+        "id": "tt38412257:1:11",
+        "title": "Li'l Miss Vampire and the After-Party / Li'l Miss Vampire's Surprise Plan",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2025-12-21T00:00:00.000Z",
+        "overview": "Class 2-A meet up after the school festival at an okonomiyaki restaurant. Ishikawa plans a surprise party.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/11/w780.jpg",
+        "moviedb_id": 6597700
+      },
+      {
+        "id": "tt38412257:1:12",
+        "title": "Li'l Miss Vampire's Present",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2025-12-28T00:00:00.000Z",
+        "overview": "Ishikawa throws a birthday party for Otori at her house, with a special surprise present.",
+        "thumbnail": "https://episodes.metahub.space/tt38412257/1/12/w780.jpg",
+        "moviedb_id": 6597701
+      }
+    ]
+  }
+}

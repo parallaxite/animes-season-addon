@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt37061307",
+    "type": "movie",
+    "name": "The Obsessed",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193294-cWRDRpwqGYDA.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/193294-FSnDTUnbAEA1.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt37061307/img",
+    "description": "Giuseppe is carried by passing passions—singing, insects, private investigation, embroidery—until one day in the park, he meets a quiet balloon seller. Something about her makes him pause.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Romance",
+      "Music"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "98 min",
+    "imdbRating": "7.5",
+    "cast": [
+      "Masaya Sano",
+      "Moka Kamishiraishi",
+      "Hayato Kakizawa"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt37061307"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt39371353",
+    "type": "movie",
+    "name": "Chimney Town: Frozen in Time",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190668-8r3mK40eIm3E.png",
+    "background": "https://live.metahub.space/background/medium/tt39371353/img",
+    "logo": "https://live.metahub.space/logo/medium/tt39371353/img",
+    "description": "After losing his friend Poupelle, young Lubicchi wanders into a mysterious realm where a clock in a tower is frozen at 11:59. To return home, he must restart it – and find the courage to believe again.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy",
+      "Adventure"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "98 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Masataka Kubota",
+      "Mana Ashida",
+      "Yuzuna Nagase"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt39371353"
+    }
+  }
+}

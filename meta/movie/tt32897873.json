@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "tt32897873",
+    "type": "movie",
+    "name": "Pole Princess!! Movie",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163363-KTP19xPR3i3k.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163363-V5P0FRC9JEbV.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32897873/img",
+    "description": "The story centers on the \"Pole Dance Japan Cup\" competition, where protagonist Hinano Hoshikita and her friends will compete as the Galaxy Princesses. They will compete with the competition's four-time champion team, Aile d'Ange.",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2023",
+    "imdbRating": "6.7",
+    "cast": [
+      "Rio Tsuchiya",
+      "Anna Suzuki",
+      "Yui Ogura"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32897873"
+    }
+  }
+}

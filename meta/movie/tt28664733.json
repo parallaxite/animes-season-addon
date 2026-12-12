@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt28664733",
+    "type": "movie",
+    "name": "Lost in Starlight",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx192002-sZCUa2OSDhZi.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/192002-4EiBKviJr5oX.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt28664733/img",
+    "description": "When an astronaut leaves Earth for Mars, the vast infinite space divides star-crossed lovers.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "96 min",
+    "imdbRating": "7.0",
+    "cast": [
+      "Kim Tae-ri",
+      "Hong Kyung",
+      "Sharon Kwon"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt28664733"
+    }
+  }
+}

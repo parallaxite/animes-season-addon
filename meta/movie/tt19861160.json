@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt19861160",
+    "type": "movie",
+    "name": "Sailor Moon Cosmos",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx148149-BevkRzKDtNIx.png",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/148149-dVUcKlezzLG0.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt19861160/img",
+    "description": "One by one, Sailor Moon's friends and loved ones are targeted by a formidable new enemy who threatens to destroy everything and rule over the cosmos.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "80 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Kotono Mitsuishi",
+      "Hisako Kanemoto",
+      "Rina Satô"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt19861160"
+    }
+  }
+}

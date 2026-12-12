@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt31068334",
+    "type": "movie",
+    "name": "Liberated from Paradise: Resonance of the Heart",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx157330-Ow09pWu8lqCT.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/157330-aj6Wx9iSvuaV.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt31068334/img",
+    "description": "In 2400, most of humanity still lives without physical bodies inside the digital paradise DEVA, but Angela Balzac's rebellion left consequences its security forces could not erase. During the chaos, numerous agents escaped to Earth after stealing material bodies and hardware containing their personal data, then vanished from DEVA's surveillance.  These fugitives, now called the Fallen, have become a threat whose true purpose is unknown. Agents Gabriel, Arma, and Daniel are sent to track them across the surface, where the lingering Nano Hazard makes the environment itself dangerous. The closer they come to the Fallen, the harder it becomes to trust everything they were told about Angela's revolt and the 'paradise' they have been ordered to protect.",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "128 min",
+    "imdbRating": "6.9",
+    "cast": [
+      "Ayane Sakura",
+      "Saori Hayami",
+      "Yoshino Aoyama"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt31068334"
+    }
+  }
+}

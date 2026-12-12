@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt32339908",
+    "type": "movie",
+    "name": "Ghost in the Shell: SAC_2045 Saigo no Ningen",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163143-JtMJ8LMEzQRK.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163143-lLeOH7gyVa3k.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32339908/img",
+    "description": "In 2045, amidst an economic disaster and the rapid evolution of AI in a world where sustainable warfare is on the rise, Public Security Section 9, led by Motoko Kusanagi, arrives in Tokyo to confront the \"post-human\" Takashi Shimamura and prevent the looming threat of nuclear war. A compilation film with newly added footage.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Science Fiction"
+    ],
+    "releaseInfo": "2023",
+    "runtime": "130 min",
+    "imdbRating": "5.8",
+    "cast": [
+      "Atsuko Tanaka",
+      "Akio Otsuka",
+      "Koichi Yamadera"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32339908"
+    }
+  }
+}

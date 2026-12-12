@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "id": "tt28247170",
+    "type": "series",
+    "name": "Doctor Elise: The Royal Lady with the Lamp",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx162144-T0y7XyTFhSYJ.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/162144-EY0vpBkP5gDj.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt28247170/img",
+    "description": "Making up for her sins in a past life as the evil princess Elise, Aoi Takamoto dedicates her life to saving people as a doctor. But a fatal accident cuts her atonement short, and suddenly, she's back to her previous life, 10 years before her death! Will her foresight and medical brilliance help her change her past ways and heal an ailing empire, or is fate doomed to repeat itself?",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2024–2024",
+    "runtime": "24 min",
+    "imdbRating": "6.9",
+    "cast": [
+      "Yui Ishikawa",
+      "Yohei Azakami",
+      "Yoshimasa Hosoya"
+    ],
+    "videos": [
+      {
+        "id": "tt28247170:0:1",
+        "title": "Elise's Clinical Record #1: Influenza",
+        "season": 0,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-01-05T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/1/w780.jpg",
+        "moviedb_id": 5055263
+      },
+      {
+        "id": "tt28247170:0:2",
+        "title": "Elise's Clinical Record #2: Winter Dehydration Symptoms",
+        "season": 0,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-01-07T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/2/w780.jpg",
+        "moviedb_id": 5055264
+      },
+      {
+        "id": "tt28247170:0:3",
+        "title": "Mini Drama #1: Pallas Is a Bookworm",
+        "season": 0,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-01-11T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/3/w780.jpg",
+        "moviedb_id": 5068788
+      },
+      {
+        "id": "tt28247170:0:4",
+        "title": "Mini Drama #2: Midnight Brother Choir",
+        "season": 0,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-01-18T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/4/w780.jpg",
+        "moviedb_id": 5082997
+      },
+      {
+        "id": "tt28247170:0:5",
+        "title": "Elise's Clinical Record #3: First Aid for Injuries",
+        "season": 0,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-01-21T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/5/w780.jpg",
+        "moviedb_id": 5090631
+      },
+      {
+        "id": "tt28247170:0:6",
+        "title": "Mini Drama #3: Yes, We Are Academics",
+        "season": 0,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-01-25T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/6/w780.jpg",
+        "moviedb_id": 5099287
+      },
+      {
+        "id": "tt28247170:0:7",
+        "title": "Mini Drama #4: Certainly a Love Story",
+        "season": 0,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-02-01T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/7/w780.jpg",
+        "moviedb_id": 5107192
+      },
+      {
+        "id": "tt28247170:0:8",
+        "title": "Elise's Clinical Record #4: Improving Shoulder Stiffness",
+        "season": 0,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-02-04T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/8/w780.jpg",
+        "moviedb_id": 5124401
+      },
+      {
+        "id": "tt28247170:0:9",
+        "title": "Mini Drama #5: Presents Should Be Planned",
+        "season": 0,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-02-08T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/9/w780.jpg",
+        "moviedb_id": 5126845
+      },
+      {
+        "id": "tt28247170:0:10",
+        "title": "Mini Drama #6: Big Brother Chris's Coordination",
+        "season": 0,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-02-15T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/10/w780.jpg",
+        "moviedb_id": 5140084
+      },
+      {
+        "id": "tt28247170:0:11",
+        "title": "Elise's Clinical Record #5: Sensitivity to the Cold",
+        "season": 0,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-02-18T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/11/w780.jpg",
+        "moviedb_id": 5153553
+      },
+      {
+        "id": "tt28247170:0:12",
+        "title": "Mini Drama #7: Mikhail's Gift",
+        "season": 0,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-02-22T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/12/w780.jpg",
+        "moviedb_id": 5158249
+      },
+      {
+        "id": "tt28247170:0:13",
+        "title": "Mini Drama #8: Hans' Kink",
+        "season": 0,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-02-29T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/13/w780.jpg",
+        "moviedb_id": 5183010
+      },
+      {
+        "id": "tt28247170:0:14",
+        "title": "Elise's Clinical Record #6: Quality of Sleep",
+        "season": 0,
+        "episode": 14,
+        "number": 14,
+        "released": "2024-03-03T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/14/w780.jpg",
+        "moviedb_id": 5189786
+      },
+      {
+        "id": "tt28247170:0:15",
+        "title": "Mini Drama #9: Dumplings over Flowers",
+        "season": 0,
+        "episode": 15,
+        "number": 15,
+        "released": "2024-03-07T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/15/w780.jpg",
+        "moviedb_id": 5192937
+      },
+      {
+        "id": "tt28247170:0:16",
+        "title": "Mini Drama #10: Tea Time",
+        "season": 0,
+        "episode": 16,
+        "number": 16,
+        "released": "2024-03-14T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/16/w780.jpg",
+        "moviedb_id": 5209844
+      },
+      {
+        "id": "tt28247170:0:17",
+        "title": "Elise's Clinical Record #7",
+        "season": 0,
+        "episode": 17,
+        "number": 17,
+        "released": "2024-03-17T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/17/w780.jpg",
+        "moviedb_id": 5216838
+      },
+      {
+        "id": "tt28247170:0:18",
+        "title": "Mini Drama #11: At the Party Venue",
+        "season": 0,
+        "episode": 18,
+        "number": 18,
+        "released": "2024-03-21T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/18/w780.jpg",
+        "moviedb_id": 5218419
+      },
+      {
+        "id": "tt28247170:0:19",
+        "title": "Special Voice Drama: The Two are Looking Forward to Spring",
+        "season": 0,
+        "episode": 19,
+        "number": 19,
+        "released": "2024-03-27T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/19/w780.jpg",
+        "moviedb_id": 5236862
+      },
+      {
+        "id": "tt28247170:0:20",
+        "title": "Mini Drama #12",
+        "season": 0,
+        "episode": 20,
+        "number": 20,
+        "released": "2024-03-28T00:00:00.000Z",
+        "overview": "",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/0/20/w780.jpg",
+        "moviedb_id": 5239426
+      },
+      {
+        "id": "tt28247170:1:1",
+        "title": "Atonement",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-01-10T00:00:00.000Z",
+        "overview": "In her past life, Elise was called the Villainous Empress. Now she's genius surgeon Takamoto Aoi, saving as many as she can in an attempt to atone. She heads to Germany to perform surgery, but the plane begins to crash! Will this be the end for her?",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/1/w780.jpg",
+        "moviedb_id": 4263421
+      },
+      {
+        "id": "tt28247170:1:2",
+        "title": "A Gamble",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-01-17T00:00:00.000Z",
+        "overview": "In order to prevent tragedy from befalling those around her, Elise makes a difficult decision. She summons her courage and tells Emperor Minchester, but he doesn't immediately accept her resolve. Instead, he offers her a wager with her future on the line.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/2/w780.jpg",
+        "moviedb_id": 5056157
+      },
+      {
+        "id": "tt28247170:1:3",
+        "title": "The Lady Saint",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-01-24T00:00:00.000Z",
+        "overview": "Elise keeps her identity a secret as she begins her work as an apprentice at Teresa Hospital. She makes use of the knowledge she gained as Takamoto Aoi to help her patients. Some doubt her abilities, but she soon proves herself in dramatic fashion!",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/3/w780.jpg",
+        "moviedb_id": 5056158
+      },
+      {
+        "id": "tt28247170:1:4",
+        "title": "Which Way the Wind Blows",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-01-31T00:00:00.000Z",
+        "overview": "Elise begins to distinguish herself through her medical knowledge. Then, a patient with a severe, untreatable injury is brought to Teresa Hospital. The enigmatic, handsome young man accompanying the patient shows an unusual interest in Elise.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/4/w780.jpg",
+        "moviedb_id": 5056159
+      },
+      {
+        "id": "tt28247170:1:5",
+        "title": "Ordeal",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-02-07T00:00:00.000Z",
+        "overview": "Elise has succeeded in a complicated surgery thanks to her formidable medical skills. Impressed by her genius, the other doctors discuss her eligibility for the physician's exam. Later, Elise finds Lord Ron at the hospital and wonders why he's there.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/5/w780.jpg",
+        "moviedb_id": 5056161
+      },
+      {
+        "id": "tt28247170:1:6",
+        "title": "Daylight Fantasies, Nighttime Dreams",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-02-14T00:00:00.000Z",
+        "overview": "Elise runs into Juliane, her former rival in love, at Minchester's birthday celebration. Recalling her previous cruel treatment of Juliane, Elise resolves to treat her with kindness. Just as Elise begins to relax, Minchester makes a shocking announcement.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/6/w780.jpg",
+        "moviedb_id": 5056164
+      },
+      {
+        "id": "tt28247170:1:7",
+        "title": "Reminiscence",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-02-21T00:00:00.000Z",
+        "overview": "Elise races to save a patient at the emperor's birthday celebrations. Since the procedure she performs is new to the empire, she faces harsh consequences for her actions. Her priority is always her patients' lives, but what about the physician's exam?",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/7/w780.jpg",
+        "moviedb_id": 5056166
+      },
+      {
+        "id": "tt28247170:1:8",
+        "title": "Days Long Ago",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-02-28T00:00:00.000Z",
+        "overview": "Graham makes a shocking discovery which threatens to change his relationship with Elise. Soon after, he takes a leave of absence from the hospital. Elise visits his home in the hopes of regaining his friendship, but she runs into an unforeseen emergency!",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/8/w780.jpg",
+        "moviedb_id": 5056168
+      },
+      {
+        "id": "tt28247170:1:9",
+        "title": "After the Storm",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-03-06T00:00:00.000Z",
+        "overview": "Through an unexpected turn of events, Elise ends up staying at the Child family's home, something she never imagined would happen. While there, she and Juliane have a chance to talk and they begin to share things they've never told anyone before.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/9/w780.jpg",
+        "moviedb_id": 5056170
+      },
+      {
+        "id": "tt28247170:1:10",
+        "title": "For a Brief While",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-03-13T00:00:00.000Z",
+        "overview": "Elise suddenly has the chance to spend time with Ron. She is thrilled, and though he doesn't show it, Elise sends Ron's heart racing. During their date, they get caught up in an accident. Their hearts grow closer, but something weighs on Ron's mind.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/10/w780.jpg",
+        "moviedb_id": 5056172
+      },
+      {
+        "id": "tt28247170:1:11",
+        "title": "A Wish",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-03-20T00:00:00.000Z",
+        "overview": "Elise attends an award ceremony where she is bestowed the Order of the Imperial Rose. It's a good day, filled with congratulations from all around, but Elise's head is filled with thoughts of the physician's exam. Then, Minchester suddenly collapses!",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/11/w780.jpg",
+        "moviedb_id": 5056175
+      },
+      {
+        "id": "tt28247170:1:12",
+        "title": "A Path",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-03-27T00:00:00.000Z",
+        "overview": "Elise knows that tragedy is nearly upon them. She devotes everything she has to one final, desperate effort. Then, the physician's exam finally begins. After everything is done, Elise's convictions about how she wants to live her life only grow stronger.",
+        "thumbnail": "https://episodes.metahub.space/tt28247170/1/12/w780.jpg",
+        "moviedb_id": 5056178
+      }
+    ]
+  }
+}

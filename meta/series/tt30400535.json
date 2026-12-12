@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "id": "tt30400535",
+    "type": "series",
+    "name": "Rising Impact",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171115-IApjErPwc7oV.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171115-kfQDnAONnxkK.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt30400535/img",
+    "description": "When a third-grader's natural gift for golf is accidentally discovered by a pro player, the boy embarks on a journey to be the world's best golfer.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "releaseInfo": "2024–2024",
+    "imdbRating": "7.7",
+    "cast": [
+      "Misaki Kuno",
+      "Yumiri Hanamori"
+    ],
+    "videos": [
+      {
+        "id": "tt30400535:1:1",
+        "title": "Encountering a Dream",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-06-22T00:00:00.000Z",
+        "overview": "Pro golfer Kiria crosses paths with the mischievous Gawain — who possesses an astonishing talent for golf even though he's never played the sport.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/1/w780.jpg",
+        "moviedb_id": 4982471
+      },
+      {
+        "id": "tt30400535:1:2",
+        "title": "The Importance of Each Stroke",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-06-22T00:00:01.000Z",
+        "overview": "Lost in Tokyo, Gawain has a fateful meeting with a sullen young golfer, who shows him the way to Kiria's home — and a new aspect of golf.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/2/w780.jpg",
+        "moviedb_id": 5430356
+      },
+      {
+        "id": "tt30400535:1:3",
+        "title": "Twin Peaks of Talent",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-06-22T00:00:02.000Z",
+        "overview": "Gawain learns that making the ball fly isn't enough to become the world's best golfer. He asks Kiria to give him a crash course on putting and iron shots.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/3/w780.jpg",
+        "moviedb_id": 5430357
+      },
+      {
+        "id": "tt30400535:1:4",
+        "title": "First Tournament",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-06-22T00:00:03.000Z",
+        "overview": "With his new skills, Gawain breezes through the first half of his inaugural tournament. But how will he fare when faced with bad weather conditions?",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/4/w780.jpg",
+        "moviedb_id": 5430358
+      },
+      {
+        "id": "tt30400535:1:5",
+        "title": "Camelot Academy",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-06-22T00:00:04.000Z",
+        "overview": "At Camelot Academy, Gawain meets his new classmates, gifted junior golfers from around the world. Riser, unimpressed by Gawain's size, challenges him.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/5/w780.jpg",
+        "moviedb_id": 5430359
+      },
+      {
+        "id": "tt30400535:1:6",
+        "title": "Uncrowned Prince",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-06-22T00:00:05.000Z",
+        "overview": "To debut on the golf course, Gawain must win a game against Liebel on the D-level training course. But Liebel behaves strangely during the match play.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/6/w780.jpg",
+        "moviedb_id": 5430360
+      },
+      {
+        "id": "tt30400535:1:7",
+        "title": "An Explosive Situation",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-06-22T00:00:06.000Z",
+        "overview": "With the Camelot Cup coming up, tensions rise with only seven spots open. Some older schoolmates take aggressive measures to cut the competition.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/7/w780.jpg",
+        "moviedb_id": 5430361
+      },
+      {
+        "id": "tt30400535:1:8",
+        "title": "The Tryouts Begin",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-06-22T00:00:07.000Z",
+        "overview": "On the day of the tryouts, Gawain is up against Li and Todoin in a spiral course where his usual straight drive won't help. Can he master the slice?",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/8/w780.jpg",
+        "moviedb_id": 5430362
+      },
+      {
+        "id": "tt30400535:1:9",
+        "title": "Stubbornness and Pride",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-06-22T00:00:08.000Z",
+        "overview": "Yumiko struggles with a bunker shot, while Kuromine's gift for seeing snake-like putting lines gets her ahead. Lancelot's unexpected visit causes a stir.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/9/w780.jpg",
+        "moviedb_id": 5430363
+      },
+      {
+        "id": "tt30400535:1:10",
+        "title": "Playoffs",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-06-22T00:00:09.000Z",
+        "overview": "The final playoff will decide who takes the last spot. But first, Riser and Gawain need to conquer a challenging course — and Kanazono's dirty tricks.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/10/w780.jpg",
+        "moviedb_id": 5430364
+      },
+      {
+        "id": "tt30400535:1:11",
+        "title": "A Venerable Visitor",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-06-22T00:00:10.000Z",
+        "overview": "Gawain stumbles upon an unassuming salaryman wandering around the school grounds who turns out to be their new coach: Hitomi Katase, a former pro golfer.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/11/w780.jpg",
+        "moviedb_id": 5430365
+      },
+      {
+        "id": "tt30400535:1:12",
+        "title": "To the Battlefield!",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-06-22T00:00:11.000Z",
+        "overview": "Kuromine challenges transfer student Lancelot, staking her pride as a putter and a spot on the team. The Japan team heads to England for the Camelot Cup.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/1/12/w780.jpg",
+        "moviedb_id": 5430366
+      },
+      {
+        "id": "tt30400535:2:1",
+        "title": "Worthy New Opponents",
+        "season": 2,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-08-06T00:00:00.000Z",
+        "overview": "Gawain's encounter with Quester from the U.S. team leaves him in shock. Lancelot joins some of his American counterparts for a training session.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/1/w780.jpg",
+        "moviedb_id": 5368863
+      },
+      {
+        "id": "tt30400535:2:2",
+        "title": "The Door to One's Soul",
+        "season": 2,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-08-06T00:00:01.000Z",
+        "overview": "Still rattled from his previous match with Quester, Gawain keeps duffing his shots. While he deals with his mental block, Platalissa confides in him.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/2/w780.jpg",
+        "moviedb_id": 5517436
+      },
+      {
+        "id": "tt30400535:2:3",
+        "title": "Camelot Cup Competition!",
+        "season": 2,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-08-06T00:00:02.000Z",
+        "overview": "A surprise change to the U.K. team's order of play disrupts Ms. Aria's strategy for the Japan team, but Gawain and Lancelot rise to the challenge.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/3/w780.jpg",
+        "moviedb_id": 5517437
+      },
+      {
+        "id": "tt30400535:2:4",
+        "title": "An Awakened Power",
+        "season": 2,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-08-06T00:00:03.000Z",
+        "overview": "As the pairs take on increasingly tricky courses, Gawain struggles with his control and strength — until he begins to see the sparks of a new power.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/4/w780.jpg",
+        "moviedb_id": 5517438
+      },
+      {
+        "id": "tt30400535:2:5",
+        "title": "The Brits Go Into Overdrive",
+        "season": 2,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-08-06T00:00:04.000Z",
+        "overview": "Quester begins to lose confidence after witnessing Gawain's incredible growth. After coasting in the first half, Sfida and Ice turn the heat up.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/5/w780.jpg",
+        "moviedb_id": 5517439
+      },
+      {
+        "id": "tt30400535:2:6",
+        "title": "The Way to Victory",
+        "season": 2,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-08-06T00:00:05.000Z",
+        "overview": "Faced with the final two holes, the U.K. and U.S. teams go all out. Will Gawain and Lancelot be able to clinch victory for the Japan team?",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/6/w780.jpg",
+        "moviedb_id": 5517440
+      },
+      {
+        "id": "tt30400535:2:7",
+        "title": "The Dark Nobleman",
+        "season": 2,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-08-06T00:00:06.000Z",
+        "overview": "While Liebel and Todoin brood over their poor performance against Tristan, the other players gear up for the Camelot Cup's main event: individual matches.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/7/w780.jpg",
+        "moviedb_id": 5517442
+      },
+      {
+        "id": "tt30400535:2:8",
+        "title": "Monsters",
+        "season": 2,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-08-06T00:00:07.000Z",
+        "overview": "The Brits display their monstrous talent: Percival's impressive backswing and Tristan's incredible power and precision fire up Gawain and Lancelot.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/8/w780.jpg",
+        "moviedb_id": 5517444
+      },
+      {
+        "id": "tt30400535:2:9",
+        "title": "An Approaching Destiny",
+        "season": 2,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-08-06T00:00:08.000Z",
+        "overview": "As the competition grows more heated and the young golfers battle it out on the fairways, Gawain's Gift attracts a mysterious man's attention.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/9/w780.jpg",
+        "moviedb_id": 5517445
+      },
+      {
+        "id": "tt30400535:2:10",
+        "title": "Heart of Glass",
+        "season": 2,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-08-06T00:00:09.000Z",
+        "overview": "Wanglian's mastery over turbulent winds stuns everyone. Meanwhile, Lancelot's confidence starts to shatter as he loses control of his strokes.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/10/w780.jpg",
+        "moviedb_id": 5517446
+      },
+      {
+        "id": "tt30400535:2:11",
+        "title": "Awaken!",
+        "season": 2,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-08-06T00:00:10.000Z",
+        "overview": "Gawain enters an injury-induced trance after being hit by Percival's ball, and a profound power emerges from him. Lancelot continues to falter.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/11/w780.jpg",
+        "moviedb_id": 5517447
+      },
+      {
+        "id": "tt30400535:2:12",
+        "title": "A Contest of Gift",
+        "season": 2,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-08-06T00:00:11.000Z",
+        "overview": "Thanks to Gawain's words, Lancelot gets back his confidence — and his Gift. Gawain's uncanny performance continues and catches Tristan's attention.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/12/w780.jpg",
+        "moviedb_id": 5517448
+      },
+      {
+        "id": "tt30400535:2:13",
+        "title": "To the Top",
+        "season": 2,
+        "episode": 13,
+        "number": 13,
+        "released": "2024-08-06T00:00:12.000Z",
+        "overview": "Finding himself shaken by Lancelot and Gawain's skills, Tristan reevaluates his motivations. Gawain refuses to back down despite his worsening injury.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/13/w780.jpg",
+        "moviedb_id": 5517449
+      },
+      {
+        "id": "tt30400535:2:14",
+        "title": "See You Again!",
+        "season": 2,
+        "episode": 14,
+        "number": 14,
+        "released": "2024-08-06T00:00:13.000Z",
+        "overview": "The Camelot Cup draws to a close, and the young golfers reflect on their results. At the hospital, Gawain gets an intriguing invite from Arthur.",
+        "thumbnail": "https://episodes.metahub.space/tt30400535/2/14/w780.jpg",
+        "moviedb_id": 5517450
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt29402528",
+    "type": "movie",
+    "name": "Doraemon the Movie: Nobita's Earth Symphony",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166976-oq43bwzCtPZO.jpg",
+    "background": "https://images.metahub.space/background/medium/tt29402528/img",
+    "logo": "https://images.metahub.space/logo/medium/tt29402528/img",
+    "description": "Doraemon and friends go on an adventure to meet new buddies, connect to people with music, and save the world from a crisis.",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "115 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "Wasabi Mizuta",
+      "Megumi Ôhara",
+      "Yumi Kakazu"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt29402528"
+    }
+  }
+}

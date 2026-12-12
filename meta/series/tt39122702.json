@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "id": "tt39122702",
+    "type": "series",
+    "name": "Killed Again, Mr. Detective.",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202381-bxgyUXGtGtZj.jpg",
+    "background": "https://live.metahub.space/background/medium/tt39122702/img",
+    "logo": "https://live.metahub.space/logo/medium/tt39122702/img",
+    "description": "Sakuya Otsuki is the son of a legendary detective, following in his father's footsteps with his assistant, Lilithea. However, something's different about this high-school sleuth. Wherever he goes, he always manages to get himself entangled in his cases—as a murder victim. When Sakuya is tasked to infiltrate a luxury cruise ship, he finds himself killed once again. But every time he reopens his eyes, Lilithea is there by his side, ready to help him get to the bottom of the mystery…",
+    "genres": [
+      "Animation",
+      "Mystery"
+    ],
+    "releaseInfo": "2026–2026",
+    "imdbRating": "5.8",
+    "cast": [
+      "Rikuya Yasuda",
+      "Shion Wakayama"
+    ],
+    "videos": [
+      {
+        "id": "tt39122702:1:1",
+        "title": "The Queen Irie Murder Case (1)",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2026-04-03T00:00:00.000Z",
+        "overview": "A boy with a famous detective father goes on an adultery investigation on a cruise.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/1/w780.jpg",
+        "moviedb_id": 6884010
+      },
+      {
+        "id": "tt39122702:1:2",
+        "title": "The Queen Irie Murder Case (2)",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2026-04-10T00:00:00.000Z",
+        "overview": "Sakuya comes back to life and identifies his killer.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/2/w780.jpg",
+        "moviedb_id": 7107144
+      },
+      {
+        "id": "tt39122702:1:3",
+        "title": "Murder at the Crimson Theater",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2026-04-17T00:00:00.000Z",
+        "overview": "Sakuya attends an advance screening of Yuriu's new movie.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/3/w780.jpg",
+        "moviedb_id": 7107145
+      },
+      {
+        "id": "tt39122702:1:4",
+        "title": "The Kowloon Hotel Murder (1)",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2026-04-24T00:00:00.000Z",
+        "overview": "Sakuya hunts down a suspicious person at the Kowloon Hotel.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/4/w780.jpg",
+        "moviedb_id": 7107146
+      },
+      {
+        "id": "tt39122702:1:5",
+        "title": "The Kowloon Hotel Murder (2)",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2026-05-01T00:00:00.000Z",
+        "overview": "The murderer is revealed, with an unexpected twist.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/5/w780.jpg",
+        "moviedb_id": 7107147
+      },
+      {
+        "id": "tt39122702:1:6",
+        "title": "The Man-Eating Ferris Wheel Park (1)",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2026-05-08T00:00:00.000Z",
+        "overview": "Sakuya arrives at an amusement park where a mysterious Ferris wheel is the scene of a crime.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/6/w780.jpg",
+        "moviedb_id": 7107148
+      },
+      {
+        "id": "tt39122702:1:7",
+        "title": "The Man-Eating Ferris Wheel Park (2)",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2026-05-15T00:00:00.000Z",
+        "overview": "The solution to the Ferris Wheel mass murder is revealed.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/7/w780.jpg",
+        "moviedb_id": 7107149
+      },
+      {
+        "id": "tt39122702:1:8",
+        "title": "Murder on Gallery Island (1)",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2026-05-22T00:00:00.000Z",
+        "overview": "Sakuya and his friends are stranded on an isolated Italian island where a siren lurks.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/8/w780.jpg",
+        "moviedb_id": 7107150
+      },
+      {
+        "id": "tt39122702:1:9",
+        "title": "Murder on Gallery Island (2)",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2026-05-29T00:00:00.000Z",
+        "overview": "Harvey is murdered, but flaws in Luciola’s account cast doubt on the truth.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/9/w780.jpg",
+        "moviedb_id": 7107151
+      },
+      {
+        "id": "tt39122702:1:10",
+        "title": "The Serial Killings on Gallery Island (1)",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2026-06-05T00:00:00.000Z",
+        "overview": "Sakuya and her group race against the clock to investigate, due to Chardina's ultimatum.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/10/w780.jpg",
+        "moviedb_id": 7107152
+      },
+      {
+        "id": "tt39122702:1:11",
+        "title": "The Serial Killings on Gallery Island (2)",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2026-06-12T00:00:00.000Z",
+        "overview": "Sakuya breaks into the island's hidden atelier and learns a shocking secret.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/11/w780.jpg",
+        "moviedb_id": 7107153
+      },
+      {
+        "id": "tt39122702:1:12",
+        "title": "The Destruction of Gallery Island",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2026-06-19T00:00:00.000Z",
+        "overview": "Chardina launches missiles to destroy Gallery Island, and take Sakuya and his friends with it.",
+        "thumbnail": "https://episodes.metahub.space/tt39122702/1/12/w780.jpg",
+        "moviedb_id": 7107154
+      }
+    ]
+  }
+}

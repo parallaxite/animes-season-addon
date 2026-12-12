@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt32439604",
+    "type": "movie",
+    "name": "The Kung Fu Kid",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166511-sYTbFFDtAY0M.jpg",
+    "background": "https://images.metahub.space/background/medium/tt32439604/img",
+    "logo": "https://images.metahub.space/logo/medium/tt32439604/img",
+    "description": "A Juan, an unknown person who came to Shanghai to work, agreed to participate in the \"Shanghai Fight Night\" martial arts competition on behalf of the declining Chuanwu Boxing Gym in order to make money to treat his father's illness.",
+    "genres": [
+      "Animation",
+      "Action",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "134 min",
+    "imdbRating": "7.6",
+    "cast": [
+      "Xin Li",
+      "Yexiong Chen",
+      "Hao Guo"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt32439604"
+    }
+  }
+}

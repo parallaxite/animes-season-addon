@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt35444105",
+    "type": "movie",
+    "name": "A Story About Fire",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195456-h9LJmgJVkqN4.jpg",
+    "background": "https://live.metahub.space/background/medium/tt35444105/img",
+    "logo": "https://live.metahub.space/logo/medium/tt35444105/img",
+    "description": "The legend of Ran Bi Wa talks about a monkey who was raised by humans. When he sets off to the Holy Mountain to steal fire for humankind, a journey begins from which he will return transformed into a man.",
+    "genres": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "75 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Zhou Xun",
+      "Yang Haoyu",
+      "Bei Yile"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35444105"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt35233952",
+    "type": "movie",
+    "name": "GROTESQQQUE",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178972-THp4trZ9uR9b.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178972-ep3xPXU4ND07.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt35233952/img",
+    "description": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Action",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "104 min",
+    "imdbRating": "7.2",
+    "cast": [
+      "Kana Ichinose",
+      "Gen Hoshino",
+      "Sara Minami"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35233952"
+    }
+  }
+}

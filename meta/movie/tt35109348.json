@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt35109348",
+    "type": "movie",
+    "name": "Aldnoah.Zero (Re+)",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185714-YYhn41FIOfmM.jpg",
+    "background": "https://live.metahub.space/background/medium/tt35109348/img",
+    "logo": "https://live.metahub.space/logo/medium/tt35109348/img",
+    "description": "A movie compilation of the first and second cours of Aldnoah.Zero and also includes the new animation to conclude the series, Aldnoah.Zero: The Penultimate Truth.",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Animation"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "120 min",
+    "imdbRating": "7.6",
+    "cast": [
+      "Natsuki Hanae",
+      "Kensho Ono",
+      "Sora Amamiya"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35109348"
+    }
+  }
+}

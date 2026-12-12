@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt31474158",
+    "type": "movie",
+    "name": "Detective Conan: The Million-Dollar Pentagram",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169754-7QA6x4pbOiJX.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169754-xMWlFwvB9VuN.jpg",
+    "logo": "https://images.metahub.space/logo/medium/tt31474158/img",
+    "description": "The \"truth\" hidden in the sword cuts through the dark night and leads one under the moon. Love and incidents unfold in turbulent ways. The treasure battle mystery that will divide the world has begun.",
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Romance"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "110 min",
+    "imdbRating": "6.6",
+    "cast": [
+      "T.J. Anthony",
+      "Abigail Blythe",
+      "Jacob Browning"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt31474158"
+    }
+  }
+}

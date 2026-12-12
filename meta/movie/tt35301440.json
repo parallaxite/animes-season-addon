@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt35301440",
+    "type": "movie",
+    "name": "Mononoke the Movie: Chapter II - The Ashes of Rage",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179852-tPwGOkCxA8em.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179852-av1TkD4sHTwI.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt35301440/img",
+    "description": "The Medicine Seller returns as the Edo harem faces a new crisis, with family feuds, inner turmoil and fiery envy igniting the birth of a raging spirit.",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Mystery"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "75 min",
+    "imdbRating": "7.1",
+    "cast": [
+      "Hiroshi Kamiya",
+      "Cho",
+      "Daisuke Hosomi"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt35301440"
+    }
+  }
+}

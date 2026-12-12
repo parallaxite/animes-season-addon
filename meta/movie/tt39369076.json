@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "id": "tt39369076",
+    "type": "movie",
+    "name": "Armored Trooper VOTOMS: Die Graue Hexe - Part 1",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206163-mX4zuFtmeDFE.jpg",
+    "background": "https://live.metahub.space/background/medium/tt39369076/img",
+    "logo": "https://live.metahub.space/logo/medium/tt39369076/img",
+    "description": "Set against the backdrop of the final stages of the Hundred Year War between Gilgamesh and Balarant that ravaged the Astragius Galaxy, army officer Maki Staufenberg is assigned to Valkyria II, the second planet in the Asgard system, where she is tasked with investigating Ash Vamps, a soldier who has earned the nickname of “Witch” because of her habit of being the sole survivor in missions assigned to her ragtag band of soldiers on punishment detail.",
+    "genres": [
+      "Animation",
+      "Science Fiction",
+      "Action",
+      "War"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "100 min",
+    "imdbRating": "7.3",
+    "cast": [
+      "Miyuki Sawashiro",
+      "Mabuki Ando",
+      "Shin-ichiro Miki"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt39369076"
+    }
+  }
+}

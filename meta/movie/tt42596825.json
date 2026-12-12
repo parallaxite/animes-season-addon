@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "tt42596825",
+    "type": "movie",
+    "name": "Shinpei: Uta koso subete",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205601-mckK4XIcwHlt.jpg",
+    "background": "https://images.metahub.space/background/medium/tt42596825/img",
+    "logo": "https://images.metahub.space/logo/medium/tt42596825/img",
+    "description": "Kawasaki-based museum dedicated to Doraemon creator Fujiko F. Fujio's new short anime film commemorating the 40th anniversary of Fujio's Chinpui manga, in conjunction with an exhibition of artwork from the series.",
+    "genres": [
+      "Drama"
+    ],
+    "releaseInfo": "2025",
+    "runtime": "127 min",
+    "cast": [
+      "Hashinosuke Nakamura",
+      "Naoto Ogata",
+      "Dai Watanabe"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt42596825"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "id": "tt32832441",
+    "type": "series",
+    "name": "Dungeon People",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168345-X28k73J6QAtc.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/168345-9EG5eM7hv7Kv.jpg",
+    "logo": "https://live.metahub.space/logo/medium/tt32832441/img",
+    "description": "An unexplored dungeon, filled with monsters and traps. An expert thief, searching for her lost father. When Clay delves into the dungeon deeper than any adventurer has ever gone, she is offered a job by the dungeon's caretaker! Now, instead of exploring, Clay must learn how to interview new monsters, set traps and position slimes around the dungeon. Will this new career path bring her any closer to finding her father?",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2024–2024",
+    "runtime": "25 min",
+    "imdbRating": "6.9",
+    "cast": [
+      "Sayaka Senbongi",
+      "Sayumi Suzushiro",
+      "Naomi Kusumi"
+    ],
+    "videos": [
+      {
+        "id": "tt32832441:1:1",
+        "title": "A Person in the Dungeon",
+        "season": 1,
+        "episode": 1,
+        "number": 1,
+        "released": "2024-07-06T00:00:00.000Z",
+        "overview": "A member of the thieves' guild, Clay ventures into the dungeon in search of her missing father. What she finds is that there’s a lot of work to be done!",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/1/w780.jpg",
+        "moviedb_id": 5245373
+      },
+      {
+        "id": "tt32832441:1:2",
+        "title": "Starting Work on the Dungeon",
+        "season": 1,
+        "episode": 2,
+        "number": 2,
+        "released": "2024-07-13T00:00:00.000Z",
+        "overview": "After accepting a position as the dungeon manager, Clay gets the grand tour of the residential quarters in the dungeon. She begins to learn the ropes of the job.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/2/w780.jpg",
+        "moviedb_id": 5457107
+      },
+      {
+        "id": "tt32832441:1:3",
+        "title": "The Ice Wolf's Fangs",
+        "season": 1,
+        "episode": 3,
+        "number": 3,
+        "released": "2024-07-20T00:00:00.000Z",
+        "overview": "Clay and Belle observe a party exploring the seventh floor. When Clay hears that they're fun to fight and grows quite interested, just what will Belle propose?",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/3/w780.jpg",
+        "moviedb_id": 5457108
+      },
+      {
+        "id": "tt32832441:1:4",
+        "title": "The Thieves' Guild and the Dungeon",
+        "season": 1,
+        "episode": 4,
+        "number": 4,
+        "released": "2024-07-27T00:00:00.000Z",
+        "overview": "Clay and Belle head to visit the Antomurg Thieves' Guild, where they meet up with the guildmaster Renfringe, and learn of the unique workings of the dungeon of Antomurg.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/4/w780.jpg",
+        "moviedb_id": 5457109
+      },
+      {
+        "id": "tt32832441:1:5",
+        "title": "Coworkers, Family",
+        "season": 1,
+        "episode": 5,
+        "number": 5,
+        "released": "2024-08-10T00:00:00.000Z",
+        "overview": "Clay decides to face off with the massive dragon Reilmond in the arena. She keeps fighting despite sensing her own inexperience in the face of the skilled opponent.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/5/w780.jpg",
+        "moviedb_id": 5457110
+      },
+      {
+        "id": "tt32832441:1:6",
+        "title": "Exploration and Cooking",
+        "season": 1,
+        "episode": 6,
+        "number": 6,
+        "released": "2024-08-17T00:00:00.000Z",
+        "overview": "Despite the abundant ingredients at hand, Clay and Belle are indifferent to cooking. Rangado proposes that they take cooking lessons.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/6/w780.jpg",
+        "moviedb_id": 5457111
+      },
+      {
+        "id": "tt32832441:1:7",
+        "title": "Monster Job Interview",
+        "season": 1,
+        "episode": 7,
+        "number": 7,
+        "released": "2024-08-24T00:00:00.000Z",
+        "overview": "Today's job is a monster interview. Clay is perplexed by the monsters who file in one after another, especially by a monster with a face clearly different from his resume!",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/7/w780.jpg",
+        "moviedb_id": 5457112
+      },
+      {
+        "id": "tt32832441:1:8",
+        "title": "Remodeling and Employment",
+        "season": 1,
+        "episode": 8,
+        "number": 8,
+        "released": "2024-08-31T00:00:00.000Z",
+        "overview": "Clay, Belle, and Rangard discuss remodeling the fifth floor. After somehow completing the map with advice from Belle and Rangard, Clay is taken to the dungeon's origin point.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/8/w780.jpg",
+        "moviedb_id": 5457113
+      },
+      {
+        "id": "tt32832441:1:9",
+        "title": "King and Dungeon Master",
+        "season": 1,
+        "episode": 9,
+        "number": 9,
+        "released": "2024-09-07T00:00:00.000Z",
+        "overview": "Belle and Clay head to the castle to take on a challenge. And for some reason, Clay is forced into a maid uniform...",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/9/w780.jpg",
+        "moviedb_id": 5457114
+      },
+      {
+        "id": "tt32832441:1:10",
+        "title": "The Wind Slicer's Daughter",
+        "season": 1,
+        "episode": 10,
+        "number": 10,
+        "released": "2024-09-14T00:00:00.000Z",
+        "overview": "Clay is left perplexed when she's suddenly given time off. With time on her hands to think, she realizes she may have a hint leading to her father.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/10/w780.jpg",
+        "moviedb_id": 5457115
+      },
+      {
+        "id": "tt32832441:1:11",
+        "title": "Those Who Are Not Protected",
+        "season": 1,
+        "episode": 11,
+        "number": 11,
+        "released": "2024-09-21T00:00:00.000Z",
+        "overview": "A party of murderers set their sights on the dungeon of Antomurg. To maintain order in the dungeon, Belle and Clay must deal with the rule-breakers.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/11/w780.jpg",
+        "moviedb_id": 5457116
+      },
+      {
+        "id": "tt32832441:1:12",
+        "title": "Dungeon People",
+        "season": 1,
+        "episode": 12,
+        "number": 12,
+        "released": "2024-09-28T00:00:00.000Z",
+        "overview": "Clay grows curious about how the monsters eat so Belle leads her to the hunting grounds. Vast, grassy fields beyond what seems possible to fit inside the dungeon stretch wide.",
+        "thumbnail": "https://episodes.metahub.space/tt32832441/1/12/w780.jpg",
+        "moviedb_id": 5457117
+      }
+    ]
+  }
+}

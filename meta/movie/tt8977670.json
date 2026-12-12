@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "id": "tt8977670",
+    "type": "movie",
+    "name": "Dust",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214070-DvLRZXO5xGo6.png",
+    "background": "https://live.metahub.space/background/medium/tt8977670/img",
+    "logo": "https://live.metahub.space/logo/medium/tt8977670/img",
+    "description": "When Belgian tech visionaries Luc and Geert learn that their fraud will hit the papers in less than 24 hours, they realise their company and their status will evaporate. With jail time becoming inevitable, they each go on their separate paths of redemption. As they quietly seek atonement from their investors – their families and the close-knit community, they learn what truly matters.",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "releaseInfo": "2026",
+    "runtime": "109 min",
+    "imdbRating": "5.9",
+    "cast": [
+      "Arieh Worthalter",
+      "Jan Hammenecker",
+      "Thibaud Dooms"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt8977670"
+    }
+  }
+}

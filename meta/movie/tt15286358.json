@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "tt15286358",
+    "type": "movie",
+    "name": "Kurayukaba",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169778-MR1MKtO5BG4p.jpg",
+    "background": "https://live.metahub.space/background/medium/tt15286358/img",
+    "logo": "https://live.metahub.space/logo/medium/tt15286358/img",
+    "description": "A city shrouded in purple smoke is plagued by mass disappearances.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Mystery"
+    ],
+    "releaseInfo": "2024",
+    "runtime": "64 min",
+    "imdbRating": "5.9",
+    "cast": [
+      "Hakuzan Kanda",
+      "Tomoyo Kurosawa",
+      "Yu Serizawa"
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "tt15286358"
+    }
+  }
+}
