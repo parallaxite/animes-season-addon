@@ -3,16 +3,25 @@ import { promises as fs } from "fs";
 import path from "path";
 import { Season, Sorting, createSortedSeasonList, monthToSeason, query } from "./query";
 import { Anilist, IdResolver, IdSource, Imdb } from "./request";
+
 export type Meta = {
     id: string;
     type: TitleType;
     name: string;
     poster: string;
     background?: string;
+    logo?: string;
+    description?: string;
+    genres?: string[];
+    releaseInfo?: string;
+    runtime?: string;
+    imdbRating?: string;
+    cast?: string[];
     behaviorHints?: {
         defaultVideoId: string;
     }
 }
+
 export class Catalog {
     private metas: Meta[] = [];
     constructor(private pathFile: string) {}
@@ -32,12 +41,25 @@ export class Catalog {
         await fs.writeFile(this.pathFile, JSON.stringify({metas: this.metas.filter((m) => m?.id?.startsWith("tt") || m?.id?.startsWith("kitsu"))}, null, 2));
     }
 
-    describe({genres, tags, description}: {genres: string[], tags: string[], description: string}) {
-        let result = "Genres: " + genres.join(", ");
-        const isSpoilerFree = (tag:any) => !tag.isMediaSpoiler && !tag.isGeneralSpoiler;
-        result += "\nTags:" + tags.filter(isSpoilerFree).map(({name}:any) => name).join("/");
-        result += `\n${description}` ?? "";
-        return result;
+    cleanDescription(description?: string): string {
+        if (!description) return "";
+        return description
+            .replace(/<br\s*\/?>/gi, " ")
+            .replace(/<[^>]*>/g, "")
+            .replace(/\s+/g, " ")
+            .trim();
+    }
+
+    async fetchCinemeta(type: TitleType, imdbId: string): Promise<any | null> {
+        try {
+            const stremioType = type === "movie" ? "movie" : "series";
+            const res = await (globalThis as any).fetch(`https://v3-cinemeta.strem.io/meta/${stremioType}/${imdbId}.json`);
+            if (!res.ok) return null;
+            const json = await res.json();
+            return json?.meta ?? null;
+        } catch {
+            return null;
+        }
     }
 
     async populate(year:number, season:Season, type:TitleType) {
@@ -52,25 +74,49 @@ export class Catalog {
         }
         for (const anime of results) {
             const originalName = anime.title.english ?? anime.title.romaji;
-            let description = this.describe(anime);
             let fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             let imdbId = await fromAnilist.resolveImdb();
             let id = imdbId;
             if (!imdbId) {
                 id = await fromAnilist.resolveKitsu();
             }
+
+            const cinemeta = imdbId?.startsWith("tt") ? await this.fetchCinemeta(type, imdbId) : null;
+
             const poster = anime.coverImage.extraLarge ?? anime.coverImage.large ?? anime.coverImage.medium ?? anime.bannerImage;
-            const background = anime.bannerImage ?? (imdbId?.startsWith("tt") ? `https://images.metahub.space/background/medium/${imdbId}/img` : poster);
-            switch (type) {
-                case "movie":
-                    this.addMeta({id,type,name:originalName,poster, background, behaviorHints:{defaultVideoId:id}, description} as Meta);
-                    break;
-                default:
-                    this.addMeta({id,type,name:originalName,poster, background, description} as Meta);
+            const background = anime.bannerImage ?? cinemeta?.background ?? (imdbId?.startsWith("tt") ? `https://images.metahub.space/background/medium/${imdbId}/img` : poster);
+            const logo = cinemeta?.logo ?? (imdbId?.startsWith("tt") ? `https://images.metahub.space/logo/medium/${imdbId}/img` : undefined);
+            const description = cinemeta?.description ?? this.cleanDescription(anime.description);
+            const genres = cinemeta?.genres ?? anime.genres ?? [];
+            const releaseInfo = cinemeta?.releaseInfo ?? (anime.seasonYear ? String(anime.seasonYear) : undefined);
+            const runtime = cinemeta?.runtime;
+            const imdbRating = cinemeta?.imdbRating;
+            const cast = Array.isArray(cinemeta?.cast) ? cinemeta.cast.slice(0, 3) : undefined;
+
+            const meta: Meta = {
+                id,
+                type,
+                name: originalName,
+                poster,
+                background,
+                logo,
+                description,
+                genres,
+                releaseInfo,
+                runtime,
+                imdbRating,
+                cast,
+            };
+
+            if (type === "movie") {
+                meta.behaviorHints = { defaultVideoId: id };
             }
+
+            this.addMeta(meta);
         }
     }
 }
+
 export type CatalogExtra = {
     name: string;
     options: string[];
