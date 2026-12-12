@@ -8,6 +8,7 @@ export type Meta = {
     type: TitleType;
     name: string;
     poster: string;
+    background?: string;
     behaviorHints?: {
         defaultVideoId: string;
     }
@@ -59,12 +60,13 @@ export class Catalog {
                 id = await fromAnilist.resolveKitsu();
             }
             const poster = anime.coverImage.extraLarge ?? anime.coverImage.large ?? anime.coverImage.medium ?? anime.bannerImage;
+            const background = anime.bannerImage ?? (imdbId?.startsWith("tt") ? `https://images.metahub.space/background/medium/${imdbId}/img` : poster);
             switch (type) {
                 case "movie":
-                    this.addMeta({id,type,name:originalName,poster, behaviorHints:{defaultVideoId:id}, description} as Meta);
+                    this.addMeta({id,type,name:originalName,poster, background, behaviorHints:{defaultVideoId:id}, description} as Meta);
                     break;
                 default:
-                    this.addMeta({id,type,name:originalName,poster, description} as Meta);
+                    this.addMeta({id,type,name:originalName,poster, background, description} as Meta);
             }
         }
     }
@@ -232,8 +234,6 @@ export class Manifest implements AbstractManifest {
           });
     }
 }
-  
-
 
 export class Stremio {
     private static baseDir = ".";
