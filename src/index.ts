@@ -2,6 +2,7 @@ import { Season, monthToSeason } from "./query";
 import { Stremio } from "./stremio";
 import { TitleType } from 'name-to-imdb';
 import { Patches } from "./patch";
+import * as fs from "fs";
 
 async function main() {
     const today = new Date();
@@ -35,6 +36,14 @@ async function main() {
                     patchCtl.applyPatches(catalog, titleType, year.toString());
                 }
                 promises.push(catalog.writeToFile());
+            }
+        } else if (!fs.existsSync("./meta/series/tt22297684.json")) {
+            for (let year = 2023; year < currentYear; year++) {
+                console.log(`Backfilling meta thumbnails for year ${year} ${titleType}`);
+                const tempCatalog = await Stremio.createCatalogIfNotExists(`${titleType}/archive_anime_seasons/genre=${year}.json`);
+                for (const season of manifest.getSeasons()) {
+                    await tempCatalog.populate(year, season, titleType);
+                }
             }
         }
     }
