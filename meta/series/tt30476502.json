@@ -14,9 +14,7 @@
     ],
     "releaseInfo": "2027–",
     "cast": [
-      "Mayumi Tanaka",
-      "Akemi Okamura",
-      "Kazuya Nakai"
+      "Mayumi Tanaka"
     ],
     "videos": [
       {
@@ -25,76 +23,10 @@
         "season": 1,
         "episode": 1,
         "number": 1,
-        "released": "2027-02-04T00:00:00.000Z",
+        "released": "1970-01-01T00:00:00.000Z",
         "overview": "",
         "thumbnail": "https://episodes.metahub.space/tt30476502/1/1/w780.jpg",
         "moviedb_id": 5004626
-      },
-      {
-        "id": "tt30476502:1:2",
-        "title": "Episode 2",
-        "season": 1,
-        "episode": 2,
-        "number": 2,
-        "released": "2027-02-04T00:00:01.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30476502/1/2/w780.jpg",
-        "moviedb_id": 8207705
-      },
-      {
-        "id": "tt30476502:1:3",
-        "title": "Episode 3",
-        "season": 1,
-        "episode": 3,
-        "number": 3,
-        "released": "2027-02-04T00:00:02.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30476502/1/3/w780.jpg",
-        "moviedb_id": 8207706
-      },
-      {
-        "id": "tt30476502:1:4",
-        "title": "Episode 4",
-        "season": 1,
-        "episode": 4,
-        "number": 4,
-        "released": "2027-02-04T00:00:03.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30476502/1/4/w780.jpg",
-        "moviedb_id": 8207707
-      },
-      {
-        "id": "tt30476502:1:5",
-        "title": "Episode 5",
-        "season": 1,
-        "episode": 5,
-        "number": 5,
-        "released": "2027-02-04T00:00:04.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30476502/1/5/w780.jpg",
-        "moviedb_id": 8207708
-      },
-      {
-        "id": "tt30476502:1:6",
-        "title": "Episode 6",
-        "season": 1,
-        "episode": 6,
-        "number": 6,
-        "released": "2027-02-04T00:00:05.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30476502/1/6/w780.jpg",
-        "moviedb_id": 8207709
-      },
-      {
-        "id": "tt30476502:1:7",
-        "title": "Episode 7",
-        "season": 1,
-        "episode": 7,
-        "number": 7,
-        "released": "2027-02-04T00:00:06.000Z",
-        "overview": "",
-        "thumbnail": "https://episodes.metahub.space/tt30476502/1/7/w780.jpg",
-        "moviedb_id": 8207710
       }
     ]
   }
