@@ -86,7 +86,7 @@ export function createSortedSeasonList(firstSeason: Season): Season[] {
  * @returns The query string
  */
 export function query(year: number, season: Season, sorting: Sorting, format: TitleType = "movie"): string{
-    if (year < 2000 || year > (new Date()).getFullYear()) throw new Error("Year must be between 2000 and now");
+    if (year < 2000 || year > (new Date()).getFullYear() + 1) throw new Error("Year must be between 2000 and next year");
     const formatFilter = format === "movie" ? "format:MOVIE" : "format_in:[TV,TV_SHORT,OVA,SPECIAL,ONA]";
     return `query {
         Page(perPage: 50, page: 1) {
