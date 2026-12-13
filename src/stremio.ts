@@ -103,6 +103,171 @@ export class Catalog {
         }
     }
 
+    private buildAnilistReleaseIso(anime: any): string | undefined {
+        if (anime && anime.nextAiringEpisode && typeof anime.nextAiringEpisode.airingAt === "number") {
+            return new Date(anime.nextAiringEpisode.airingAt * 1000).toISOString();
+        }
+        const sd = anime && anime.startDate;
+        if (sd && typeof sd.year === "number" && sd.year > 2000) {
+            const m = typeof sd.month === "number" && sd.month >= 1 && sd.month <= 12 ? sd.month : 1;
+            const d = typeof sd.day === "number" && sd.day >= 1 && sd.day <= 31 ? sd.day : 1;
+            const mm = String(m).padStart(2, "0");
+            const dd = String(d).padStart(2, "0");
+            return `${sd.year}-${mm}-${dd}T00:00:00.000Z`;
+        }
+        return undefined;
+    }
+
+    private detectExplicitSeasonNumber(titles: string[]): number | undefined {
+        for (const raw of titles) {
+            if (!raw) continue;
+            const m1 = raw.match(/(?:Season|Part|Cour)\s*(\d+)/i);
+            if (m1) return Number.parseInt(m1[1], 10);
+            const m2 = raw.match(/(\d+)(?:nd|rd|th)\s*Season/i);
+            if (m2) return Number.parseInt(m2[1], 10);
+        }
+        return undefined;
+    }
+
+    private async buildAndSaveHybridMeta(
+        tmdbNum: number,
+        baseMeta: Meta,
+        anime: any,
+        titles: string[]
+    ): Promise<void> {
+        const apiKey = this.getTmdbApiKey();
+        if (!apiKey || baseMeta.type !== "series") return;
+
+        try {
+            const tvUrl = `https://api.themoviedb.org/3/tv/${tmdbNum}?api_key=${encodeURIComponent(apiKey)}&append_to_response=external_ids,credits,videos`;
+            const tvRes = await (globalThis as any).fetch(tvUrl);
+            if (!tvRes || !tvRes.ok) return;
+
+            const tvData = await tvRes.json();
+            const seasons = Array.isArray(tvData.seasons) ? tvData.seasons : [];
+            const regularSeasons = seasons
+                .filter((s: any) => s && typeof s.season_number === "number" && s.season_number >= 1 && (s.episode_count || 0) > 0)
+                .sort((a: any, b: any) => a.season_number - b.season_number);
+
+            const videos: any[] = [];
+            let maxTmdbSeason = 0;
+            let latestTmdbTime = 0;
+
+            for (const s of regularSeasons) {
+                const sNum = s.season_number;
+                if (sNum > maxTmdbSeason) maxTmdbSeason = sNum;
+
+                if (s.air_date) {
+                    const t = Date.parse(s.air_date);
+                    if (!Number.isNaN(t) && t > latestTmdbTime) latestTmdbTime = t;
+                }
+
+                await this.sleep(50);
+                const sUrl = `https://api.themoviedb.org/3/tv/${tmdbNum}/season/${sNum}?api_key=${encodeURIComponent(apiKey)}`;
+                const sRes = await (globalThis as any).fetch(sUrl);
+                if (!sRes || !sRes.ok) continue;
+
+                const sData = await sRes.json();
+                const episodes = Array.isArray(sData.episodes) ? sData.episodes : [];
+
+                for (const ep of episodes) {
+                    if (!ep || typeof ep.episode_number !== "number") continue;
+                    let releasedIso: string | undefined = undefined;
+                    if (ep.air_date) {
+                        const parsed = Date.parse(`${ep.air_date}T00:00:00.000Z`);
+                        if (!Number.isNaN(parsed)) {
+                            releasedIso = new Date(parsed).toISOString();
+                            if (parsed > latestTmdbTime) latestTmdbTime = parsed;
+                        }
+                    }
+
+                    videos.push({
+                        id: `tmdb:${tmdbNum}:${sNum}:${ep.episode_number}`,
+                        title: ep.name || `Episode ${ep.episode_number}`,
+                        season: sNum,
+                        episode: ep.episode_number,
+                        released: releasedIso,
+                        overview: ep.overview || undefined,
+                        thumbnail: ep.still_path ? `https://image.tmdb.org/t/p/w500${ep.still_path}` : undefined,
+                    });
+                }
+            }
+
+            // Cek apakah AniList punya season/sekuel lebih baru yang belum dibuatkan tab-nya di TMDB
+            const anilistReleaseIso = this.buildAnilistReleaseIso(anime);
+            const explicitSeason = this.detectExplicitSeasonNumber(titles);
+
+            if (anilistReleaseIso) {
+                const anilistTime = Date.parse(anilistReleaseIso);
+                const sixtyDaysMs = 60 * 24 * 60 * 60 * 1000;
+                const isNewerThanTmdb =
+                    !Number.isNaN(anilistTime) &&
+                    (maxTmdbSeason === 0 || anilistTime > latestTmdbTime + sixtyDaysMs);
+                const hasHigherExplicitSeason =
+                    typeof explicitSeason === "number" && explicitSeason > maxTmdbSeason;
+
+                if (isNewerThanTmdb || hasHigherExplicitSeason) {
+                    const targetSeasonNum = hasHigherExplicitSeason ? explicitSeason! : maxTmdbSeason + 1;
+                    videos.push({
+                        id: `tmdb:${tmdbNum}:${targetSeasonNum}:1`,
+                        title: "Episode 1",
+                        season: targetSeasonNum,
+                        episode: 1,
+                        released: anilistReleaseIso,
+                        overview: this.cleanDescription(anime.description) || "Upcoming season scheduled on AniList.",
+                    });
+                } else if (videos.length === 1 && !videos[0].released) {
+                    // Jika TMDB sudah punya Season 1 Episode 1 tapi tanggal rilisnya masih kosong, isi dari AniList
+                    videos[0].released = anilistReleaseIso;
+                }
+            }
+
+            const tmdbBackdrop = tvData.backdrop_path
+                ? `https://image.tmdb.org/t/p/original${tvData.backdrop_path}`
+                : baseMeta.background;
+            const tmdbPoster = tvData.poster_path
+                ? `https://image.tmdb.org/t/p/w780${tvData.poster_path}`
+                : baseMeta.poster;
+            const castList = tvData.credits && Array.isArray(tvData.credits.cast)
+                ? tvData.credits.cast.slice(0, 8).map((c: any) => c.name).filter(Boolean)
+                : undefined;
+            const tmdbRating = typeof tvData.vote_average === "number" && tvData.vote_average > 0
+                ? tvData.vote_average.toFixed(1)
+                : undefined;
+
+            const fullMeta = {
+                id: `tmdb:${tmdbNum}`,
+                imdb_id: tvData.external_ids && tvData.external_ids.imdb_id ? tvData.external_ids.imdb_id : undefined,
+                type: "series",
+                name: tvData.name || baseMeta.name,
+                poster: tmdbPoster,
+                background: tmdbBackdrop,
+                logo: baseMeta.logo,
+                description: tvData.overview || baseMeta.description,
+                genres: Array.isArray(tvData.genres) && tvData.genres.length > 0
+                    ? tvData.genres.map((g: any) => g.name)
+                    : baseMeta.genres,
+                releaseInfo: tvData.first_air_date ? tvData.first_air_date.slice(0, 4) : baseMeta.releaseInfo,
+                imdbRating: tmdbRating,
+                cast: castList,
+                videos,
+                behaviorHints: {
+                    defaultVideoId: null,
+                    hasScheduledVideos: true,
+                },
+            };
+
+            const metaDir = path.join(".", "meta", "series");
+            await fs.mkdir(metaDir, { recursive: true });
+            await fs.writeFile(
+                path.join(metaDir, `tmdb:${tmdbNum}.json`),
+                JSON.stringify({ meta: fullMeta }, null, 2)
+            );
+        } catch {
+            // Jika gagal fetch detail TMDB, biarkan fallback ke tmdb-addon
+        }
+    }
+
     private async fetchAnilistExtraMap(ids: number[]): Promise<any> {
         const extraMap: any = {};
         if (!ids || ids.length === 0) return extraMap;
@@ -195,13 +360,11 @@ export class Catalog {
             if (!trimmed) continue;
             variants.add(trimmed);
 
-            // Hapus embel-embel Season / Part / Cour / Roman numerals di akhir
             const strippedSeason = trimmed
                 .replace(/[:\-–—]?\s*(Season\s*\d+|2nd\s*Season|3rd\s*Season|4th\s*Season|5th\s*Season|Final\s*Season|Part\s*\d+|Cour\s*\d+|II|III|IV|V|\d+)$/i, "")
                 .trim();
             if (strippedSeason) variants.add(strippedSeason);
 
-            // Ambil judul utama sebelum titik dua jika panjang (misal "Title: Subtitle Season 2")
             if (strippedSeason.includes(":")) {
                 const beforeColon = strippedSeason.split(":")[0].trim();
                 if (beforeColon.length >= 4) variants.add(beforeColon);
@@ -221,7 +384,6 @@ export class Catalog {
 
         const isMovie = type === "movie";
 
-        // 1. Jalur paling akurat: cari langsung di TMDB menggunakan ID IMDb
         if (imdbId && imdbId.startsWith("tt")) {
             try {
                 const findUrl = `https://api.themoviedb.org/3/find/${encodeURIComponent(imdbId)}?external_source=imdb_id&api_key=${encodeURIComponent(apiKey)}`;
@@ -239,7 +401,6 @@ export class Catalog {
             }
         }
 
-        // 2. Fallback pencarian judul khusus Anime Jepang
         const endpoint = isMovie ? "movie" : "tv";
         const searchVariants = this.generateTitleVariants(titles);
 
@@ -260,7 +421,6 @@ export class Catalog {
                 });
                 if (animeCandidates.length === 0) continue;
 
-                // Prioritas A: Cocok judul persis + tahun rilis
                 for (const item of animeCandidates) {
                     const nameNorm = String(item.name || item.title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
                     const origNorm = String(item.original_name || item.original_title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -274,7 +434,6 @@ export class Catalog {
                     }
                 }
 
-                // Prioritas B: Cocok judul persis untuk sekuel (tahun tayang season 1 lebih lama dari tahun season ini)
                 for (const item of animeCandidates) {
                     const nameNorm = String(item.name || item.title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
                     const origNorm = String(item.original_name || item.original_title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -382,12 +541,13 @@ export class Catalog {
             }
         }
 
+        const isArchiveFile = this.pathFile.includes("archive_anime_seasons");
         let addedCount = 0;
+
         for (const anime of results) {
             const fribbItem = cachedFribbLookup[anime.id];
             const extraInfo = anilistExtraMap[anime.id] || {};
 
-            // 1. Kumpulkan kandidat judul bahasa Inggris dari Kitsu / MAL / Sinonim
             const tempResolver = new IdResolver(
                 IdSource.ANILIST,
                 anime.id,
@@ -415,7 +575,6 @@ export class Catalog {
             const englishCandidate = anime.title.english || kitsuEnglish || jikanEnglish || synonymEnglish;
             const searchName = englishCandidate || anime.title.romaji;
 
-            // 2. Cari ID IMDb memakai judul Inggris
             const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbImdb = fribbItem && typeof fribbItem.imdb_id === "string" && fribbItem.imdb_id.startsWith("tt") ? fribbItem.imdb_id : undefined;
 
@@ -440,7 +599,6 @@ export class Catalog {
                 }
             }
 
-            // 3. Resolusi TMDB ID (Fribb Validated -> IMDb Bridge -> Live TMDB API via Secret)
             const directTmdb = this.extractValidTmdbId(fribbItem && fribbItem.themoviedb_id);
             const mappedTmdb = !directTmdb && imdbId && cachedImdbToTmdb ? this.extractValidTmdbId(cachedImdbToTmdb[imdbId]) : undefined;
             let resolvedTmdbNum: number | undefined = directTmdb || mappedTmdb;
@@ -461,7 +619,6 @@ export class Catalog {
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
             const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
 
-            // 4. Prioritaskan Backdrop 16:9 Asli (Metahub/Cinemeta) SEBELUM AniList banner strip
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
             let background: string | undefined = undefined;
 
@@ -516,6 +673,16 @@ export class Catalog {
 
             this.addMeta(catalogMeta);
             addedCount++;
+
+            // Buat file Hybrid Meta (TMDB episodes + suntik season baru dari AniList) untuk katalog aktif
+            if (!isArchiveFile && resolvedTmdbNum) {
+                await this.buildAndSaveHybridMeta(
+                    resolvedTmdbNum,
+                    catalogMeta,
+                    anime,
+                    [anime.title.english || "", anime.title.romaji || "", displayName]
+                );
+            }
         }
         console.log(`[${season} ${year}] AniList: ${results.length}, Saved: ${addedCount}`);
     }
@@ -623,7 +790,7 @@ export class Manifest implements AbstractManifest {
 
     async update(today: Date) {
         this.lastUpdatedAt = today;
-        this.resources = ["catalog"];
+        this.resources = ["catalog", "meta"];
         this.types = ["series"];
         let [major, minor, patch] = this.version.split(".");
         this.version = major + "." + (Number.parseInt(minor) + 1) + "." + patch;
@@ -638,7 +805,7 @@ export class Manifest implements AbstractManifest {
             name: this.name,
             description: this.description,
             logo: this.logo,
-            resources: ["catalog"],
+            resources: ["catalog", "meta"],
             types: ["series"],
             catalogs: this.catalogs,
             idPrefixes: ["tt", "tmdb:", "kitsu"],
@@ -664,7 +831,7 @@ export class Manifest implements AbstractManifest {
         public catalogs: CatalogDescription[],
         public lastUpdatedAt: Date = new Date(1970, 0, 1)
     ){
-        this.resources = ["catalog"];
+        this.resources = ["catalog", "meta"];
         this.types = ["series"];
         this.seasons = Manifest.dateToSeasons(lastUpdatedAt);
         this.years = Manifest.dateToYears(lastUpdatedAt);
@@ -682,7 +849,7 @@ export class Manifest implements AbstractManifest {
             obj.name,
             obj.description,
             obj.logo,
-            ["catalog"],
+            ["catalog", "meta"],
             ["series"],
             ["tt", "tmdb:", "kitsu"],
             obj.catalogs,
@@ -696,7 +863,7 @@ export class Manifest implements AbstractManifest {
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
-            resources: ["catalog"],
+            resources: ["catalog", "meta"],
             types: ["series"],
             catalogs: [],
             idPrefixes: ["tt", "tmdb:", "kitsu"]
