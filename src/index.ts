@@ -1,46 +1,42 @@
-import { Season, monthToSeason } from "./query";
-import { Stremio } from "./stremio";
-import { TitleType } from 'name-to-imdb';
+import { monthToSeason } from "./query";
+import { Manifest, Stremio } from "./stremio";
 import { Patches } from "./patch";
 
 async function main() {
     const today = new Date();
-    const isDecember = today.getMonth() === 11;
-    const currentYear = isDecember ? today.getFullYear() + 1 : today.getFullYear();
-    const effectiveDate = isDecember ? new Date(currentYear, 0, 1) : today;
+    const currentYear = today.getFullYear();
 
     const manifest = await Stremio.createManifestIfNotExists(".");
+    manifest.syncCatalogStructure(today);
+
     const promises = [];
     const patchCtl = new Patches();
     patchCtl.loadCatalogManualFixPatches();
-    for (const titleType of ["series", "movie"] as TitleType[]) {
-        const defaultCatalog = await Stremio.createCatalogIfNotExists(`${titleType}/latest_anime_seasons.json`);
-        for (const season of manifest.getSeasons()) {
-            console.log(`Generating catalog for season ${season} ${titleType}`);
-            const catalog = await Stremio.createCatalogIfNotExists(`${titleType}/latest_anime_seasons/genre=${season}.json`);
-            await catalog.populate(currentYear, season, titleType);
-            patchCtl.applyPatches(catalog, titleType, season);
+
+    const targets = Manifest.getTwoSeasonTargets(today);
+    for (const target of targets) {
+        console.log(`Generating catalog ${target.label} (${target.season} ${target.year})`);
+        const catalog = await Stremio.createCatalogIfNotExists(`series/${target.id}.json`);
+        await catalog.populate(target.year, target.season, "series");
+        patchCtl.applyPatches(catalog, "series", target.season);
+        promises.push(catalog.writeToFile());
+    }
+
+    if (currentYear > manifest.getLastUpdate().getFullYear()) {
+        for (let year = Math.max(2001, manifest.getLastUpdate().getFullYear()); year < currentYear; year++) {
+            console.log(`Generating archive catalog for year ${year} series`);
+            const catalog = await Stremio.createCatalogIfNotExists(`series/archive_anime_seasons/genre=${year}.json`);
+            for (const season of manifest.getSeasons()) {
+                await catalog.populate(year, season, "series");
+                patchCtl.applyPatches(catalog, "series", year.toString());
+            }
             promises.push(catalog.writeToFile());
-            if (season === monthToSeason(effectiveDate.getMonth())) {
-                catalog.getMetas().forEach(meta => defaultCatalog.addMeta(meta));
-                promises.push(defaultCatalog.writeToFile());
-            }
-        }
-        if (currentYear > manifest.getLastUpdate().getFullYear()) {
-            for (let year = Math.max(2001, manifest.getLastUpdate().getFullYear()); year < currentYear; year++) {
-                console.log(`Generating catalog for year ${year} ${titleType}`);
-                const catalog = await Stremio.createCatalogIfNotExists(`${titleType}/archive_anime_seasons/genre=${year}.json`);
-                for (const season of manifest.getSeasons()) {
-                    await catalog.populate(year, season, titleType);
-                    patchCtl.applyPatches(catalog, titleType, year.toString());
-                }
-                promises.push(catalog.writeToFile());
-            }
         }
     }
-    if (currentYear > manifest.getLastUpdate().getFullYear() || manifest.getSeasons()[0] != monthToSeason(effectiveDate.getMonth())) {
+
+    if (currentYear > manifest.getLastUpdate().getFullYear() || manifest.getSeasons()[0] != monthToSeason(today.getMonth())) {
         console.log(`Updating manifest`);
-        await manifest.update(effectiveDate);
+        await manifest.update(today);
     } else {
         manifest.bumpPatchVersion();
         await manifest.writeToFile();
