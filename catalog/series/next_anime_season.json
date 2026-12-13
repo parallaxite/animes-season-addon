@@ -185,7 +185,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_209980",
+      "id": "kitsu:tt50061402",
       "type": "series",
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
@@ -215,7 +215,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_216624",
+      "id": "kitsu:51025",
       "type": "series",
       "name": "SSS-Class Revival Hunter",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
@@ -229,7 +229,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_188892",
+      "id": "kitsu:49744",
       "type": "series",
       "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
@@ -274,7 +274,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_206874",
+      "id": "kitsu:50584",
       "type": "series",
       "name": "Lord of Mysteries: Faceless Arc",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-dGqGJ00CHk7Q.png",
@@ -396,11 +396,12 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_207251",
+      "id": "tt52456239",
       "type": "series",
       "name": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
       "background": "https://wsrv.nl/?url=https%3A%2F%2Fs4.anilist.co%2Ffile%2Fanilistcdn%2Fmedia%2Fanime%2Fcover%2Flarge%2Fbx207251-1opGPW7xVHQ8.jpg&w=1920&h=1080&fit=contain&bg=0b0d14",
+      "logo": "https://images.metahub.space/logo/large/tt52456239/img",
       "description": "In this brand-new spinoff of the runaway hit series, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we saydemonic mafiosos! (Source: Kodansha USA)",
       "genres": [
         "Action",
@@ -413,7 +414,7 @@
       "type": "series",
       "name": "MURCIÉLAGO",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-Qw4fKRit5DP3.jpg",
-      "background": "https://images.metahub.space/background/large/tt43646017/img",
+      "background": "https://live.metahub.space/background/medium/tt43646017/img",
       "logo": "https://images.metahub.space/logo/large/tt43646017/img",
       "description": "Fight evil with evil! Kuroko Koumori, a former death-row inmate chosen through extraordinary legal measures to serve as a state-sanctioned executioner. By her side is her watchdog and partner, Hinako Tozakura, whose extraordinary driving skills are second to none. As one heinous crime after another lands on their doorstep, the strongest duo takes on the darkness lurking within society. A wildly unconventional, addictively insane, and dangerously intoxicating buddy action series is set in motion.. (Source: HIDIVE)",
       "genres": [
@@ -437,7 +438,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_209661",
+      "id": "kitsu:51223",
       "type": "series",
       "name": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-RHN7Jp3VPdFV.jpg",
@@ -467,7 +468,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_202503",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
@@ -481,11 +482,12 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_213052",
+      "id": "tt48272557",
       "type": "series",
       "name": "Dengeki Daisy",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
-      "background": "https://i.ytimg.com/vi/F-Koz2-ciZI/maxresdefault.jpg",
+      "background": "https://live.metahub.space/background/medium/tt48272557/img",
+      "logo": "https://images.metahub.space/logo/large/tt48272557/img",
       "description": "\"No matter what happens, I will protect you.\" Teru Kurebayashi, a high school student, starts to receive emails on the cell phone she received from her late brother Souichirou, her only relative. The emails, sent by a mysterious figure named \"Daisy,\" become her sole support in life following Souichirou's passing. One day, after accidentally breaking a window at school, Teru ends up working for Tasuku Kurosaki, the school custodian. Kurosaki is sharp-tongued and works her to the bone, but for some reason, he kindly looks out for Teru. And after meeting Kurosaki, Teru's fate starts to change drastically... (Source: Dengeki Daisy Official Site)",
       "genres": [
         "Comedy",
@@ -495,7 +497,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_207782",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
@@ -524,7 +526,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_174427",
+      "id": "kitsu:tt47597385",
       "type": "series",
       "name": "I am the only one who is not attacked in the world filled with zombies.",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
@@ -556,7 +558,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_197095",
+      "id": "kitsu:51220",
       "type": "series",
       "name": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
@@ -571,7 +573,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_194030",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "Gacha Girls Corps",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
@@ -615,7 +617,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_206798",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "My Female Sword Master, Who I Live with, Is So Cute That I’m Happy Every Day",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
@@ -659,7 +661,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_209221",
+      "id": "kitsu:50605",
       "type": "series",
       "name": "Isekai Tensei Soudouki",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
@@ -673,7 +675,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_199337",
+      "id": "kitsu:50191",
       "type": "series",
       "name": "YAIBA: Samurai Legend Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
@@ -686,7 +688,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_205430",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
@@ -700,7 +702,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_214049",
+      "id": "kitsu:51221",
       "type": "series",
       "name": "Kizuguchi to Houtai",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
@@ -713,7 +715,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "anilist_211258",
+      "id": "tmdb:[object Object]",
       "type": "series",
       "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
