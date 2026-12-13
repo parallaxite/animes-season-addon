@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "tmdb:284563",
+    "imdb_id": "tt43691490",
+    "type": "series",
+    "name": "He Is a Kept Man for Princess Knight.",
+    "poster": "https://image.tmdb.org/t/p/w780/q8BqS13o5Pl28k7gcrJyY4gzxTz.jpg",
+    "background": "https://image.tmdb.org/t/p/original/3HsBU41bYtUCG0yMpb9x5UvN5rx.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43691490/img",
+    "description": "The Dungeon City is a wicked place filled with crime, debauchery, and death. Its one shining light is Arwin, the beautiful Crimson Princess Knight. She and her brave party of adventurers descend into the dungeon at the city's center, seeking a legendary treasure with the power to rebuild the princess's fallen kingdom. Many yearn to be by her side, but that spot is already taken by Matthew, a man despised by all in town as a cowardly weakling. Everyone thinks he is scum who just spends her hard-earned money on booze, women, and gambling. No one in the city—not even the princess knight— knows what Matthew is truly capable of.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Junichi Suwabe",
+      "Mikako Komatsu",
+      "Saori Onishi",
+      "Shion Wakayama",
+      "Manaka Iwami",
+      "Yuya Hirose",
+      "Rie Takahashi",
+      "Rika Nagae"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:284563:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-03T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

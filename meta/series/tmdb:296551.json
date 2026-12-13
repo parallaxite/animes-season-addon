@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "tmdb:296551",
+    "imdb_id": "tt38040644",
+    "type": "series",
+    "name": "Hirayasumi",
+    "poster": "https://image.tmdb.org/t/p/w780/yMPt3an2sV8RxYF79TGbjYFt7fN.jpg",
+    "background": "https://image.tmdb.org/t/p/original/c3AZsjinLr4U90bRnsqJSdFi0Fz.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt38040644/img",
+    "description": "Hiroto Ikuta, age 29, part-time worker. He has no steady job, no girlfriend, and none of the anxiety about the future that most people have. He is an easygoing free spirit. Simply because of his good nature, Hanae Wada, an elderly neighbor he befriends, gives him her bungalow free of charge. Set in Asagaya, Koenji, and other neighborhoods in Tokyo's Suginami Ward, this gently illuminating story follows changing seasons and unchanging days—a moratorium in a gifted bungalow. Would you like to take a hirayasumi too?",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Yuma Uchida",
+      "Mayu Takahashi",
+      "Rikako Aikawa",
+      "Daisuke Namikawa",
+      "Yoko Hikasa",
+      "Yume Miyamoto",
+      "Yuuichirou Umehara",
+      "Yuko Naito"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:296551:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "id": "tmdb:196944",
+    "imdb_id": "tt19869172",
+    "type": "series",
+    "name": "My Happy Marriage",
+    "poster": "https://image.tmdb.org/t/p/w780/5RZIBqSYHhpQF6s8Dgw2aXlA4ZS.jpg",
+    "background": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt19869172/img",
+    "description": "Miyo's abusive family deems her worthless – but together with her powerful husband-to-be, her true self and hidden powers slowly begin to shine.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2023",
+    "imdbRating": "8.3",
+    "cast": [
+      "Reina Ueda",
+      "Kaito Ishikawa",
+      "Hiro Shimono",
+      "Ryohei Kimura"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:196944:1:1",
+        "title": "The Meeting",
+        "season": 1,
+        "episode": 1,
+        "released": "2023-07-05T00:00:00.000Z",
+        "overview": "Despised by her stepmother and sister, Miyo is treated like a servant in her own home. One day, her father calls her in to discuss her future.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZ8A6dDTyH4xqBWmOV29X2PsvcC.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:2",
+        "title": "About My Husband-to-Be",
+        "season": 1,
+        "episode": 2,
+        "released": "2023-07-12T00:00:00.000Z",
+        "overview": "Determined to be of use, Miyo wakes up early and prepares breakfast, but Kiyoka accuses her of trying to poison him and refuses to take a bite.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/llNzvIbhUTMc5HQv2DFzWSqHXoS.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:3",
+        "title": "Our First Date",
+        "season": 1,
+        "episode": 3,
+        "released": "2023-07-19T00:00:00.000Z",
+        "overview": "While Kiyoka takes Miyo out to town, he quickly notices that she behaves very differently from other wealthy daughters he's encountered.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aMhz3HJ7TttfaeVYB1eGYI9NUxW.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:4",
+        "title": "The Gift",
+        "season": 1,
+        "episode": 4,
+        "released": "2023-07-26T00:00:00.000Z",
+        "overview": "To surprise Kiyoka with a handmade gift, Miyo goes into town to shop for some material. Meanwhile, Kiyoka pays Miyo's parents a visit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wNNRs0g1LTn9hAN1uHb3nh4VOAk.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:5",
+        "title": "Ripples",
+        "season": 1,
+        "episode": 5,
+        "released": "2023-08-02T00:00:00.000Z",
+        "overview": "Engulfed with jealousy, Kaya tries to thwart Miyo's engagement to Kiyoka. Miyo leaves the house and forgets to bring the good luck charm Kiyoka gave her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hthcbyEwPtvsl8jQyTFrlJFgJPk.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:6",
+        "title": "Determination and Thunder",
+        "season": 1,
+        "episode": 6,
+        "released": "2023-08-09T00:00:00.000Z",
+        "overview": "Miyo wakes up to her sister and stepmother threatening her. Together with Koji, Kiyoka arrives at the Saimori home and demands to see his fiancée.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hsEzuzDmI1rESaAAedbe0GwHLEY.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:7",
+        "title": "Glamorous Lady of Summer",
+        "season": 1,
+        "episode": 7,
+        "released": "2023-08-16T00:00:00.000Z",
+        "overview": "Kiyoka accompanies Miyo to the remains of the Saimori home at her request. Later, a stunning visitor comes by their home.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bnP5m3C3fSLj1dCdy2V29aCans.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:8",
+        "title": "Nightmares and Ominous Shadows",
+        "season": 1,
+        "episode": 8,
+        "released": "2023-08-23T00:00:00.000Z",
+        "overview": "Hazuki and Miyo grow closer through their lessons. Worried, Kiyoka tries to get to the bottom of Miyo's relentless nightmares.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nI2aLMCUNL7wad70Qn9NRGwTPU.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:9",
+        "title": "Drowning in Dreams",
+        "season": 1,
+        "episode": 9,
+        "released": "2023-08-30T00:00:00.000Z",
+        "overview": "Though distressed by her nightmares, Miyo keeps pushing herself to be a supportive wife. Then, Arata Tsuruki comes to speak to her while Kiyoka is away.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AhU2XhYgeaBHwJKwY9iYfoHye0J.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:10",
+        "title": "Summer Cherry Blossoms, and the Mistake",
+        "season": 1,
+        "episode": 10,
+        "released": "2023-09-06T00:00:00.000Z",
+        "overview": "Arata reveals his true identity and introduces Miyo to the grandfather she never knew. They claim they can cure her nightmares — on one condition.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kqU1QKhEWdAadJN4M4lRI5v4QXl.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:11",
+        "title": "My Mother's Legacy",
+        "season": 1,
+        "episode": 11,
+        "released": "2023-09-13T00:00:00.000Z",
+        "overview": "Yoshiro Usuba tells Miyo about how her mother came to marry her father — and why she made a decision that changed her only daughter's life forever.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c8tFCJWLMtNg4wBiGwA3Wcgxxtq.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:12",
+        "title": "Light in the Darkness",
+        "season": 1,
+        "episode": 12,
+        "released": "2023-09-20T00:00:00.000Z",
+        "overview": "Miyo's powers are everyone's last hope of waking Kiyoka from his unconscious state. But before she can rescue him, she must face the shadow of her past.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o3kvujHUjIiAymkbl0XLfawjARH.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:13",
+        "title": "Another Kudo Residence",
+        "season": 1,
+        "episode": 13,
+        "released": "2025-01-06T00:00:00.000Z",
+        "overview": "While out shopping, Miyo has a chilling vision — only to be surprised by her future father-in-law, who invites her and Kiyoka to their countryside estate.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7hwZrKC2nLv4tvDxLbWP0ZoihvT.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:14",
+        "title": "A New Ordeal",
+        "season": 1,
+        "episode": 14,
+        "released": "2025-01-13T00:00:00.000Z",
+        "overview": "Unhappy with her son's engagement, Fuyu commands Miyo to perform housekeeping duties. Meanwhile, Kiyoka makes a shocking discovery at an abandoned house.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vPsNqxrE31l1ZFsVQIa43qV6qwp.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:15",
+        "title": "The Gifted Communion and Demons",
+        "season": 1,
+        "episode": 15,
+        "released": "2025-01-20T00:00:00.000Z",
+        "overview": "As Miyo tries to save a villager using Dream-Sight, Kiyoka battles a demon. Later, Arata shares surprising information on the Gifted Communion's founder.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rY8dPiBDt824eKgQbS2TjeTyVmO.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:16",
+        "title": "What the Autumn Breeze Brought",
+        "season": 1,
+        "episode": 16,
+        "released": "2025-01-27T00:00:00.000Z",
+        "overview": "Upon returning to the capital, the group has an unsettling encounter with Naoshi Usui. Kiyoka assigns Miyo a bodyguard: the dashing Kaoruko Jinnouchi.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1NMFAEmBOzSB1Mkl5bOnGRr0yd5.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:17",
+        "title": "Deep Within the Heart",
+        "season": 1,
+        "episode": 17,
+        "released": "2025-02-03T00:00:00.000Z",
+        "overview": "Miyo overhears soldiers disparaging Kaoruko and defends her friend. Later, she has a troubling nightmare. Is it just a dream or a glimpse of the future?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7gnaXNlhWLOYXQlrHdW2GRXFhmM.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:18",
+        "title": "The Man Called Naoshi Usui",
+        "season": 1,
+        "episode": 18,
+        "released": "2025-02-10T00:00:00.000Z",
+        "overview": "As Kiyoka rushes to meet Arata at the imperial family's vacation estate, Usui surprises Miyo and her guards at the dojo, revealing a traitor among them.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lYpmiT8PwaDWhDwGBaRDJTFKmLo.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:19",
+        "title": "A New Year's Commotion",
+        "season": 1,
+        "episode": 19,
+        "released": "2025-02-17T00:00:00.000Z",
+        "overview": "After a tender New Year's Eve, Miyo and Kiyoka make their first shrine visit together. Meanwhile, Takahito learns of growing unrest in the streets.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uDLEKTVhY5yMrsPZSkpm6b3nkbl.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:20",
+        "title": "An Evening Banquet and Distant Snow",
+        "season": 1,
+        "episode": 20,
+        "released": "2025-02-24T00:00:00.000Z",
+        "overview": "At a surprise gathering, Hazuki and her guests share their thoughts on love. Later, Miyo's worries grow after learning of Takahito's ominous vision.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/utZWUj8md5oKoCJ18DDbkixkbYr.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:21",
+        "title": "Dream Tidings",
+        "season": 1,
+        "episode": 21,
+        "released": "2025-03-03T00:00:00.000Z",
+        "overview": "While Kiyoka's unit investigates a strange demon, the Gifted Communion makes a ruthless move. Miyo enters a foreboding dream where a young Usui awaits.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xLIv67VWKGrclsyU0EYYDMS4EpL.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:22",
+        "title": "Promise",
+        "season": 1,
+        "episode": 22,
+        "released": "2025-03-10T00:00:00.000Z",
+        "overview": "Determined to save her fiancé, Miyo sneaks out and runs into a young boy with a familiar face. Later, she dreams of a tragic promise from the past.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4kyrOBSrHOoDCtUuniUQ9QKeO44.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:23",
+        "title": "A Resolute Departure",
+        "season": 1,
+        "episode": 23,
+        "released": "2025-03-17T00:00:00.000Z",
+        "overview": "After awakening from her dream, Miyo begins to gather allies for the rescue mission. Will her blossoming powers be enough to save Kiyoka and stop Usui?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lR9e3qH2UxaSZbjTVYu5SUnb3FT.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:24",
+        "title": "Feelings Beyond Dreams",
+        "season": 1,
+        "episode": 24,
+        "released": "2025-03-31T00:00:00.000Z",
+        "overview": "In the final battle, Usui overwhelms Kiyoka, trapping him in a terrible nightmare. Desperate to prevent more bloodshed, Miyo dives into the dream.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jMmMBXYUnosPCENVYPhKeA8fihp.jpg"
+      },
+      {
+        "id": "tmdb:196944:1:25",
+        "title": "Once Spring Has Come",
+        "season": 1,
+        "episode": 25,
+        "released": "2025-04-09T00:00:00.000Z",
+        "overview": "After the battle, Miyo confides in Arata about her regrets. Kiyoka makes a big life decision. Later, Hazuki surprises Miyo with a heartfelt wedding gift.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pmqDqkWoBzQTaAlXhjobL898bW9.jpg"
+      },
+      {
+        "id": "tmdb:196944:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-10-25T00:00:00.000Z",
+        "overview": "As their big day draws closer, Miyo and Kiyoka feel their love deepening. And when Miyo attends a cooking class with Hazuki, she meets an old classmate! (Source: Netflix Anime)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

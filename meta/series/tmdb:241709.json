@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "id": "tmdb:241709",
+    "imdb_id": "tt30476502",
+    "type": "series",
+    "name": "THE ONE PIECE",
+    "poster": "https://image.tmdb.org/t/p/w780/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg",
+    "background": "https://image.tmdb.org/t/p/original/x7sJQIA3IJpteVBe6mALwbn39zr.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt30476502/img",
+    "description": "Determined to become King of the Pirates, Monkey D. Luffy leads his Straw Hat crew across treacherous seas in search of the legendary One Piece while facing ruthless rivals, powerful enemies, and countless dangers along the way.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Mayumi Tanaka",
+      "Akemi Okamura",
+      "Kazuya Nakai",
+      "Kappei Yamaguchi",
+      "Hiroaki Hirata"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:241709:1:1",
+        "title": "Romance Dawn",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:241709:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:241709:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:241709:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:241709:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:241709:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:241709:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "released": "2027-02-04T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

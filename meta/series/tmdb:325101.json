@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "tmdb:325101",
+    "imdb_id": "tt48272557",
+    "type": "series",
+    "name": "Dengeki Daisy",
+    "poster": "https://image.tmdb.org/t/p/w780/KvsPsS75ajEZuUIja0sUfkxjYO.jpg",
+    "background": "https://image.tmdb.org/t/p/original/rhKip9ADn7VzE1UEbe23ICPSQE.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48272557/img",
+    "description": "After orphan Teru Kurebayashi loses her beloved older brother, she finds solace in the messages she exchanges with DAISY, an enigmatic figure who can only be reached through the cell phone her brother left her. Meanwhile, mysterious Tasuku Kurosaki always seems to be around whenever Teru needs help… Could DAISY be a lot closer than Teru thinks?",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Yoshino Aoyama",
+      "Taku Yashiro",
+      "Tomokazu Sugita",
+      "Yuka Terasaki",
+      "Setsuji Sato",
+      "Kohei Amasaki",
+      "Rikiya Koyama",
+      "Sally Amaki"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:325101:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

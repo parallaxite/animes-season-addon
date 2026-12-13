@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "id": "tmdb:216467",
+    "imdb_id": "tt31131310",
+    "type": "series",
+    "name": "Mission: Yozakura Family",
+    "poster": "https://image.tmdb.org/t/p/w780/dTtXbR0DenriganfBidZxFLk4Xx.jpg",
+    "background": "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt31131310/img",
+    "description": "Taiyo Asano has been on his own ever since his parents died and the only one who seems to care for him is his childhood friend and classmate, Mutsumi Yozakura. But Mutsumi has a secret—she is the head of a family of spies! And on top of that, her brother Kyoichiro is dangerously protective of her! To stop Kyoichiro from killing him, Taiyo and Mutsumi must take the ultimate leap—marriage! Because in the Yozakura family, family cannot kill family.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2024",
+    "imdbRating": "7.5",
+    "cast": [
+      "Reiji Kawashima",
+      "Kaede Hondo",
+      "Katsuyuki Konishi",
+      "Akari Kito",
+      "Aoi Yuki",
+      "Kazuyuki Okitsu",
+      "Yumi Uchiyama",
+      "Kazuhiko Inoue"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:216467:1:1",
+        "title": "The Cherry Blossom Ring",
+        "season": 1,
+        "episode": 1,
+        "released": "2024-04-07T00:00:00.000Z",
+        "overview": "Shy student Taiyo's life is threatened when his vice principal reveals a dark secret.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/krBdos6x6ehbVq4IdazJYNJaygc.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:2",
+        "title": "The Yozakuras' Lifeline",
+        "season": 1,
+        "episode": 2,
+        "released": "2024-04-14T00:00:00.000Z",
+        "overview": "Taiyo and Mutsumi wed despite Kyoichiro's interference. Bomb threat leads to Taiyo's first mission.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7LUdqpAJz35Q27yHVr1n8nxAbTr.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:3",
+        "title": "Feelings",
+        "season": 1,
+        "episode": 3,
+        "released": "2024-04-21T00:00:00.000Z",
+        "overview": "Taiyo's training leads to a hellish life at the Yozakura Mansion, causing anguish for Mutsumi.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yvfqtY0z41DQWg93rgziXa1nhJW.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:4",
+        "title": "Kengo/Shinzo",
+        "season": 1,
+        "episode": 4,
+        "released": "2024-04-28T00:00:00.000Z",
+        "overview": "Mutsumi catches Kengo's incomplete report, igniting a spy game of tag as she tracks him down...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8oUt2xRO4KpzYec4eNmUkubUVIT.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:5",
+        "title": "Interrogation/Date",
+        "season": 1,
+        "episode": 5,
+        "released": "2024-05-05T00:00:00.000Z",
+        "overview": "Hotokeyama arrests Taiyo and interrogates him about Mutsumi but lacks proof.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oACXLoTh3Cku0gYy0qOKtbrUeOb.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:6",
+        "title": "Bug",
+        "season": 1,
+        "episode": 6,
+        "released": "2024-05-12T00:00:00.000Z",
+        "overview": "Obsessed stalker Ayaka transfers to Taiyo's class, and aims to kill her crush after a data leak.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sLM5WF1ou0ckdDHHuBfk68dfMdw.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:7",
+        "title": "Government Spies",
+        "season": 1,
+        "episode": 7,
+        "released": "2024-05-19T00:00:00.000Z",
+        "overview": "Nanao eats a bioweapon while undercover; Taiyo joins the hunt, unaware it's to kill Nanao.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vBdb0vVmRysU0phEBXQz3bMvZZe.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:8",
+        "title": "The Kuroyuri Party",
+        "season": 1,
+        "episode": 8,
+        "released": "2024-05-26T00:00:00.000Z",
+        "overview": "Mutsumi's visit to Hinagiku HQ ignites a clash between Rin and Kyoichiro.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l148WplFrOaSaV1fTUI6uAlQHmZ.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:9",
+        "title": "The Flower Meaning of Kuroyuri (Black Lily)",
+        "season": 1,
+        "episode": 9,
+        "released": "2024-06-02T00:00:00.000Z",
+        "overview": "Ex-spy Kurogao kidnaps Deputy Prime Minister for revenge; Taiyo halts livestream to face him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zHRDrHWGUpL5E0ORAelCnWXSSV4.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:10",
+        "title": "The Yozakura Family Maid/Affair",
+        "season": 1,
+        "episode": 10,
+        "released": "2024-06-09T00:00:00.000Z",
+        "overview": "Taiyo and Mutsumi are at a celebration party. Taiyo eyes a box with his dead family's info.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ehztkOIx1DD4YNIOVtVXEjwgOxu.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:11",
+        "title": "Yozakura Ghost Stories/Spy License",
+        "season": 1,
+        "episode": 11,
+        "released": "2024-06-16T00:00:00.000Z",
+        "overview": "Futaba faints as she has an intense fear of ghosts and curses. Siblings aid her phobia.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jR1cIJN5J6SZKeI4VY6GFcBhtaf.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:12",
+        "title": "Prison Break Grandpa",
+        "season": 1,
+        "episode": 12,
+        "released": "2024-06-23T00:00:00.000Z",
+        "overview": "Ban escapes jail, takes Taiyo to club for grandkids' wedding, dodging Kyoichiro's capture attempts.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gHvFICocxqrKVrygyvN3WVmapsP.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:13",
+        "title": "Tanpopo",
+        "season": 1,
+        "episode": 13,
+        "released": "2024-06-30T00:00:00.000Z",
+        "overview": "Taiyo uncovers parents' tie to Yozakura. He and Shion probe their fatal end in a deadly library.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ertE4FOhEjNfQ6TThXyQphb3mQ1.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:14",
+        "title": "Aim for the Suite Room",
+        "season": 1,
+        "episode": 14,
+        "released": "2024-07-07T00:00:00.000Z",
+        "overview": "Taiyo on a ship battles spies lured by Kyoichiro until a torpedo hits.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jAKrh0kuwsKyTkoGCqKPRRI6Dh7.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:15",
+        "title": "Yozakura Blood",
+        "season": 1,
+        "episode": 15,
+        "released": "2024-07-14T00:00:00.000Z",
+        "overview": "Taiyo investigates Kawashita; drugged Nohmen takes hostages. Shinzo aids, facing tough odds.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ArZfIYkW4YuIklSwJbP2Mc9KA0X.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:16",
+        "title": "Cleaning the Yard",
+        "season": 1,
+        "episode": 16,
+        "released": "2024-07-21T00:00:00.000Z",
+        "overview": "Yozakura Mansion locks in all; Kyoichiro seeks ring thief; Mutsumi aids Taiyo.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hgYrJqf8Yba9xK8JllgPQ5yHMZ2.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:17",
+        "title": "Nanao’s Medicine",
+        "season": 1,
+        "episode": 17,
+        "released": "2024-07-28T00:00:00.000Z",
+        "overview": "Nanao's mutation needs a vaccine, forcing school exit. Taiyo aids him in preserving his school life.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sgwJxHBEpOdOw4x4zQQkgxeKkjD.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:18",
+        "title": "Yozakura Hot Spring Story",
+        "season": 1,
+        "episode": 18,
+        "released": "2024-08-04T00:00:00.000Z",
+        "overview": "Yozakura family wins a unique hot spring trip, faces hurdles, then relaxes, but...?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9SW5QoCSwu20OBNxvEftWhgVepe.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:19",
+        "title": "A Drug Called Tanpopo",
+        "season": 1,
+        "episode": 19,
+        "released": "2024-08-11T00:00:00.000Z",
+        "overview": "Taiyo sneaks on a train, tracking Tanpopo, seeking Momo, and a complaint sparks suspicion.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mUeHjhBXAO79Mfe9JldZyIY89rP.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:20",
+        "title": "Sun Earrings",
+        "season": 1,
+        "episode": 20,
+        "released": "2024-08-18T00:00:00.000Z",
+        "overview": "Hakuja and Taiyo are in a fierce battle on the train, where she unveils the truth about his parents.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vF2EXdpKgSXR5UZRsChjEISww8o.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:21",
+        "title": "Yozakura Front Lines / The Blooming",
+        "season": 1,
+        "episode": 21,
+        "released": "2024-08-25T00:00:00.000Z",
+        "overview": "Kyoichiro and Yozakura plan attack on Tanpopo's lair; Taiyo preps with Ban.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7rpMM80JLMYqf8dWA7dWfYUECUi.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:22",
+        "title": "Cherry Blossom Viewing Party",
+        "season": 1,
+        "episode": 22,
+        "released": "2024-09-01T00:00:00.000Z",
+        "overview": "Cherry blossom party lifts spirits before Skeleton Island siege on Tanpopo's plan.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A1uBnDwQURPEAjtH2D6tA1gOlws.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:23",
+        "title": "Easterly Wind / Weapon",
+        "season": 1,
+        "episode": 23,
+        "released": "2024-09-08T00:00:00.000Z",
+        "overview": "Futaba fights Akai; Taiyo's team sneaks in, repels spear with Kurosawa's aid.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a3D0Z5dGdoGZmpxhGgGzcl5Pfso.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:24",
+        "title": "Shion & Kengo vs. Chacha & Aonuma",
+        "season": 1,
+        "episode": 24,
+        "released": "2024-09-15T00:00:00.000Z",
+        "overview": "Shinzo's Blooming wipes out mercenaries. Kawashita flees. Shion and Kengo battle Chacha and Aonuma.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yyeNsyOBJ8Y3DYVFrcl4OhzQMqp.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:25",
+        "title": "Ai and Mizuki",
+        "season": 1,
+        "episode": 25,
+        "released": "2024-09-22T00:00:00.000Z",
+        "overview": "Taiyo and Kyoichiro find a video of Nanao attacked by Mizuki, who resents society over her past.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1wo76L29K0TdvjWXuLpyxsb5xni.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:26",
+        "title": "Old Blood",
+        "season": 1,
+        "episode": 26,
+        "released": "2024-09-29T00:00:00.000Z",
+        "overview": "Kawashita and Taiyo fight over the detonator. Taiyo's power floods Kawashita's mind with memories.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ugg5rX5Te4u569R4BMfB5gi0GD9.jpg"
+      },
+      {
+        "id": "tmdb:216467:1:27",
+        "title": "Mission Complete / Reception",
+        "season": 1,
+        "episode": 27,
+        "released": "2024-10-06T00:00:00.000Z",
+        "overview": "Taiyo corners Kawashita, but the Yozakuras' attacks fail. Taiyo tries again. Will it succeed?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tF869ATSKaGlLHojIHt3DySLCQa.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:1",
+        "title": "Ai Comes to the Yozakura Family / Mini Kyoichiro",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-04-12T00:00:00.000Z",
+        "overview": "Former Tanpopo executive Ai joins the Yozakura household to reform, but peace is soon threatened.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gsS5thX58ETOHvxutK1xhcB2D2e.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:2",
+        "title": "Winners and Losers",
+        "season": 2,
+        "episode": 2,
+        "released": "2026-04-19T00:00:00.000Z",
+        "overview": "Taiyo faces school chaos as Bronze Rank spy Sosuke Michibata targets him with sabotage and rumors.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8rPuP79eIh3TmCf9fM5ZYi8Jx6S.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:3",
+        "title": "The Big Bro Shinzo Safety Watch Team",
+        "season": 2,
+        "episode": 3,
+        "released": "2026-04-26T00:00:00.000Z",
+        "overview": "Shinzo’s shopping trip with Ayaka turns chaotic as Kengo and Nanao secretly assist him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eRPzPOUf5s8GTpssXCfa3zZeCeC.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:4",
+        "title": "Spy Advancement Exam",
+        "season": 2,
+        "episode": 4,
+        "released": "2026-05-03T00:00:00.000Z",
+        "overview": "Taiyo faces Shinzo in a brutal game of tag during the first stage of the Spy Exam.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/buG9BVk50Opr9BotYd4lzEJVctr.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:5",
+        "title": "The Fruit of Love",
+        "season": 2,
+        "episode": 5,
+        "released": "2026-05-10T00:00:00.000Z",
+        "overview": "Taiyo faces Kyoichiro in a terrifying final exam stage where examinees vanish into the darkness.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iyOWb73UWl4i17yLT94h9bvBg9R.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:6",
+        "title": "New Cherry Blossoms",
+        "season": 2,
+        "episode": 6,
+        "released": "2026-05-17T00:00:00.000Z",
+        "overview": "Taiyo meets a mutated Kawashita to learn how to kill Tsubomi, but his father-in-law, Momo, appears.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t5wxs9dlUQ7jeHGP9VjWopXYQiz.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:7",
+        "title": "At the Old Yozakura Residence",
+        "season": 2,
+        "episode": 7,
+        "released": "2026-05-24T00:00:00.000Z",
+        "overview": "Mutsumi tests Taiyo’s surging powers while Futaba fails to learn tech skills from Shion.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Aa6vX2DJtcPpWC86lnIS6p3mD8q.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:8",
+        "title": "Ai's Errand / Mutsumi's Major Diet Mission",
+        "season": 2,
+        "episode": 8,
+        "released": "2026-05-31T00:00:00.000Z",
+        "overview": "Ai goes on her first solo errand to cheer up the family, while a disguised Taiyo and Mutsumi follow.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i5Vmw0DysPG9lSJUZULkk3kNrgs.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:9",
+        "title": "Tsubomi & Mutsumi",
+        "season": 2,
+        "episode": 9,
+        "released": "2026-06-07T00:00:00.000Z",
+        "overview": "The Yozakuras' search for an ancient journal turns into a chaotic and revealing mansion cleanup.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hD93Y4uoYR21HXt727Zoo1lubyM.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:10",
+        "title": "Refusal",
+        "season": 2,
+        "episode": 10,
+        "released": "2026-06-14T00:00:00.000Z",
+        "overview": "Kyoichiro vanishes, but Taiyo’s date is cut short by a mysterious presence and an urgent summons.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fojvcwZqMw7N4wYWBQbrvyqmvDM.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:11",
+        "title": "Operation Search for the Eldest Son",
+        "season": 2,
+        "episode": 11,
+        "released": "2026-06-21T00:00:00.000Z",
+        "overview": "Taiyo finds Kyoichiro, who rejects the family and flees, causing a rift among the siblings.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7wLpWP0KlYExsqytyKhpG79ggWT.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:12",
+        "title": "Let's Be a Family Again",
+        "season": 2,
+        "episode": 12,
+        "released": "2026-06-28T00:00:00.000Z",
+        "overview": "Poisoned by Tsubomi, Kyoichiro flees to save his family. Taiyo desperately chases him to save him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bSe31HM5hGIxqOOyW2FpFiLNaoc.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:13",
+        "title": "Family Restaurant Meeting With Dad",
+        "season": 2,
+        "episode": 13,
+        "released": "2026-10-11T00:00:00.000Z",
+        "overview": "Momo vanishes after revealing his plot. Kyoichiro returns home to face a punishing family day.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8P7d1fW6dhomV19zMWbOrMLR2hC.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:14",
+        "title": "The Gold Rank Spy Meeting",
+        "season": 2,
+        "episode": 14,
+        "released": "2026-10-18T00:00:00.000Z",
+        "overview": "Momo escapes despite Taiyo and Kyoichiro's pursuit, and Kyoichiro is summoned by Kai Izumo.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mFh8QfVC7lvMstNoNN6kBlwHyPh.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:15",
+        "title": "Objectives",
+        "season": 2,
+        "episode": 15,
+        "released": "2026-10-25T00:00:00.000Z",
+        "overview": "Taiyo and the spies race against time to stop shapeshifters from bombing HQ.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uDp0HTJi4Gx7C4J2z6KZcqflma0.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:16",
+        "title": "Making Soba Noodles",
+        "season": 2,
+        "episode": 16,
+        "released": "2026-11-01T00:00:00.000Z",
+        "overview": "The Yozakuras track their missing siblings and face hostile spies at a local mall.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gQxFdhlqQYBrwkbl0R81s46p1ZO.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:17",
+        "title": "Mission: Sibling Retrieval",
+        "season": 2,
+        "episode": 17,
+        "released": "2026-11-08T00:00:00.000Z",
+        "overview": "Shion has successfully booted the upgraded mass biometric analytical  system for locating Momo Yozakura, Old Man Hunter 2. While she searches, Taiyo attempts to take his skills to the next level so that he can hold his own against Momo. Thanks to Kyoichiro's spartan training and Kai's support, Taiyo discovers his own way of fighting while manifesting Profuse Blooming of 10,000 Flowers. Just then, Shion reports that she's pinpointed Momo's location! The Yozakuras and the Gold Rank spies mobilize to bring Futaba and Shinzo home!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lqyKE8uEyjDNeXlrz7ZfNIZiBT8.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:18",
+        "title": "Yozakura Family Feud",
+        "season": 2,
+        "episode": 18,
+        "released": "2026-11-15T00:00:00.000Z",
+        "overview": "Kengo and Taiyo face off against the brainwashed Shinzo in a basement-level hallway of the Kaioumaru. As Shinzo's fighting seriously, now that he's activated his Blooming, they're purely on the defensive, but when they spot an opening, they try to contain him. Kengo uses his Blooming technique, Assimilation, to reverse the mind control by entering Shinzo's memories. There, he finds the walls plastered with fun-filled memories of Shinzo spending time with the family. As he advances further, he finds Shinzo's more recent memories, redacted by Momo, and Shinzo himself, staring at the monitor with lifeless eyes.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jAzAadwarHJ1fXPIqxtgtzS4LBS.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:19",
+        "title": "Dreams",
+        "season": 2,
+        "episode": 19,
+        "released": "2026-11-22T00:00:00.000Z",
+        "overview": "Waking up to an ordinary, blissful morning with the family that is no longer with him, Taiyo almost gives in to the deception, even while feeling that something's off. That's when sakura blossoms suddenly start blooming on his hands... When he comes to, Taiyo finds himself trapped by a tentacle growing out of an ominous, giant black sakura tree. Shinzo and Kengo have also been caught, and they're unconscious. And now he's lost contact with Mutsumi and the other siblings! Kai and the other Gold Rank spies can only stand by, unsure of what's going on. To rescue everyone, Taiyo rushes off to find Momo!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tHFo4t8FT9gpY9GJmEd52X6486Y.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:20",
+        "title": "Momo and Rei",
+        "season": 2,
+        "episode": 20,
+        "released": "2026-11-29T00:00:00.000Z",
+        "overview": "Kyoichiro's threads have captured Momo! For his beloved family, Kyoichiro has unleashed his Blooming to neutralize his father. Momo is seemingly resigned to his fate, but when he suddenly looks up, he's the kind-hearted Momo. While shedding tears over his own impending neutralization, Momo thanks Kyoichiro with gentle eyes. As Kyoichiro and Taiyo grow more and more wary of the two personalities switching back and forth, Momo entrusts something to them. Inside it is the memory of the day when Mutsumi’s heart was nearly taken.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yGuxoICs8SreE0Qa0P98CtR8E5S.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:21",
+        "title": "Shinzo the Bodybuilder",
+        "season": 2,
+        "episode": 21,
+        "released": "2026-12-06T00:00:00.000Z",
+        "overview": "Shion is hard at work fixing the outdated Yozakaru household system. But she needs an extremely rare alloy to rebuild it, which would require her to meet some seriously difficult conditions. Worried to see her irritably tapping away on her keyboard, Shinzo offers to help out, only to discover that what Shion needs him to do is to win the Spy Bodybuilding World Championship! Thrilled, Shion enters him right away, and Shinzo has no choice but to compete. On top of that, Hinagiku's coming to his aid?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Z2CiPe3f4Gtt2R7eMIR8J3L5KF.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:22",
+        "title": "Wedding Anniversary Wars",
+        "season": 2,
+        "episode": 22,
+        "released": "2026-12-13T00:00:00.000Z",
+        "overview": "It's been a year since Taiyo married Mutsumi. With graduation looming in a year, when the marriage will become \"official,\" Kai asks Taiyo, \"As a spy, who do you want to become like?\" This \"career guidance\" leaves Taiyo perplexed. At Kai's suggestion, he consults his siblings, but Futaba and Shinzo's description of their front-line work doesn't click with him. He talks to Shion, Kengo and Nanao about back-line work, but seeing everyone exceling at their specialties makes the decision even harder for Taiyo. Then he gets a hint from Nanao's advice... ?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9OQvfW6xKzv0AzlCTgRI5XZMaG4.jpg"
+      },
+      {
+        "id": "tmdb:216467:2:23",
+        "title": "Episode 23",
+        "season": 2,
+        "episode": 23,
+        "released": "2026-12-20T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:216467:2:24",
+        "title": "Episode 24",
+        "season": 2,
+        "episode": 24,
+        "released": "2026-12-27T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "id": "tmdb:339929",
+    "imdb_id": "tt50018454",
+    "type": "series",
+    "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "poster": "https://image.tmdb.org/t/p/w780/spiN8xJ8chwK4PnCBYpmwFvsYGG.jpg",
+    "background": "https://i.ytimg.com/vi/RL0kTGdR_4M/maxresdefault.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt50018454/img",
+    "description": "Sequel series to BanG Dream! It's MyGO!!!!! and BanG Dream! Ave Mujica.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Hina Youmiya",
+      "Rin Tateishi",
+      "Hina Aoki",
+      "Mika Kohinata",
+      "Coco Hayashi",
+      "Rico Sasaki",
+      "Yuzuki Watase",
+      "Mei Okada"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:339929:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-08T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

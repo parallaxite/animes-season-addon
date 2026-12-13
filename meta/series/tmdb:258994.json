@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "id": "tmdb:258994",
+    "imdb_id": "tt32550272",
+    "type": "series",
+    "name": "Medaka Kuroiwa Is Impervious to My Charms",
+    "poster": "https://image.tmdb.org/t/p/w780/eWiuScH7lntEtf975h7onK2Co8x.jpg",
+    "background": "https://image.tmdb.org/t/p/original/8ETNp6XgbWtJJCJD95MI9Vpot3z.jpg",
+    "description": "For Mona Kawai, winning hearts and turning heads comes naturally. Everything changes when Medaka Kuroiwa, a new transfer student, arrives. He won’t even give Mona a second look, and it turns her life upside down! Mona tries everything she can to win Medaka over, even going to the extreme at times. Tune in to a new rom-com about a queen bee and an unfazed boy among the school’s halls.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2025",
+    "imdbRating": "6.8",
+    "cast": [
+      "Ryota Iwasaki",
+      "Yu Serizawa",
+      "Sora Amamiya",
+      "Kana Hanazawa",
+      "Hinaki Yano",
+      "Kaori Maeda",
+      "Tasuku Hatanaka",
+      "Daiki Yamashita"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:258994:1:1",
+        "title": "Can't Charm Him",
+        "season": 1,
+        "episode": 1,
+        "released": "2025-01-07T00:00:00.000Z",
+        "overview": "Mona Kawai had never met a boy who could resist her charms. Enter Medaka Kuroiwa, who not only withstands her every move but also acts like he's disgusted by them! Is Mona's queen bee ego capable of taking no for an answer?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t4OMyf86XYuVokA653CmIbeHtpZ.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:2",
+        "title": "In Love with Him",
+        "season": 1,
+        "episode": 2,
+        "released": "2025-01-14T00:00:00.000Z",
+        "overview": "Mona continues her attempts to charm Medaka, but she suddenly realizes that she might have competition?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n1V3rKvZFOxERVmpj22oHjnGRGz.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:3",
+        "title": "School Festival with Him",
+        "season": 1,
+        "episode": 3,
+        "released": "2025-01-21T00:00:00.000Z",
+        "overview": "It’s time for the school festival, and Mona is convinced that the event vibes will make her moves on Medaka more effective. Is she right, though?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jFvvvuppcUwC8dRBcZDhTYlYwUa.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:4",
+        "title": "Legend with Him",
+        "season": 1,
+        "episode": 4,
+        "released": "2025-01-28T00:00:00.000Z",
+        "overview": "Mona and Medaka find themselves at the Bridge of Love, the location of the school festival legend.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hitDOMB7VZxbfNL4DM8EPV4OQwx.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:5",
+        "title": "Basketball Girl with Him",
+        "season": 1,
+        "episode": 5,
+        "released": "2025-02-04T00:00:00.000Z",
+        "overview": "Mona and Medaka encounter Asahi Shonan, a strong-willed basketball star who seems rather confrontational.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vzpKXgCqnv849GAR3eyhrejBDNh.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:6",
+        "title": "Nursing with Him",
+        "season": 1,
+        "episode": 6,
+        "released": "2025-02-11T00:00:00.000Z",
+        "overview": "When Medaka comes down with a cold, caring for him becomes a new battleground for Mona and Asahi.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n9PjxiLd2pvZsOT6H9Z4FO7Lmuo.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:7",
+        "title": "Lockscreen with Him",
+        "season": 1,
+        "episode": 7,
+        "released": "2025-02-18T00:00:00.000Z",
+        "overview": "A new battle arises over the fate of Medaka's phone wallpaper... and Halloween costumes for the girls.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tusdOSrJ40atE5w5QEAZR7VFXZ1.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:8",
+        "title": "Halloween with Him",
+        "season": 1,
+        "episode": 8,
+        "released": "2025-02-25T00:00:00.000Z",
+        "overview": "Mona sets out for the Halloween party, her sights set on making Medaka's lockscreen.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Ff4Bvbi82997zcmi9tHgxSJSar.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:9",
+        "title": "Best Friend with Him",
+        "season": 1,
+        "episode": 9,
+        "released": "2025-03-04T00:00:00.000Z",
+        "overview": "Tomo, Mona's childhood friend from Osaka, is here in Tokyo and ready to cause some chaos!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bc6nkyemGvSryC6W2HgaqviO0ub.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:10",
+        "title": "Theme Park with Him",
+        "season": 1,
+        "episode": 10,
+        "released": "2025-03-11T00:00:00.000Z",
+        "overview": "The gang hits up a theme park for Tomo's welcome party, and she and Asahi both have plans afoot!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6JLMzRkoNzSgl4MM2Pz1rZJH6au.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:11",
+        "title": "Alone with Him",
+        "season": 1,
+        "episode": 11,
+        "released": "2025-03-18T00:00:00.000Z",
+        "overview": "Mona is stranded with Medaka at the theme park, leading to an important realization",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzgQR1fgR9usOi0sbMdd9xBAu8r.jpg"
+      },
+      {
+        "id": "tmdb:258994:1:12",
+        "title": "First Love with Him",
+        "season": 1,
+        "episode": 12,
+        "released": "2025-03-25T00:00:00.000Z",
+        "overview": "Mona is in love! How will this change the dynamic between her and the gang, and Medaka most of all?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wnL00HVXBwHBasgUc4Mkom29HMC.jpg"
+      },
+      {
+        "id": "tmdb:258994:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-05T15:00:00.000Z",
+        "overview": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai."
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

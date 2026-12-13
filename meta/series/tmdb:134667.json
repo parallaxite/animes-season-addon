@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "id": "tmdb:134667",
+    "imdb_id": "tt15483602",
+    "type": "series",
+    "name": "Reincarnated as a Sword",
+    "poster": "https://image.tmdb.org/t/p/w780/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
+    "background": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt15483602/img",
+    "description": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2022",
+    "imdbRating": "7.3",
+    "cast": [
+      "Shin-ichiro Miki",
+      "Ai Kakuma",
+      "Ami Koshimizu",
+      "Wataru Hatano",
+      "Tetsu Inada",
+      "Rumi Okubo",
+      "Shinpachi Tsuji"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:134667:1:1",
+        "title": "Catgirl Meets Sword",
+        "season": 1,
+        "episode": 1,
+        "released": "2022-10-05T00:00:00.000Z",
+        "overview": "A sentient sword. A powerless girl. The adventure of a lifetime begins when Fran, an enslaved cat-girl, stumbles upon a living blade in her darkest hour.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/57SJvayI4iuaKtiH3RpqhKz28rZ.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:2",
+        "title": "The Hellish Trial at the Adventurer's Guild",
+        "season": 1,
+        "episode": 2,
+        "released": "2022-10-12T00:00:00.000Z",
+        "overview": "To become a full-fledged adventurer, Fran must pass an intimidating test. But even if she passes, will other adventurers give a lowly cat-girl a chance to fit in?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7MRSyAaruyS2YBsZM5RKDqyqzR2.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:3",
+        "title": "The Grizzled Old Blacksmith",
+        "season": 1,
+        "episode": 3,
+        "released": "2022-10-19T00:00:00.000Z",
+        "overview": "New gear, fancy digs, yummy food — Fran is in heaven. The only thing that could make this better is a fun guild mission! But dangers lurk in the shadows, waiting to strike…",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rl67kzOHzbVnK20Xq9NrPjBx6yW.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:4",
+        "title": "The Terrifying Goblin Stampede",
+        "season": 1,
+        "episode": 4,
+        "released": "2022-10-26T00:00:00.000Z",
+        "overview": "Growth and responsibility go hand in hand. After her recent exploits, Fran is offered an unusual job that will her test all her hard-won new abilities.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p3Vg8u8tdR3IuI767z63UdQnIlz.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:5",
+        "title": "The Feeble First Dungeon",
+        "season": 1,
+        "episode": 5,
+        "released": "2022-11-02T00:00:00.000Z",
+        "overview": "Propelled by promises of curry, Fran rushes in with Teacher at her side… but their target, the Dungeon Master, does not wait for them alone.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dBBhVhvEE94jOYD8a7qAeerLnKd.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:6",
+        "title": "The Greater Demon Cheated",
+        "season": 1,
+        "episode": 6,
+        "released": "2022-11-09T00:00:00.000Z",
+        "overview": "Fran and Teacher face off against their toughest adversary yet, but it’s not just their lives on the line. The fate of everyone in Alessa rests on their shoulders.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/etyGwL4Hqg6mEyeygCHpiNxSDXB.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:7",
+        "title": "The Horrible Lieutenant of the Knights Brigade",
+        "season": 1,
+        "episode": 7,
+        "released": "2022-11-16T00:00:00.000Z",
+        "overview": "Monsters aren’t the only adversaries waiting to challenge Fran, but defeating slimy nobles at their own game will take a specialized approach — and a certain new skill.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2WAhzqH7zF34xHGvQCb0kH6MyCc.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:8",
+        "title": "The Villainous Blue Cat",
+        "season": 1,
+        "episode": 8,
+        "released": "2022-11-23T00:00:00.000Z",
+        "overview": "Which foe presents the tougher challenge: the mortal enemy of the Black Cats, or the fear of what that enemy represents? Fran will overcome them all in her quest for justice.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nrBQkNcMiYbQlMT2jL0o7S2Yqsf.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:9",
+        "title": "The Monstrous Rank A Adventurer",
+        "season": 1,
+        "episode": 9,
+        "released": "2022-11-30T00:00:00.000Z",
+        "overview": "Fran sets out with a party to tackle the Spider's Nest, but one party member isn't convinced she deserves her rank. A friendly duel will set the record straight.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nWNNmKWNfHjBZHOfeIjWdeYluIW.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:10",
+        "title": "The Totally Unfair Spider Traps",
+        "season": 1,
+        "episode": 10,
+        "released": "2022-12-07T00:00:00.000Z",
+        "overview": "The party ventures into the Spider’s Web dungeon… But are they the hunters or the prey?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bi8V8g2jZmGjECaHoq1yk9En4Fw.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:11",
+        "title": "The Wolf Summoned Hither",
+        "season": 1,
+        "episode": 11,
+        "released": "2022-12-14T00:00:00.000Z",
+        "overview": "When Fran and Teacher are separated, Teacher is faced with a decision that could destroy him — but desperate times call for desperate measures.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qTTNpQF1DaAz7m4gVkccdlPHI7k.jpg"
+      },
+      {
+        "id": "tmdb:134667:1:12",
+        "title": "An Excited Fran Sets Off",
+        "season": 1,
+        "episode": 12,
+        "released": "2022-12-21T00:00:00.000Z",
+        "overview": "It’s a race against time as Fran and Teacher rush to the aid of the adventuring party. In the aftermath, Amanda reflects on an unexpected connection she has to Fran.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lWyKfe5ZZeQkcqtzPeJpv3m4zCm.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:1",
+        "title": "The Floating Island",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-10-08T00:00:00.000Z",
+        "overview": "Fran and Teacher join forces with a benevolent necromancer to conquer a dungeon on a floating island.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eYxv70lw3yGqJyGwCk3QedN5puk.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:2",
+        "title": "Jean du Vix Knows His Stuff",
+        "season": 2,
+        "episode": 2,
+        "released": "2026-10-15T00:00:00.000Z",
+        "overview": "Jean's expertise proves invaluable as the dungeon's dangers and dark history reveal themselves.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kaIaxnsrOJH0Qtd9SJLsS0KSoJC.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:3",
+        "title": "The Undead Monster Was Tough as Nails",
+        "season": 2,
+        "episode": 3,
+        "released": "2026-10-22T00:00:00.000Z",
+        "overview": "The dungeon guardian proves itself a fearsome opponent.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v1aZz4Rn4CwQVAQGmoRbYOgRCUP.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:4",
+        "title": "The Hopeless Battle Against the Undead King",
+        "season": 2,
+        "episode": 4,
+        "released": "2026-10-29T00:00:00.000Z",
+        "overview": "It will take more than brute strength to defeat the Lich.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A3o0DeNUwWfQEpCwGOj5GDfVZ6n.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:5",
+        "title": "A Smiling Farewell",
+        "season": 2,
+        "episode": 5,
+        "released": "2026-11-05T00:00:00.000Z",
+        "overview": "Teacher must unleash his full potential to pull Fran back from the verge of death.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mYlvf64sGGVaNoInXLzt48chCCx.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:6",
+        "title": "The Briny Beach Experience",
+        "season": 2,
+        "episode": 6,
+        "released": "2026-11-12T00:00:00.000Z",
+        "overview": "Fran and Teacher's search for an inn is put on hold when they're caught up in a child trafficking ring.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ucyA12jTATN5ya2LlbJDp9hvDlW.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:7",
+        "title": "The Humongous Sea Monster",
+        "season": 2,
+        "episode": 7,
+        "released": "2026-11-19T00:00:00.000Z",
+        "overview": "Fran and Teacher face the biggest catch of their lives when their ship is attacked by a sea monster.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zfpHLNDFQyQFbqH122LUYFBVfTN.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:8",
+        "title": "The Island Kingdom's Got Problems",
+        "season": 2,
+        "episode": 8,
+        "released": "2026-11-26T00:00:00.000Z",
+        "overview": "A ruthless tyrant has seized the throne of Seedrun, and Fran finds herself caught in the political turmoil.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aRnnjN9DecVGdSwBMYqLKOSHyrU.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:9",
+        "title": "A Rescue Mission Gone Awry",
+        "season": 2,
+        "episode": 9,
+        "released": "2026-12-03T00:00:00.000Z",
+        "overview": "A rescue mission quickly gets out of hand.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iPbJaUjhaquPKBjuxYa0CR5RiOd.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:10",
+        "title": "The Princess Inspires Her People",
+        "season": 2,
+        "episode": 10,
+        "released": "2026-12-10T00:00:00.000Z",
+        "overview": "Princess Sellimea rallies her people against King Suarez.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lzUTHh513tT4BYpSdFXvW94m7eR.jpg"
+      },
+      {
+        "id": "tmdb:134667:2:11",
+        "title": "Teacher Gets Outsworded",
+        "season": 2,
+        "episode": 11,
+        "released": "2026-12-17T00:00:00.000Z",
+        "overview": "They've finally breached the palace. Now, the final battles await."
+      },
+      {
+        "id": "tmdb:134667:2:12",
+        "title": "The Last Supper of Curry",
+        "season": 2,
+        "episode": 12,
+        "released": "2026-12-24T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

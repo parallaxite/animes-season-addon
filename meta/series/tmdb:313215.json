@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "id": "tmdb:313215",
+    "type": "series",
+    "name": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+    "poster": "https://image.tmdb.org/t/p/w780/8J2w0AY2lwJ4hud5R3RItWcqdmJ.jpg",
+    "background": "https://wsrv.nl/?url=https%3A%2F%2Fs4.anilist.co%2Ffile%2Fanilistcdn%2Fmedia%2Fanime%2Fcover%2Flarge%2Fbx207251-1opGPW7xVHQ8.jpg&w=1920&h=1080&fit=contain&bg=0b0d14",
+    "logo": "https://images.metahub.space/logo/large/tt52456239/img",
+    "description": "In this brand-new spinoff, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we say—demonic mafiosos!",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Ayumu Murase",
+      "Mitsuki Saiga",
+      "Daisuke Ono",
+      "Ryohei Kimura",
+      "Ayaka Asai",
+      "Saori Hayami"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:313215:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "released": "2027-01-11T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "released": "2027-01-18T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "released": "2027-01-25T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "released": "2027-02-01T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "released": "2027-02-08T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "released": "2027-02-15T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "released": "2027-02-22T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:9",
+        "title": "Episode 9",
+        "season": 1,
+        "episode": 9,
+        "released": "2027-03-01T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:10",
+        "title": "Episode 10",
+        "season": 1,
+        "episode": 10,
+        "released": "2027-03-08T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "released": "2027-03-15T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:313215:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2027-03-22T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

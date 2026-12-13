@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tmdb:314118",
+    "imdb_id": "tt43691466",
+    "type": "series",
+    "name": "Ms. Isshiki Wants to Know About Love",
+    "poster": "https://image.tmdb.org/t/p/w780/w6OCx3CBgHVHXiVfM5VV9pCeuEa.jpg",
+    "background": "https://image.tmdb.org/t/p/original/5PQEUR5psYSVXzjV0dS2540qW1A.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43691466/img",
+    "description": "Inspector Rinna, who is respected by everyone as a hard-working and serious policewoman, seems to be having trouble with her work lately. The reason for this is because she loses focus. It only happens when Meishi, the detective she works with, is around... So, she makes a choice...?",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Riko Akechi",
+      "Shuichiro Umeda",
+      "Haruki Ishiya",
+      "Takuma Nagatsuka",
+      "Yuu Wakui",
+      "Hiiro Ishibashi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:314118:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:314118:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-01T00:00:00.000Z",
+        "overview": "The straitlaced and serious police inspector Isshiki has earned the respect of everyone around her, but lately, she hasn’t quite been herself at work. Whenever her coworker Rokutanda is around, she gets flustered and slips up! Having no experience with such complicated feelings, Isshiki decides to enter a pseudo-relationship with Rokutanda and figure out what this love thing is all about! (Source: Yen Press)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

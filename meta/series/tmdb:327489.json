@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "id": "tmdb:327489",
+    "imdb_id": "tt43646017",
+    "type": "series",
+    "name": "MURCIÉLAGO",
+    "poster": "https://image.tmdb.org/t/p/w780/75MaaLYjniMaZNqljnSDTtf7yx9.jpg",
+    "background": "https://image.tmdb.org/t/p/original/j8lIgBDmszJqqpBeHPh4zzFuTOD.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43646017/img",
+    "description": "Kuroko Koumori, a former death-row inmate is chosen through extraordinary legal measures to serve as a state-sanctioned executioner. By her side is her watchdog and partner, Hinako Tozakura, whose extraordinary driving skills are second to none. As one heinous crime after another lands on their doorstep, the strongest duo takes on the darkness lurking within society.",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Hitomi Ueda",
+      "Minori Suzuki",
+      "Sumire Uesaka",
+      "Nichika Omori",
+      "You Taichi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:327489:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

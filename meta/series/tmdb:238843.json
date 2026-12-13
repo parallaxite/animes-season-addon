@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "id": "tmdb:238843",
+    "imdb_id": "tt28329410",
+    "type": "series",
+    "name": "The Fable",
+    "poster": "https://image.tmdb.org/t/p/w780/qvRIgZQBi9rfxhYe8es3CKWTUSJ.jpg",
+    "background": "https://image.tmdb.org/t/p/original/hbPUaAY6YQOmqMdwd5qm6JavqGk.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt28329410/img",
+    "description": "A legendary hitman trained to become the world's best assassin is asked to lay low for a year by the head of his crime family.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Crime"
+    ],
+    "releaseInfo": "2024",
+    "imdbRating": "7.7",
+    "cast": [],
+    "videos": [
+      {
+        "id": "tmdb:238843:1:1",
+        "title": "Moving",
+        "season": 1,
+        "episode": 1,
+        "released": "2024-04-07T00:00:00.000Z",
+        "overview": "The invincible hitman, Fable, is ordered by the boss to live an ordinary life in Osaka for a year.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tNuBRyaSD9tEcgfMLgTOKPpjxk4.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:2",
+        "title": "A Wonderful Night",
+        "season": 1,
+        "episode": 2,
+        "released": "2024-04-14T00:00:00.000Z",
+        "overview": "Akira and Yoko start their new life in Osaka, but trouble always seems to find them.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xhRu0kQdw54vs3ArkK3tggUiLW.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:3",
+        "title": "Tag",
+        "season": 1,
+        "episode": 3,
+        "released": "2024-04-21T00:00:00.000Z",
+        "overview": "Akira runs the risk of disobeying orders while minding his own business.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f0ohJWA5CfTJRXXHDt9TeMwMvra.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:4",
+        "title": "Chatting About Life",
+        "season": 1,
+        "episode": 4,
+        "released": "2024-04-28T00:00:00.000Z",
+        "overview": "Sparks fly between Akira, who wants to live in peace, and Ebihara, who wants the hitman out.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tsnA8ob6nohJmV191xOHDSsdpAD.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:5",
+        "title": "You Listening to Me?!",
+        "season": 1,
+        "episode": 5,
+        "released": "2024-05-05T00:00:00.000Z",
+        "overview": "In his quest to live an ordinary life, Akira begins the seemingly impossible task of finding a job.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3I2ujzVhQIrTKlI2zKJ5czNcn11.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:6",
+        "title": "Prison Release Jamboree",
+        "season": 1,
+        "episode": 6,
+        "released": "2024-05-12T00:00:00.000Z",
+        "overview": "Kojima becomes increasingly resentful at changes to the Maguro Group while he was in prison.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uZilbjIa8DOgpEt7H7C9mnLPEay.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:7",
+        "title": "Realist",
+        "season": 1,
+        "episode": 7,
+        "released": "2024-05-19T00:00:00.000Z",
+        "overview": "With growing frustration, Kojima takes advantage of Ebihara's absence to make his move.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h3EQb7vh3Xed0TvA6EXHSgnb33.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:8",
+        "title": "Because I'm...You know!",
+        "season": 1,
+        "episode": 8,
+        "released": "2024-05-26T00:00:00.000Z",
+        "overview": "Yoko sets her sights on a playboy womanizer who shows up at the bar where she hangs out.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1Gzq7T0izTZBgL7NFXAmrtjq4Aq.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:9",
+        "title": "You Mean a Hitman...?",
+        "season": 1,
+        "episode": 9,
+        "released": "2024-06-02T00:00:00.000Z",
+        "overview": "As Kojima's rampage escalates, Ebihara tries to get Akira to keep an eye on him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2CwUioSyXHTHX8TpriGlDcISrVu.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:10",
+        "title": "The Phantom of the Balcony",
+        "season": 1,
+        "episode": 10,
+        "released": "2024-06-09T00:00:00.000Z",
+        "overview": "When Akira finds out that Misaki is in trouble, he goes into action to get her out of it.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6eclMWQvcnuOaPn9WBFda1yAUbi.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:11",
+        "title": "The Fated Day",
+        "season": 1,
+        "episode": 11,
+        "released": "2024-06-16T00:00:00.000Z",
+        "overview": "Akira, Yoko, Kojima, and Sunagawa all prepare for what will be an explosive encounter.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2e9wJxv5lP8TEPxMysZuUcBBKnM.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:12",
+        "title": "There's Always Someone Better",
+        "season": 1,
+        "episode": 12,
+        "released": "2024-06-23T00:00:00.000Z",
+        "overview": "Hindered by his order not to kill, Akira still puts his rescue plan into motion.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3ZDK9L0Vl0vsQUfAZynbCmfk3DY.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:13",
+        "title": "Aniki...Aniki...",
+        "season": 1,
+        "episode": 13,
+        "released": "2024-06-30T00:00:00.000Z",
+        "overview": "Akira returns with Kojima, but now Ebihara faces a hard decision to keep the peace of the Group.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5OyveZcWpBJisRWiyAH1JaNDI1B.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:14",
+        "title": "I Love You, Nii-san!",
+        "season": 1,
+        "episode": 14,
+        "released": "2024-07-07T00:00:00.000Z",
+        "overview": "Akira lets Kuroshio, who knows the truth about Fable, tag along for a two-night survival adventure.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a0pmPt4GkeNhy9jhtc040WFEkgI.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:15",
+        "title": "Survival Traning?",
+        "season": 1,
+        "episode": 15,
+        "released": "2024-07-14T00:00:00.000Z",
+        "overview": "Akira and Kuroshio's survival adventure in the mountains drives Kuroshio to the edge of sanity.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7uQwDpFRBoN089iTMZIWess5yFQ.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:16",
+        "title": "Mountaineer Man",
+        "season": 1,
+        "episode": 16,
+        "released": "2024-07-21T00:00:00.000Z",
+        "overview": "One battleground, the woods, the other, a bar. Both will echo with sounds of fierce combat tonight.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r8xCJlpLXsAKS70lXfOVu6gC7j5.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:17",
+        "title": "Rei Utsubo",
+        "season": 1,
+        "episode": 17,
+        "released": "2024-07-28T00:00:00.000Z",
+        "overview": "From a Taihei detective agency, a dark force is at work, disturbing Akira's peaceful life.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rafEVzkzaZcEdAJ4HxvE4P17dVf.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:18",
+        "title": "Cheerio",
+        "season": 1,
+        "episode": 18,
+        "released": "2024-08-04T00:00:00.000Z",
+        "overview": "Utsubo and his associates approach Misaki as they proceed with their nefarious plans.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/efBrwEuGbL6QRyJC2R6JXy33whz.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:19",
+        "title": "Lies and Falsehoods",
+        "season": 1,
+        "episode": 19,
+        "released": "2024-08-18T00:00:00.000Z",
+        "overview": "Akira finds out a surprising fact during a delivery, and Utsubo and his crew make their next move.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oJwcNer98E1tAkqV8Rkd6MG2Via.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:20",
+        "title": "24 Hours",
+        "season": 1,
+        "episode": 20,
+        "released": "2024-08-25T00:00:00.000Z",
+        "overview": "Utsubo exposes Kainuma's stalking, causing Kainuma to turn his ire on Misaki.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pLVGt4e2qcW9bWr2gbmoE4zV9JZ.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:21",
+        "title": "The ABCs of Villainy",
+        "season": 1,
+        "episode": 21,
+        "released": "2024-08-25T00:00:00.000Z",
+        "overview": "After discovering who Fable is, Utsubo begins working out a plan to kill Akira.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eOGCW1wqv8RLCGNRxJUQgWa9wch.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:22",
+        "title": "Doorstep Man",
+        "season": 1,
+        "episode": 22,
+        "released": "2024-09-08T00:00:00.000Z",
+        "overview": "Utsubo and Suzuki put into motion their carefully laid plans to kill Fable, their foe.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jV29WxkAAWOzWjO16iM8kVmlX5x.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:23",
+        "title": "Horn",
+        "season": 1,
+        "episode": 23,
+        "released": "2024-09-15T00:00:00.000Z",
+        "overview": "Akira proves harder than expected to kill, and Utsubo runs into trouble preparing the next trap.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ol6UNfuykNRocWpg8ss44Te57I8.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:24",
+        "title": "Starry Sky Lullaby",
+        "season": 1,
+        "episode": 24,
+        "released": "2024-09-22T00:00:00.000Z",
+        "overview": "Suzuki and Akira work desperately to save Hinako, and Utsubo puts his final plan into action.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nzAQ8dYVQ8tLW61ERwrkw8Jtyjd.jpg"
+      },
+      {
+        "id": "tmdb:238843:1:25",
+        "title": "Imagination Man",
+        "season": 1,
+        "episode": 25,
+        "released": "2024-09-29T00:00:00.000Z",
+        "overview": "Isaki arranges for a getaway car but runs into a snag. Otherwise, life goes on for everyone else.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jPAOqIibVwFRoS7CYErx2dIEzjq.jpg"
+      },
+      {
+        "id": "tmdb:238843:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

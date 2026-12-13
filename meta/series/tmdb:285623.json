@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "id": "tmdb:285623",
+    "imdb_id": "tt45120312",
+    "type": "series",
+    "name": "Giant Ojosama",
+    "poster": "https://image.tmdb.org/t/p/w780/vz62XxCwIzB0ZeB1QTuXIMkYQHu.jpg",
+    "background": "https://image.tmdb.org/t/p/original/67QWeI4dlWOtSB2tYlOaphKzUGS.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt45120312/img",
+    "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world's largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc!",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Yu Serizawa",
+      "Junya Enoki",
+      "Risa Imayanagi",
+      "Rina Kawaguchi",
+      "Ryotaro Okiayu",
+      "Miyuri Shimabukuro"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:285623:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-12T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

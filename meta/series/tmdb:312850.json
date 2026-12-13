@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "id": "tmdb:312850",
+    "imdb_id": "tt41296544",
+    "type": "series",
+    "name": "Nia Liston: The Merciless Maiden",
+    "poster": "https://image.tmdb.org/t/p/w780/2xZIY3rxJJzoNLvBvOsAQgMkCBT.jpg",
+    "background": "https://image.tmdb.org/t/p/original/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41296544/img",
+    "description": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake.",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.6",
+    "cast": [
+      "Honoka Inoue",
+      "Fuka Izumi",
+      "Rina Honnizumi",
+      "Rina Hidaka",
+      "Taku Yashiro",
+      "Yoko Hikasa",
+      "Satoshi Hino"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:312850:1:1",
+        "title": "Rising From the Darkness",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-10-06T00:00:00.000Z",
+        "overview": "While recovering, the warrior now living as Nia Liston discovers an unexpected fascination with Magivision technology.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pWse9KkdOdFlFEoQQAi2PW6hvMR.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:2",
+        "title": "A Job in the Royal Capital",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-10-13T00:00:00.000Z",
+        "overview": "A demanding actress doesn't think much of Nia, unaware of how terrifyingly capable she really is.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1RIFwnDZ4w6DXJfYroTE1GlpO05.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:3",
+        "title": "After the Curtain Falls",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-10-20T00:00:00.000Z",
+        "overview": "Nia is leaving but not before making good on a promise.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nBuR9zJofrQ9qUZpjPntsL1zKiI.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:4",
+        "title": "The Girls Meet",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-10-27T00:00:00.000Z",
+        "overview": "Nia's first day at Altoire Academy is marked by a new friend and a new rival.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wIXZCDy5ows6IGIUaINnENoRj4h.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:5",
+        "title": "Project Magivision Kickoff Meeting",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-11-03T00:00:00.000Z",
+        "overview": "Nia's first day at Altoire Academy is marked by a new friend and a new rival.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7GrOPHa0MIeRKllIxmlYoI9LdMT.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:6",
+        "title": "The Academy Martial Arts Tournament Is On!",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-11-10T00:00:00.000Z",
+        "overview": "As the academy prepares for a martial arts tournament, Nia learns about a far more dangerous arena.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uJxdJxpphiAqXbrE4dAWiXXr171.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:7",
+        "title": "Infiltrating the Umbral Arena",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-11-17T00:00:00.000Z",
+        "overview": "The Umbral Arena is everything Nia had hoped for. But there's one thing she didn't expect: she recognizes one of the fighters.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ebfiDpZ2JeNCZsyLYeksaa7gwQn.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:8",
+        "title": "The Sword Demon's Blade",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-11-24T00:00:00.000Z",
+        "overview": "Nia intervenes after witnessing an injury.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cNUfxmhKyCZKYoemjD5zSdL6Bs0.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:9",
+        "title": "The Restless Summer Break",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-12-01T00:00:00.000Z",
+        "overview": "Nia meets Reliared's family.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oMbedStpIJGnx2Qh1y1ITWjrENQ.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:10",
+        "title": "Racing Her Highness and the Dog",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-12-08T00:00:00.000Z",
+        "overview": "Nia's vacation takes an unexpected turn.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/505IqROx5hWgfUPKuFhYgQ8Ywrk.jpg"
+      },
+      {
+        "id": "tmdb:312850:1:11",
+        "title": "Dungeon Crawling in Swimsuits",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-12-15T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-12-22T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "released": "2026-12-29T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14,
+        "released": "2027-01-05T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15,
+        "released": "2027-01-12T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16,
+        "released": "2027-01-19T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:17",
+        "title": "Episode 17",
+        "season": 1,
+        "episode": 17,
+        "released": "2027-01-26T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:18",
+        "title": "Episode 18",
+        "season": 1,
+        "episode": 18,
+        "released": "2027-02-02T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:19",
+        "title": "Episode 19",
+        "season": 1,
+        "episode": 19,
+        "released": "2027-02-09T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:20",
+        "title": "Episode 20",
+        "season": 1,
+        "episode": 20,
+        "released": "2027-02-16T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:21",
+        "title": "Episode 21",
+        "season": 1,
+        "episode": 21,
+        "released": "2027-02-23T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:22",
+        "title": "Episode 22",
+        "season": 1,
+        "episode": 22,
+        "released": "2027-03-02T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:23",
+        "title": "Episode 23",
+        "season": 1,
+        "episode": 23,
+        "released": "2027-03-09T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:24",
+        "title": "Episode 24",
+        "season": 1,
+        "episode": 24,
+        "released": "2027-03-16T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:312850:1:25",
+        "title": "Episode 25",
+        "season": 1,
+        "episode": 25,
+        "released": "2027-03-23T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

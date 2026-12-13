@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "id": "tmdb:297438",
+    "imdb_id": "tt38797595",
+    "type": "series",
+    "name": "Akane-Banashi",
+    "poster": "https://image.tmdb.org/t/p/w780/wqpVouqT0vX8CQ0hO3DUdDQbZcP.jpg",
+    "background": "https://image.tmdb.org/t/p/original/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt38797595/img",
+    "description": "As a child, Akane witnesses a shocking event during her father's career-defining show. Now in high school, she vows to reach the art's highest rank.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.7",
+    "cast": [
+      "Anna Nagase"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:297438:1:1",
+        "title": "That Day",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-04-04T00:00:00.000Z",
+        "overview": "Young girl Akane Osaki falls in love with rakugo comic storytelling through watching her father perform. One day, a shocking event derails his career.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/az9OGEsGIFsOsS1BZsBSjLaDRCA.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:2",
+        "title": "First Performance",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-04-11T00:00:00.000Z",
+        "overview": "Hearing that Master Shiguma is secretly meeting with a young girl, Futatsume Guriko investigates and finds him teaching Akane at a karaoke parlor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1cudT8U5RlxqqWlYCiLZ1KIlK3m.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:3",
+        "title": "Senior Apprentices",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-04-19T00:00:00.000Z",
+        "overview": "Akane joins Shiguma's school as an apprentice. The earnest Kyoji Arakawa is tasked with guiding her, but she finds herself stuck doing menial chores.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zi2DGdnppl9y8KrIYwzMz55k5Sx.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:4",
+        "title": "Beyond Joy",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-04-25T00:00:00.000Z",
+        "overview": "Akane performs at a nursing home, displaying all she has learned. Kyoji goes next, determined to show her his skill as her elder fellow apprentice.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xPpXcpFP6s4frTb1tuVFb0Czbjx.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:5",
+        "title": "Her Path Forward",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-05-02T00:00:00.000Z",
+        "overview": "Akane gets career counseling from her teacher Iwashimizu, known as the Ice Lady, who refuses to acknowledge Akane's dream of becoming a Rakugoka.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qVM8paY6WAbXm0nKMU6DgMUbS62.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:6",
+        "title": "Terakoya",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-05-09T00:00:00.000Z",
+        "overview": "After learning that Issho will judge the annual student Rakugo championship, Akane gains Shiguma's permission to compete — but on one condition.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vSS7aReHD2rwCTsPvObWFKEwBfU.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:7",
+        "title": "Karaku Cup",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-05-16T00:00:00.000Z",
+        "overview": "At the Karaku Cup preliminaries, all eyes are on defending champion Karashi and rising voice actor Hikaru Koragi, but Kaisei picks Akane to win.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ptj5wafvvaN86NgdvIRHXyqJKuq.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:8",
+        "title": "What They Want",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-05-23T00:00:00.000Z",
+        "overview": "As the Karaku Cup finals begin, Karashi wins over the crowd with his bold adapted Rakugo, but head judge Issho's verdict remains to be seen.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pZ67GmJA5XCsTaTV69DivIfrL4J.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:9",
+        "title": "Performer",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-05-30T00:00:00.000Z",
+        "overview": "At the Karaku Cup finals, Hikaru Koragi performs a sentimental story to prove she is more than just a pretty face. Next, Akane takes the stage.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ggQys7FFzWMmbhKrF6cBJzuEwhK.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:10",
+        "title": "Jugemu",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-06-06T00:00:00.000Z",
+        "overview": "Akane's performance of \"Jugemu\" takes a subdued approach, providing a pleasant respite for the spectators caught up in the excitement of the contest.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8NElyZ2geFEW8jKFPtSbsBiiTsx.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:11",
+        "title": "Answer",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-06-13T00:00:00.000Z",
+        "overview": "Following Akane's bold question, the shrewd Issho makes the reporters leave the room, then reveals the truth about the expulsion incident.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i1ipcfGHm5ynVn8d60yECsc4yBJ.jpg"
+      },
+      {
+        "id": "tmdb:297438:1:12",
+        "title": "Graduation",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-06-20T00:00:00.000Z",
+        "overview": "Akane's Karaku Cup win draws attention at school. As graduation nears, her friends chase their own dreams, and Shiguma ponders a stage name for her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3EiDV8kd3yqIAQbpdipPjJRCdEt.jpg"
+      },
+      {
+        "id": "tmdb:297438:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

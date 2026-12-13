@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tmdb:335790",
+    "imdb_id": "tt43650323",
+    "type": "series",
+    "name": "I'm Dating a Dark Summoner",
+    "poster": "https://image.tmdb.org/t/p/w780/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
+    "background": "https://image.tmdb.org/t/p/original/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43650323/img",
+    "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.4",
+    "cast": [
+      "Rei Takano",
+      "Yuuki Nishiyama",
+      "Senmai Houdentei",
+      "Akane Nishimura",
+      "Maya Yashika"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:335790:1:1",
+        "title": "The Dark Summoner and the Stubborn Priest",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-10-05T00:00:00.000Z",
+        "overview": "Amora and Roni have no business hooking up. They do anyway.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4Z3YWd2veKotBa0ee1hklNK2kd8.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:2",
+        "title": "The Dark Summoner Is Trapped in a Room",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-10-12T00:00:00.000Z",
+        "overview": "Amona and Roni are trapped in a room. The Imp adds a bed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/thMCYK1R68JfYAxbqIxcO76oquB.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:3",
+        "title": "The Dark Summoner and the Phantom S*men Thief",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-10-19T00:00:00.000Z",
+        "overview": "A Phantom Thief intends to steal the treasure from Roni's little Roni!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8P7LyCnGbX2RY8Jb2YPkL5duYEX.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:4",
+        "title": "The Dark Summoner and the Orc Nest",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-10-26T00:00:00.000Z",
+        "overview": "Roni rises to the occasion when Amona is captured by orcs.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3yOgvLWKyQ96xSc1XSq6nm9CWzy.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:5",
+        "title": "The Dark Summoner and the Elf's Past",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-11-02T00:00:00.000Z",
+        "overview": "Adventuring and relationships don't mix, at least in Eury's experience. Unfortunately for her, keeping Roni and Amona in line falls to her by default.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xxj2fhNoStmpHRVa1c1dG1H7ntD.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:6",
+        "title": "The Dark Summoner and the Mysterious Revenge-Seeker",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-11-09T00:00:00.000Z",
+        "overview": "The party gets more than they bargained for.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3oPHklB04rHgv6S62KxrrKp9ciO.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:7",
+        "title": "The Dark Summoner and the Resident Best Girl",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-11-16T00:00:00.000Z",
+        "overview": "Amona's lack of purity is controversial among goblins.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7FnJ79x5I85YOCnL5V9XivjQoWY.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:8",
+        "title": "The Dark Summoner and the Church's Inquisitor",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-11-23T00:00:00.000Z",
+        "overview": "Roni's being made an official priest! But if his relationship with Amona ever got out...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4ZX2itqywOXCcv4SYAOdTIZbueM.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:9",
+        "title": "The Dark Summoner and the Holy Restraint",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-11-30T00:00:00.000Z",
+        "overview": "Roni has a big problem.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eN6g7vID5hctb5FUMs3v1RT5QJf.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:10",
+        "title": "The Dark Summoner and Hartencia's Home",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-12-07T00:00:00.000Z",
+        "overview": "Nothing is as it seems at Haru's home. The mysterious merchant has taken an interest in her mother. Rescuing her may be more difficult than expected.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eSs8d9YZfYXQZr5WmjatbvKFjSj.jpg"
+      },
+      {
+        "id": "tmdb:335790:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-12-14T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:335790:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-12-21T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

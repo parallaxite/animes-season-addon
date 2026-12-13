@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "id": "tmdb:298754",
+    "imdb_id": "tt37968925",
+    "type": "series",
+    "name": "Sekiro: No Defeat",
+    "poster": "https://image.tmdb.org/t/p/w780/ori7EdFzdlzLElbixQ9mN77MfDf.jpg",
+    "background": "https://image.tmdb.org/t/p/original/8EsuXrwNEu49sfl8WoAQSVNsNq0.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt37968925/img",
+    "description": "The time is Sengoku. Japan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro. This is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Animation"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Daisuke Namikawa",
+      "Miyuki Satou",
+      "Kenjiro Tsuda",
+      "Shizuka Itoh",
+      "Akimitsu Takase",
+      "Takaya Hashi",
+      "Tetsuo Kanao",
+      "Jin Urayama"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:298754:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:298754:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2
+      },
+      {
+        "id": "tmdb:298754:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3
+      },
+      {
+        "id": "tmdb:298754:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4
+      },
+      {
+        "id": "tmdb:298754:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5
+      },
+      {
+        "id": "tmdb:298754:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6
+      },
+      {
+        "id": "tmdb:298754:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7
+      },
+      {
+        "id": "tmdb:298754:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8
+      },
+      {
+        "id": "tmdb:298754:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-01T00:00:00.000Z",
+        "overview": "The time is Sengoku. Japan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro. This is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge. (Source: Crunchyroll)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

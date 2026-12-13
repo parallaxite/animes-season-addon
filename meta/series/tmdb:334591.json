@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "id": "tmdb:334591",
+    "type": "series",
+    "name": "SSS-Class Revival Hunter",
+    "poster": "https://image.tmdb.org/t/p/w780/sUiKKFyWy6gnOP4QfVIIunCUkWR.jpg",
+    "background": "https://i.ytimg.com/vi/AcUK2UCwxrk/maxresdefault.jpg",
+    "description": "A mysterious tower crawling with monsters has suddenly appeared, drawing Hunters willing to risk their lives for glory and riches. Kim Gongja, a weak F-rank Hunter, spends his days envying the Flame Emperor who reigns as the top Hunter. But his chance at greatness finally arrives when he joins forces with the Sword Emperor and gains a rare S-rank skill, with one catch: he must die to activate it.",
+    "genres": [
+      "Action & Adventure",
+      "Animation"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Takeo Otsuka",
+      "Satoshi Hino",
+      "Toshiki Masuda",
+      "Megumi Han",
+      "Sayaka Kinoshita",
+      "Risa Shimizu",
+      "Makoto Furukawa",
+      "Natsumi Fujiwara"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:334591:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-06T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tmdb:317269",
+    "type": "series",
+    "name": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+    "poster": "https://image.tmdb.org/t/p/w780/wLY3nImZ9518mI201hYiBTxIsrj.jpg",
+    "background": "https://image.tmdb.org/t/p/original/pmTU4k1DwrZjcRoPvSO489C5nCC.jpg",
+    "description": "Wim Strauss isn't a flashy fighter—he's a granting caster, a support mage who boosts his allies' strength in battle. When his quiet power starts to overshadow the wrong person, the team's prideful leader has him unceremoniously kicked out. Enter his slightly clingy childhood friend Heidemarie, a renowned A-rank guild counted among the strongest in the land. She offers Wim a chance to join her team—a fresh start among allies who actually value his skills. His magic may not dazzle, but with the right party behind him, he just might prove that the back line was never where he truly belonged.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Reiji Kawashima",
+      "Hana Hishikawa"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:317269:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-04T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

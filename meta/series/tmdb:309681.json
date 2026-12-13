@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "id": "tmdb:309681",
+    "imdb_id": "tt43636746",
+    "type": "series",
+    "name": "Historie",
+    "poster": "https://image.tmdb.org/t/p/w780/lK8EwWlaMLQWH1o8fUvyvX27uZf.jpg",
+    "background": "https://image.tmdb.org/t/p/original/wiqUaRlc41P4cAU9p8gFLssBpK5.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43636746/img",
+    "description": "A historical epic set in ancient times, Historie tells the story of Eumenes, a young man with quick wits and a vast destiny to fulfill. In time, he'll become a famed army commander and personal secretary to Alexander the Great—but the road to this glory is fraught with danger…",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Nobunaga Shimazaki",
+      "Ryota Suzuki",
+      "Kazuya Ichijo",
+      "Yuhko Kaida",
+      "Wataru Takagi",
+      "Satoshi Tsuruoka",
+      "Anri Katsu",
+      "Tsuguo Mogami"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:309681:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:309681:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

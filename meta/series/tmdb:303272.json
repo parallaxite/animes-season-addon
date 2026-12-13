@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "id": "tmdb:303272",
+    "imdb_id": "tt32813343",
+    "type": "series",
+    "name": "Magic Knight Rayearth",
+    "poster": "https://image.tmdb.org/t/p/w780/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
+    "background": "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt32813343/img",
+    "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.0",
+    "cast": [
+      "Ayane Sakura",
+      "Rumi Okubo",
+      "Rie Takahashi",
+      "Saori Hayami",
+      "Yuki Ono",
+      "Mika Kikuchi",
+      "Yuki Kaji",
+      "Emiri Kato"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:303272:1:1",
+        "title": "From Another World",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-10-07T00:00:00.000Z",
+        "overview": "Three girls meet on a school trip and find themselves transported to a world of monsters and magic.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/KJgzniF7wPLDRecKMBrKhKjtuk.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:2",
+        "title": "The Legend Begins",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-10-14T00:00:00.000Z",
+        "overview": "The girls flee a sorceress determined to eliminate them before they gain the strength to fight back.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sf7P9AZyLC4ehgK1Ctb2iFCpRhl.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:3",
+        "title": "All in the Same Boat",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-10-21T00:00:00.000Z",
+        "overview": "Joined by a strange creature, the girls set out in search of ore to forge weapons for themselves.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hcQKlIxHOql86Lm9ZLEDvrweAqt.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:4",
+        "title": "Our Battle",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-10-28T00:00:00.000Z",
+        "overview": "A swordsman rescues the girls from a monster. He claims to share their goal, but can he be trusted?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2E24OLuDDsF7aFmSwyfrPxOJrQW.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:5",
+        "title": "One-of-a-Kind Weapons",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-11-04T00:00:00.000Z",
+        "overview": "The girls finally reach the legendary spring, but another trial awaits them before they can claim its ore.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oAOVciwbO71PCbOrAN4cjUhkQsm.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:6",
+        "title": "The Rune Gods",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-11-11T00:00:00.000Z",
+        "overview": "Armed with new weapons, the girls set out again on the road to becoming true Magic Knights.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zfb9FsND6WtqTGAF4QdzAlw1Ul0.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:7",
+        "title": "Something More Precious than Cefiro",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-11-18T00:00:00.000Z",
+        "overview": "The search for the second Rune God's shrine takes the girls to a mountain in the sky.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oGLY1K1DXfjAp0qQvwS024eqZpJ.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:8",
+        "title": "True Magic Knights",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-11-25T00:00:00.000Z",
+        "overview": "Zagato sends Cefiro's mightiest swordsman to kill the girls on their way to the final shrine.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9ZW85NMil0nDzdaSRaFu6sy83hl.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:9",
+        "title": "A Dream That Will Never Come True",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-12-02T00:00:00.000Z",
+        "overview": "Armed with the Rune Gods' power, the Magic Knights set out to challenge Zagato and rescue the princess.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ks3nk4qH7wpw3gvhDdCkBMgBNR.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:10",
+        "title": "A Wish You Can Never Let Go",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-12-09T00:00:00.000Z",
+        "overview": "After a fierce battle, the Magic Knights finally meet the princess who called them to Cefiro.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iHhx1QTqZkmVEhHd1q2cmjgHAVi.jpg"
+      },
+      {
+        "id": "tmdb:303272:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "released": "2027-01-06T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2027-01-13T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "released": "2027-01-20T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14,
+        "released": "2027-01-27T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15,
+        "released": "2027-02-03T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16,
+        "released": "2027-02-10T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:17",
+        "title": "Episode 17",
+        "season": 1,
+        "episode": 17,
+        "released": "2027-02-17T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:18",
+        "title": "Episode 18",
+        "season": 1,
+        "episode": 18,
+        "released": "2027-02-24T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:19",
+        "title": "Episode 19",
+        "season": 1,
+        "episode": 19,
+        "released": "2027-03-03T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:20",
+        "title": "Episode 20",
+        "season": 1,
+        "episode": 20,
+        "released": "2027-03-10T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:21",
+        "title": "Episode 21",
+        "season": 1,
+        "episode": 21,
+        "released": "2027-03-17T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:22",
+        "title": "Episode 22",
+        "season": 1,
+        "episode": 22,
+        "released": "2027-03-24T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:23",
+        "title": "Episode 23",
+        "season": 1,
+        "episode": 23,
+        "released": "2027-03-31T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:303272:1:24",
+        "title": "Episode 24",
+        "season": 1,
+        "episode": 24,
+        "released": "2027-04-07T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

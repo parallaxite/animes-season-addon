@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tmdb:306231",
+    "imdb_id": "tt48278179",
+    "type": "series",
+    "name": "Now That We Draw",
+    "poster": "https://image.tmdb.org/t/p/w780/xZilnGgV97ZS7GcpOJQBX4eNAnG.jpg",
+    "background": "https://image.tmdb.org/t/p/original/hAgidium504U0LGfrZ21AN1fB4M.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48278179/img",
+    "description": "Dweeby high schooler Yūki Uehara has created the perfect romantic comedy heroine—she's bashful, airheaded, and completely chaste. When an editor at Uehara's dream publisher coldly dismisses his manga story as trite and lacking realism, it sends Uehara into a spiral of despair that pushes him into the path of his bubbly, gorgeous classmate, Niina Miyamoto—an aspiring manga artist herself! Having gotten similar feedback on her own manga, Miyamoto proposes she and Uehara engage in a fake relationship, since neither of them have any romantic experience. But Miyamoto is far from the perfect heroine Uehara's concocted, and he certainly isn't the cocky hero from her story either. Can their wacky relationship turn their manga dreams into reality, or will it lead to even more comic disasters?",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Sayumi Suzushiro",
+      "Ayumu Murase",
+      "Hina Youmiya",
+      "Kohsuke Toriumi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:306231:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

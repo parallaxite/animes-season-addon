@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tmdb:310112",
+    "type": "series",
+    "name": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+    "poster": "https://image.tmdb.org/t/p/w780/9Rt4RdY7dIr5i7MFlHRomJNRwoH.jpg",
+    "background": "https://image.tmdb.org/t/p/original/brgC3rLWq3yzlKeXWZ7aAJzuZgo.jpg",
+    "description": "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Hiroki Yasumoto",
+      "Yuka Iguchi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:310112:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-08T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

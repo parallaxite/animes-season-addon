@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "id": "tmdb:136342",
+    "imdb_id": "tt28306749",
+    "type": "series",
+    "name": "Disney Twisted-Wonderland: The Animation",
+    "poster": "https://image.tmdb.org/t/p/w780/4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg",
+    "background": "https://image.tmdb.org/t/p/original/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt28306749/img",
+    "description": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2025",
+    "imdbRating": "8.2",
+    "cast": [
+      "Yohei Azakami",
+      "Natsuki Hanae",
+      "Seiichiro Yamashita",
+      "Chiaki Kobayashi",
+      "Ryota Suzuki",
+      "Tatsuyuki Kobayashi",
+      "Mitsuru Miyamoto",
+      "Noriaki Sugiyama"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:136342:1:1",
+        "title": "Stranger Waking",
+        "season": 1,
+        "episode": 1,
+        "released": "2025-10-29T00:00:00.000Z",
+        "overview": "Suddenly whisked to the magical world of Twisted-Wonderland, high schooler Yu wonders why he was even summoned. He has no magical abilities and is not even from this world. All he wants is to go back home, but he comes face-to-face with a fire-breathing monster instead.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uhOLXyZq5vEc1tpZIxs5hxMswp3.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:2",
+        "title": "A Dismissive Ranking",
+        "season": 1,
+        "episode": 2,
+        "released": "2025-11-05T00:00:00.000Z",
+        "overview": "Yu is given special permission to live and work at Night Raven College while he searches for a way back to his own world. Things seem to be going well for Yu as he settles into his new environment, until a familiar monster reappears with its fiery temper.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kzRvmxO4xhj7DnKMeSqXtbeuNKX.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:3",
+        "title": "To the Enchanted Mine",
+        "season": 1,
+        "episode": 3,
+        "released": "2025-11-12T00:00:00.000Z",
+        "overview": "To reverse their expulsion, Ace and Deuce head towards the abandoned mine with Yu and Grim to search for a magestone. Just when they thought they were alone in the mine, a terrifying voice echoes from the depths of the darkness.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ryoMHkDC5ZtcNKQr6o2EKtHrmmn.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:4",
+        "title": "A Desperate Heart",
+        "season": 1,
+        "episode": 4,
+        "released": "2025-11-19T00:00:00.000Z",
+        "overview": "Ace barges into Yu and Grim's dorm late at night, wearing a strange collar. Following Yu's suggestion, they head to Heartslabyul House the next day, but a surprising encounter in the renowned rose garden thwarts their plans.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hUK0bryuQHojhFyTdStgYtqPUdJ.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:5",
+        "title": "A Mealtime Chat",
+        "season": 1,
+        "episode": 5,
+        "released": "2025-11-26T00:00:00.000Z",
+        "overview": "The residents of Heartslabyul House are growing increasingly unhappy with their housewarden's strict rule-abiding ways. Meanwhile, Ace must find a way to convince the housewarden to remove the collar around his neck.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/46suAuoA3NXSC1ELiBUtds19mAI.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:6",
+        "title": "An Army of One",
+        "season": 1,
+        "episode": 6,
+        "released": "2025-12-03T00:00:00.000Z",
+        "overview": "Ace notices Riddle's happy mood as the perfectly prepared unbirthday party begins. Seeing this as his chance to get the awful collar removed, Ace approaches Riddle with the chestnut tart he baked. However, Riddle's unexpected reaction turns the situation from bad to worse.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kp4kOjXAboaIA1pSeSwduT4qdey.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:7",
+        "title": "A Duel Ill-Advised",
+        "season": 1,
+        "episode": 7,
+        "released": "2025-12-10T00:00:00.000Z",
+        "overview": "Ace and Deuce's duel with Riddle becomes the catalyst that unleashes all the dissatisfaction of the other Heartslabyul residents. However, the unexpected backlash shocks Riddle so deeply that he begins to undergo an ominous change.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o6goka5Mc5i96GWcBzVRvdCoTdC.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:8",
+        "title": "Finale for Heartslabyul",
+        "season": 1,
+        "episode": 8,
+        "released": "2025-12-17T00:00:00.000Z",
+        "overview": "Riddle's magic begins to rampage along with the explosion of his emotions. Realizing the danger everyone is in, Headmage Crowley orders everyone to evacuate. However, Ace, Deuce, Yu, and Grim are determined to face Riddle and his raging magic.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jwKzOMiiaIW3XCquN5FTCzfK7i1.jpg"
+      },
+      {
+        "id": "tmdb:136342:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-12-23T00:00:00.000Z",
+        "overview": "The second season of Disney Twisted-Wonderland: THE ANIMATION."
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

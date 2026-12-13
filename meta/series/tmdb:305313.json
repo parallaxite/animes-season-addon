@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "id": "tmdb:305313",
+    "imdb_id": "tt42727894",
+    "type": "series",
+    "name": "Romelia War Chronicle",
+    "poster": "https://image.tmdb.org/t/p/w780/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg",
+    "background": "https://image.tmdb.org/t/p/original/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt42727894/img",
+    "description": "Victory over the Demon King should have been Romelia’s triumph. Instead, her fiance, Prince Henri, breaks off their engagement and sends her home in disgrace to a province in ruins. With no aid in sight, Romelia vows to raise an army, rebuild the ruined towns, and restore a struggling kingdom as new conflicts arise. The war may be over, but her story’s just begun.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.5",
+    "cast": [
+      "Yuna Nemoto",
+      "Jin Ogasawara",
+      "Tomohiro Ono",
+      "Yuya Hirose",
+      "Sayaka Senbongi",
+      "Mariya Ise",
+      "Asaka",
+      "Shoya Chiba"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:305313:1:1",
+        "title": "The Girl Named Romelia",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-10-05T00:00:00.000Z",
+        "overview": "Romelia heads to her home after her betrothal to the prince is broken.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oAXYm7vERoGnzIWLIoBgnCpsaUG.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:2",
+        "title": "Fortress Takeover",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-10-12T00:00:00.000Z",
+        "overview": "Romelia moves to an isolated fortress in the countryside and begins to enact her plans.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zYxI7Rrkplry8EdpldvmEbhzhBF.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:3",
+        "title": "The Name of that Miracle",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-10-19T00:00:00.000Z",
+        "overview": "Romelia's men fight their first battle.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7YgpgvmDjklY3mMdy7M9wxGuEX4.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:4",
+        "title": "The Troubles of a Young Man",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-10-26T00:00:00.000Z",
+        "overview": "Ray struggles with his role as Romelia's bodyguard in her new unit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lO5sWWkyCuvhsaR1LjHaf3RVLK9.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:5",
+        "title": "The Line Between Courage and Recklessness",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-11-02T00:00:00.000Z",
+        "overview": "Romelia's men face the greater demons on a rocky cliff.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hXPF5cvdIZZCcBmVXD2kjavnGN9.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:6",
+        "title": "Each of Their Resolves",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-11-09T00:00:00.000Z",
+        "overview": "Gran, Ragn, and Romelia are kidnapped by bandits.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/osWzHuWA5eQnfn1TnDfRkteA8G2.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:7",
+        "title": "Musical Chairs",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-11-16T00:00:00.000Z",
+        "overview": "Romelia makes her triumphant return to Fort Carolus.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rV1VGflmgJ0wzlm6J5oiYpP7xSL.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:8",
+        "title": "Goal",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-11-23T00:00:00.000Z",
+        "overview": "Romelia lays out her plan to make her lands the center of the world.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kme4QcCMcM9VqCWwb3UVu09Kjzc.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:9",
+        "title": "A Story of the Future",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-11-30T00:00:00.000Z",
+        "overview": "Romelia goes in search of healers.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r5T5IvXXwqZV6IykiFwcL9WUjNV.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:10",
+        "title": "Arrogance and Shame",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-12-07T00:00:00.000Z",
+        "overview": "Romelia goes to inspect the troops at the gorge, fearing that they've been badly injured.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9G2ECV8bBACz1TljJQzXhi0UJjf.jpg"
+      },
+      {
+        "id": "tmdb:305313:1:11",
+        "title": "Flames of War",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-12-14T00:00:00.000Z",
+        "overview": "As Romelia begins to build her new port, the battle at the northern front intensifies."
+      },
+      {
+        "id": "tmdb:305313:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-12-21T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:305313:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13
+      },
+      {
+        "id": "tmdb:305313:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14
+      },
+      {
+        "id": "tmdb:305313:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15
+      },
+      {
+        "id": "tmdb:305313:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16
+      },
+      {
+        "id": "tmdb:305313:1:17",
+        "title": "Episode 17",
+        "season": 1,
+        "episode": 17
+      },
+      {
+        "id": "tmdb:305313:1:18",
+        "title": "Episode 18",
+        "season": 1,
+        "episode": 18
+      },
+      {
+        "id": "tmdb:305313:1:19",
+        "title": "Episode 19",
+        "season": 1,
+        "episode": 19
+      },
+      {
+        "id": "tmdb:305313:1:20",
+        "title": "Episode 20",
+        "season": 1,
+        "episode": 20
+      },
+      {
+        "id": "tmdb:305313:1:21",
+        "title": "Episode 21",
+        "season": 1,
+        "episode": 21
+      },
+      {
+        "id": "tmdb:305313:1:22",
+        "title": "Episode 22",
+        "season": 1,
+        "episode": 22
+      },
+      {
+        "id": "tmdb:305313:1:23",
+        "title": "Episode 23",
+        "season": 1,
+        "episode": 23
+      },
+      {
+        "id": "tmdb:305313:1:24",
+        "title": "Episode 24",
+        "season": 1,
+        "episode": 24
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

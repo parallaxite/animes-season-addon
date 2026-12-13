@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "tmdb:298802",
+    "imdb_id": "tt43577911",
+    "type": "series",
+    "name": "Bride of the Barrier Master",
+    "poster": "https://image.tmdb.org/t/p/w780/gCVGvgih6DijcPwnViVPhoBi9xV.jpg",
+    "background": "https://image.tmdb.org/t/p/original/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43577911/img",
+    "description": "Longing for a peaceful life, Hana hides her newly awakened powers. But will a contract marriage with the head of the main family blow her cover? Who is Saku Ichinomiya, and why does he want her as his bride?",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Akari Kito",
+      "Kikunosuke Toya",
+      "Kanon Takao",
+      "Hiroto Shimizu",
+      "Yuzuki Tamukai",
+      "Taihi Kimura",
+      "Mao Ichimichi",
+      "Chiaki Kobayashi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:298802:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-06T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}
