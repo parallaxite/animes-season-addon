@@ -46,10 +46,6 @@ export enum Sorting {
     FAVOURITES_DESC = ""
 }
 
-/**
- * Convert month to season
- * @param month Month must be between 0 and 11
- */
 export function monthToSeason(month: number): Season {
     if (new Set<number>([11,0,1]).has(month)) return Season.WINTER;
     if (month >= 2 && month <= 4) return Season.SPRING;
@@ -58,11 +54,6 @@ export function monthToSeason(month: number): Season {
     throw new Error("Month must be between 0 and 11");
 }
 
-/**
- * Create a sorted list of seasons based on the first season provided
- * @param firstSeason current season of the year that should be first in the list of seasons
- * @returns Sorted list of seasons with the first season being the one passed as argument
- */
 export function createSortedSeasonList(firstSeason: Season): Season[] {
   switch (firstSeason) {
     case Season.WINTER:
@@ -78,13 +69,6 @@ export function createSortedSeasonList(firstSeason: Season): Season[] {
   }
 }
 
-/**
- * Generate query string for GraphQL based on template and arguments
- * @param year Queried year
- * @param season Queried season
- * @param sorting Sorting algorithm
- * @returns The query string
- */
 export function query(year: number, season: Season, sorting: Sorting, format: TitleType = "movie"): string{
     if (year < 2000 || year > (new Date()).getFullYear() + 1) throw new Error("Year must be between 2000 and next year");
     const formatFilter = format === "movie" ? "format:MOVIE" : "format_in:[TV,TV_SHORT,OVA,SPECIAL,ONA]";
@@ -93,6 +77,17 @@ export function query(year: number, season: Season, sorting: Sorting, format: Ti
           media(seasonYear:${year}, season:${season}, sort:${sorting}, type:ANIME, ${formatFilter}) {
             id
             idMal
+            status
+            episodes
+            startDate {
+              year
+              month
+              day
+            }
+            nextAiringEpisode {
+              episode
+              airingAt
+            }
             genres
             title {
               romaji
