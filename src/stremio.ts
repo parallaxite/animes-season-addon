@@ -22,6 +22,13 @@ export type Meta = {
     }
 }
 
+export type ActiveSeasonTarget = {
+    id: string;
+    season: Season;
+    year: number;
+    label: string;
+}
+
 export class Catalog {
     private metas: Meta[] = [];
     constructor(private pathFile: string) {}
@@ -104,10 +111,6 @@ export class Catalog {
                 releaseInfo: anime.seasonYear ? String(anime.seasonYear) : undefined,
             };
 
-            if (type === "movie") {
-                catalogMeta.behaviorHints = { defaultVideoId: id };
-            }
-
             this.addMeta(catalogMeta);
         }
     }
@@ -125,10 +128,6 @@ export type CatalogDescription = {
     extra: CatalogExtra[];
     extraSupported: string[];
 }
-enum CatalogType {
-    LATEST = "latest",
-    ARCHIVE = "archive"
-}
 type AbstractManifest = {
     id: string;
     version: string;
@@ -145,26 +144,79 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "23";
+        const minor = parts[1] || "25";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
+    }
+
+    private static formatSeasonLabel(season: Season): string {
+        return season.charAt(0).toUpperCase() + season.slice(1).toLowerCase();
+    }
+
+    static getTwoSeasonTargets(today: Date): ActiveSeasonTarget[] {
+        const year = today.getFullYear();
+        const currentSeason = monthToSeason(today.getMonth());
+
+        let nextSeason: Season;
+        let nextYear = year;
+
+        if (currentSeason === Season.WINTER) {
+            nextSeason = Season.SPRING;
+        } else if (currentSeason === Season.SPRING) {
+            nextSeason = Season.SUMMER;
+        } else if (currentSeason === Season.SUMMER) {
+            nextSeason = Season.FALL;
+        } else {
+            nextSeason = Season.WINTER;
+            nextYear = year + 1;
+        }
+
+        return [
+            {
+                id: "next_anime_season",
+                season: nextSeason,
+                year: nextYear,
+                label: `Anime ${Manifest.formatSeasonLabel(nextSeason)} ${nextYear}`
+            },
+            {
+                id: "current_anime_season",
+                season: currentSeason,
+                year: year,
+                label: `Anime ${Manifest.formatSeasonLabel(currentSeason)} ${year}`
+            }
+        ];
+    }
+
+    syncCatalogStructure(today: Date) {
+        this.years = Manifest.dateToYears(today);
+        this.seasons = Manifest.dateToSeasons(today);
+        const targets = Manifest.getTwoSeasonTargets(today);
+
+        this.catalogs = [
+            ...targets.map((target) => ({
+                type: "series" as TitleType,
+                id: target.id,
+                name: target.label,
+                extra: [],
+                extraSupported: []
+            })),
+            {
+                type: "series" as TitleType,
+                id: "archive_anime_seasons",
+                name: "Anime Years",
+                extra: [{ name: "genre", options: this.years, isRequired: true }],
+                extraSupported: ["genre"]
+            }
+        ];
     }
 
     async update(today: Date) {
         this.lastUpdatedAt = today;
         this.resources = ["catalog"];
+        this.types = ["series"];
         let [major, minor, patch] = this.version.split(".");
         this.version = major + "." + (Number.parseInt(minor) + 1) + "." + patch;
-        this.years = Manifest.dateToYears(today);
-        this.seasons = Manifest.dateToSeasons(today);
-        for (const catalog of this.catalogs) {
-            if (catalog.name == "Anime Years") {
-                catalog.extra[0].options = this.years;
-            }
-            else if (catalog.name == "Anime Seasons") {
-                catalog.extra[0].options = this.seasons;
-            }
-        }
+        this.syncCatalogStructure(today);
         await this.writeToFile();
     }
 
@@ -176,7 +228,7 @@ export class Manifest implements AbstractManifest {
             description: this.description,
             logo: this.logo,
             resources: ["catalog"],
-            types: this.types,
+            types: ["series"],
             catalogs: this.catalogs,
             idPrefixes: ["tt", "kitsu"],
             lastUpdatedAt: this.lastUpdatedAt,
@@ -202,19 +254,13 @@ export class Manifest implements AbstractManifest {
         public lastUpdatedAt: Date = new Date(1970, 0, 1)
     ){
         this.resources = ["catalog"];
+        this.types = ["series"];
+        this.seasons = Manifest.dateToSeasons(lastUpdatedAt);
+        this.years = Manifest.dateToYears(lastUpdatedAt);
         if (catalogs.length == 0) {
-            this.catalogs = [];
-            this.seasons = Manifest.dateToSeasons(lastUpdatedAt);
-            this.years = Manifest.dateToYears(lastUpdatedAt);
-            this.addCatalog("series", CatalogType.LATEST);
-            this.addCatalog("movie", CatalogType.LATEST);
-            this.addCatalog("series", CatalogType.ARCHIVE);
-            this.addCatalog("movie", CatalogType.ARCHIVE);
-        }
-        else {
+            this.syncCatalogStructure(lastUpdatedAt);
+        } else {
             this.catalogs = catalogs;
-            this.seasons = catalogs.find(catalog => catalog.id == "latest_anime_seasons")?.extra[0].options as Season[];
-            this.years = catalogs.find(catalog => catalog.id == "archive_anime_seasons")?.extra[0].options as string[];
         }
     }
     static fromObject(pathFile: string, obj: AbstractManifest) : Manifest {
@@ -226,7 +272,7 @@ export class Manifest implements AbstractManifest {
             obj.description,
             obj.logo,
             ["catalog"],
-            obj.types,
+            ["series"],
             ["tt", "kitsu"],
             obj.catalogs,
             obj ? obj.lastUpdatedAt : undefined
@@ -235,12 +281,12 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.24.0",
+            version: "1.26.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
             resources: ["catalog"],
-            types: ["movie","series"],
+            types: ["series"],
             catalogs: [],
             idPrefixes: ["tt", "kitsu"]
           } as AbstractManifest);
@@ -268,19 +314,6 @@ export class Manifest implements AbstractManifest {
         const currentMonth = today.getMonth();
         const currentSeason = monthToSeason(currentMonth);
         return createSortedSeasonList(currentSeason);
-    }
-    private addCatalog(contentType: TitleType, catalogType: CatalogType) {
-        this.catalogs.push({
-            type: contentType,
-            id: catalogType == CatalogType.LATEST ? "latest_anime_seasons" : "archive_anime_seasons",
-            name: catalogType == CatalogType.LATEST ? "Anime Seasons" : "Anime Years",
-            extra: [{ 
-                name: "genre", 
-                options: catalogType == CatalogType.LATEST ? this.seasons : this.years, 
-                isRequired: catalogType === CatalogType.ARCHIVE}
-            ],
-            "extraSupported": ["genre"]
-          });
     }
 }
 
