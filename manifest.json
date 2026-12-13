@@ -1,11 +1,12 @@
 {
   "id": "animes-season-addon",
-  "version": "1.22.11",
+  "version": "1.22.12",
   "name": "Animes' season",
   "description": "A catalog addon for the latest anime seasons",
   "logo": "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
   "resources": [
-    "catalog"
+    "catalog",
+    "meta"
   ],
   "types": [
     "series"
@@ -68,8 +69,7 @@
     }
   ],
   "idPrefixes": [
-    "tt",
-    "kitsu"
+    "anilist_"
   ],
   "lastUpdatedAt": "2027-01-01T00:00:00.000Z"
 }
