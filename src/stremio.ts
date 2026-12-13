@@ -29,8 +29,16 @@ export type ActiveSeasonTarget = {
     label: string;
 }
 
+type FribbEntry = {
+    anilist_id?: number;
+    imdb_id?: string;
+    themoviedb_id?: number;
+}
+
 export class Catalog {
     private metas: Meta[] = [];
+    private static fribbCache: Map<number, FribbEntry> | null = null;
+
     constructor(private pathFile: string) {}
         
     addMeta(meta: Meta) {
@@ -45,7 +53,7 @@ export class Catalog {
         await fs.writeFile(
             this.pathFile,
             JSON.stringify({
-                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("kitsu")))
+                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tmdb:") || m.id.startsWith("tt") || m.id.startsWith("kitsu")))
             }, null, 2)
         );
     }
@@ -57,6 +65,45 @@ export class Catalog {
             .replace(/<[^>]*>/g, "")
             .replace(/\s+/g, " ")
             .trim();
+    }
+
+    private async getFribbMap(): Promise> {
+        if (Catalog.fribbCache) {
+            return Catalog.fribbCache;
+        }
+        const map = new Map<number, FribbEntry>();
+        try {
+            const res = await (globalThis as any).fetch("https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-full.json");
+            if (res && res.ok) {
+                const list = await res.json();
+                if (Array.isArray(list)) {
+                    for (const entry of list) {
+                        if (typeof entry.anilist_id === "number") {
+                            map.set(entry.anilist_id, {
+                                anilist_id: entry.anilist_id,
+                                imdb_id: typeof entry.imdb_id === "string" && entry.imdb_id.startsWith("tt") ? entry.imdb_id : undefined,
+                                themoviedb_id: typeof entry.themoviedb_id === "number" ? entry.themoviedb_id : undefined
+                            });
+                        }
+                    }
+                }
+            }
+        } catch {
+            // Fallback ke IdResolver jika gagal mengunduh daftar pemetaan
+        }
+        Catalog.fribbCache = map;
+        return map;
+    }
+
+    private async isValidTmdbSeries(tmdbId: number): Promise<boolean> {
+        try {
+            const res = await (globalThis as any).fetch(`https://94c8cb9f702d-tmdb-addon.baby-beamup.club/meta/series/tmdb:${tmdbId}.json`);
+            if (!res || !res.ok) return false;
+            const json = await res.json();
+            return Boolean(json && json.meta && json.meta.id && json.meta.name);
+        } catch {
+            return false;
+        }
     }
 
     private async isValidAnimeImdb(imdbId: string, type: TitleType): Promise<boolean> {
@@ -80,11 +127,25 @@ export class Catalog {
         if (!Array.isArray(results)) {
             throw new Error("Unexpected Anilist response shape: missing data.Page.media");
         }
+        const fribbMap = await this.getFribbMap();
+
         for (const anime of results) {
             const originalName = anime.title.english || anime.title.romaji;
             const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
-            let imdbId: string | undefined = await fromAnilist.resolveImdb();
+            const fribbEntry = fribbMap.get(anime.id);
 
+            let resolvedId: string | undefined;
+
+            // 1. Prioritas utama: TMDB ID jika valid di TMDB Addon (punya thumbnail episode Season 2+)
+            if (fribbEntry && fribbEntry.themoviedb_id) {
+                const isTmdbReady = await this.isValidTmdbSeries(fribbEntry.themoviedb_id);
+                if (isTmdbReady) {
+                    resolvedId = `tmdb:${fribbEntry.themoviedb_id}`;
+                }
+            }
+
+            // 2. Fallback ke IMDb (dengan filter Animation agar tidak nyasar ke dorama)
+            let imdbId: string | undefined = fribbEntry?.imdb_id || (await fromAnilist.resolveImdb());
             if (imdbId && imdbId.startsWith("tt")) {
                 const isAnime = await this.isValidAnimeImdb(imdbId, type);
                 if (!isAnime) {
@@ -92,7 +153,8 @@ export class Catalog {
                 }
             }
 
-            const id = imdbId || (await fromAnilist.resolveKitsu());
+            // 3. Fallback terakhir ke Kitsu jika TMDB dan IMDb belum tersedia
+            const id = resolvedId || imdbId || (await fromAnilist.resolveKitsu());
             if (!id) continue;
 
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
@@ -144,7 +206,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "26";
+        const minor = parts[1] || "28";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -236,7 +298,7 @@ export class Manifest implements AbstractManifest {
             resources: ["catalog"],
             types: ["series"],
             catalogs: this.catalogs,
-            idPrefixes: ["tt", "kitsu"],
+            idPrefixes: ["tmdb:", "tt", "kitsu"],
             lastUpdatedAt: this.lastUpdatedAt,
         }, null, 2));
     }
@@ -279,7 +341,7 @@ export class Manifest implements AbstractManifest {
             obj.logo,
             ["catalog"],
             ["series"],
-            ["tt", "kitsu"],
+            ["tmdb:", "tt", "kitsu"],
             obj.catalogs,
             obj ? obj.lastUpdatedAt : undefined
         );
@@ -287,14 +349,14 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.27.0",
+            version: "1.29.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
             resources: ["catalog"],
             types: ["series"],
             catalogs: [],
-            idPrefixes: ["tt", "kitsu"]
+            idPrefixes: ["tmdb:", "tt", "kitsu"]
           } as AbstractManifest);
     }
     static async fromFile(filePath: string) : Promise<Manifest> {
