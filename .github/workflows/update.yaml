@@ -17,6 +17,8 @@ jobs:
           node-version: 20
       - run: npm ci
       - run: npm run build
+      - name: Clean old meta files
+        run: rm -rf meta/series
       - name: Update anime catalogs
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -25,6 +27,6 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add catalog manifest.json
+          git add catalog manifest.json meta
           git diff --staged --quiet || git commit -m "chore: update anime catalogs"
           git push
