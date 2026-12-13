@@ -30,7 +30,6 @@ export type ActiveSeasonTarget = {
 }
 
 type FribbEntry = {
-    anilist_id?: number;
     imdb_id?: string;
     themoviedb_id?: number;
 }
@@ -80,7 +79,6 @@ export class Catalog {
                     for (const entry of list) {
                         if (typeof entry.anilist_id === "number") {
                             map.set(entry.anilist_id, {
-                                anilist_id: entry.anilist_id,
                                 imdb_id: typeof entry.imdb_id === "string" && entry.imdb_id.startsWith("tt") ? entry.imdb_id : undefined,
                                 themoviedb_id: typeof entry.themoviedb_id === "number" ? entry.themoviedb_id : undefined
                             });
@@ -89,7 +87,7 @@ export class Catalog {
                 }
             }
         } catch {
-            // Fallback ke IdResolver jika gagal mengunduh daftar pemetaan
+            // Fallback ke IdResolver
         }
         Catalog.fribbCache = map;
         return map;
@@ -136,7 +134,6 @@ export class Catalog {
 
             let resolvedId: string | undefined;
 
-            // 1. Prioritas utama: TMDB ID jika valid di TMDB Addon (punya thumbnail episode Season 2+)
             if (fribbEntry && fribbEntry.themoviedb_id) {
                 const isTmdbReady = await this.isValidTmdbSeries(fribbEntry.themoviedb_id);
                 if (isTmdbReady) {
@@ -144,7 +141,6 @@ export class Catalog {
                 }
             }
 
-            // 2. Fallback ke IMDb (dengan filter Animation agar tidak nyasar ke dorama)
             let imdbId: string | undefined = fribbEntry?.imdb_id || (await fromAnilist.resolveImdb());
             if (imdbId && imdbId.startsWith("tt")) {
                 const isAnime = await this.isValidAnimeImdb(imdbId, type);
@@ -153,7 +149,6 @@ export class Catalog {
                 }
             }
 
-            // 3. Fallback terakhir ke Kitsu jika TMDB dan IMDb belum tersedia
             const id = resolvedId || imdbId || (await fromAnilist.resolveKitsu());
             if (!id) continue;
 
