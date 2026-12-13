@@ -45,7 +45,7 @@ export class Catalog {
 
     async writeToFile() {
         const validMetas = this.metas.filter(
-            (m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("kitsu") || m.id.startsWith("anilist_"))
+            (m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("tmdb:") || m.id.startsWith("kitsu"))
         );
 
         await fs.writeFile(
@@ -54,17 +54,6 @@ export class Catalog {
                 metas: validMetas
             }, null, 2)
         );
-
-        const metaSeriesDir = path.resolve(path.dirname(this.pathFile), "../../meta/series");
-        await fs.mkdir(metaSeriesDir, { recursive: true });
-        for (const item of validMetas) {
-            if (item.id.startsWith("anilist_")) {
-                await fs.writeFile(
-                    path.join(metaSeriesDir, `${item.id}.json`),
-                    JSON.stringify({ meta: item }, null, 2)
-                );
-            }
-        }
     }
 
     private cleanDescription(description?: string): string {
@@ -158,13 +147,14 @@ export class Catalog {
                 if (!m || typeof m.id !== "string" || !m.id.startsWith("tt")) continue;
                 const candidateNorm = String(m.name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
                 const releaseStr = String(m.releaseInfo || "");
-                const yearMatch = !year || releaseStr.includes(String(year)) || releaseStr.includes(String(year - 1));
-                if (yearMatch && (candidateNorm === targetNorm || candidateNorm.includes(targetNorm) || targetNorm.includes(candidateNorm))) {
-                    const detail = await this.fetchCinemetaInfo(m.id, type);
-                    const genres = detail && detail.genres;
-                    if (Array.isArray(genres) && genres.includes("Animation")) {
-                        return m.id;
-                    }
+                const yearMatch =
+                    !year ||
+                    !releaseStr ||
+                    releaseStr.includes(String(year)) ||
+                    releaseStr.includes(String(year - 1)) ||
+                    releaseStr.includes(String(year + 1));
+                if (yearMatch && candidateNorm === targetNorm) {
+                    return m.id;
                 }
             }
         } catch {
@@ -261,7 +251,7 @@ export class Catalog {
             const fribbItem = cachedFribbLookup[anime.id];
             const extraInfo = anilistExtraMap[anime.id] || {};
 
-            // 1. Kumpulkan kandidat judul bahasa Inggris terlebih dahulu dari Kitsu / MAL / Sinonim
+            // 1. Kumpulkan kandidat judul bahasa Inggris dari Kitsu / MAL / Sinonim
             const tempResolver = new IdResolver(
                 IdSource.ANILIST,
                 anime.id,
@@ -289,7 +279,7 @@ export class Catalog {
             const englishCandidate = anime.title.english || kitsuEnglish || jikanEnglish || synonymEnglish;
             const searchName = englishCandidate || anime.title.romaji;
 
-            // 2. Cari ID IMDb memakai judul Inggris agar judul baru seperti Firefly Wedding langsung ketemu
+            // 2. Cari ID IMDb memakai judul Inggris
             const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbImdb = fribbItem && typeof fribbItem.imdb_id === "string" && fribbItem.imdb_id.startsWith("tt") ? fribbItem.imdb_id : undefined;
 
@@ -306,7 +296,6 @@ export class Catalog {
                 }
             }
 
-            // Fallback pencarian langsung ke Cinemeta Search memakai judul Inggris (tanpa embel-embel Season)
             if (!imdbId && englishCandidate) {
                 const baseEnglish = englishCandidate.replace(/\s*(Season\s*\d+|2nd\s*Season|3rd\s*Season|Part\s*\d+)$/i, "").trim();
                 imdbId = await this.searchCinemetaImdb(baseEnglish, anime.seasonYear || year, type);
@@ -315,7 +304,11 @@ export class Catalog {
                 }
             }
 
-            const id = imdbId || `anilist_${anime.id}`;
+            // Urutan ID: IMDb -> TMDB -> Kitsu
+            const fribbTmdb = fribbItem && fribbItem.themoviedb_id ? `tmdb:${fribbItem.themoviedb_id}` : undefined;
+            const id = imdbId || fribbTmdb || kitsuResolved;
+            if (!id) continue;
+
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
             const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
 
@@ -405,7 +398,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "36";
+        const minor = parts[1] || "38";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -479,7 +472,7 @@ export class Manifest implements AbstractManifest {
 
     async update(today: Date) {
         this.lastUpdatedAt = today;
-        this.resources = ["catalog", "meta"];
+        this.resources = ["catalog"];
         this.types = ["series"];
         let [major, minor, patch] = this.version.split(".");
         this.version = major + "." + (Number.parseInt(minor) + 1) + "." + patch;
@@ -494,10 +487,10 @@ export class Manifest implements AbstractManifest {
             name: this.name,
             description: this.description,
             logo: this.logo,
-            resources: ["catalog", "meta"],
+            resources: ["catalog"],
             types: ["series"],
             catalogs: this.catalogs,
-            idPrefixes: ["anilist_"],
+            idPrefixes: ["tt", "tmdb:", "kitsu"],
             lastUpdatedAt: this.lastUpdatedAt,
         }, null, 2));
     }
@@ -520,7 +513,7 @@ export class Manifest implements AbstractManifest {
         public catalogs: CatalogDescription[],
         public lastUpdatedAt: Date = new Date(1970, 0, 1)
     ){
-        this.resources = ["catalog", "meta"];
+        this.resources = ["catalog"];
         this.types = ["series"];
         this.seasons = Manifest.dateToSeasons(lastUpdatedAt);
         this.years = Manifest.dateToYears(lastUpdatedAt);
@@ -538,9 +531,9 @@ export class Manifest implements AbstractManifest {
             obj.name,
             obj.description,
             obj.logo,
-            ["catalog", "meta"],
+            ["catalog"],
             ["series"],
-            ["anilist_"],
+            ["tt", "tmdb:", "kitsu"],
             obj.catalogs,
             obj ? obj.lastUpdatedAt : undefined
         );
@@ -548,14 +541,14 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.36.0",
+            version: "1.38.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
-            resources: ["catalog", "meta"],
+            resources: ["catalog"],
             types: ["series"],
             catalogs: [],
-            idPrefixes: ["anilist_"]
+            idPrefixes: ["tt", "tmdb:", "kitsu"]
           } as AbstractManifest);
     }
     static async fromFile(filePath: string) : Promise<Manifest> {
