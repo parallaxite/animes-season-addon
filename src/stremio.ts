@@ -44,12 +44,27 @@ export class Catalog {
     }
 
     async writeToFile() {
+        const validMetas = this.metas.filter(
+            (m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("kitsu") || m.id.startsWith("anilist_"))
+        );
+
         await fs.writeFile(
             this.pathFile,
             JSON.stringify({
-                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("kitsu")))
+                metas: validMetas
             }, null, 2)
         );
+
+        const metaSeriesDir = path.resolve(path.dirname(this.pathFile), "../../meta/series");
+        await fs.mkdir(metaSeriesDir, { recursive: true });
+        for (const item of validMetas) {
+            if (item.id.startsWith("anilist_")) {
+                await fs.writeFile(
+                    path.join(metaSeriesDir, `${item.id}.json`),
+                    JSON.stringify({ meta: item }, null, 2)
+                );
+            }
+        }
     }
 
     private cleanDescription(description?: string): string {
@@ -111,7 +126,7 @@ export class Catalog {
                 }
             }
         } catch {
-            // Abaikan jika gagal mengambil metadata tambahan AniList
+            // Abaikan jika gagal
         }
         return extraMap;
     }
@@ -173,7 +188,7 @@ export class Catalog {
             const trimmed = syn.trim();
             if (!trimmed || trimmed.toLowerCase() === romajiLower) continue;
             const isAscii = /^[\x20-\x7E]+$/.test(trimmed);
-            const hasEnglishWord = /\b(the|of|in|to|a|an|my|is|for|with|and|from|as|into|reincarnated|world|life|magic|hero|girl|boy|villainess|dungeon|academy|story|chronicles|tales)\b/i.test(trimmed);
+            const hasEnglishWord = /\b(the|of|in|to|a|an|my|is|for|with|and|from|as|into|reincarnated|world|life|magic|hero|girl|boy|villainess|dungeon|academy|story|chronicles|tales|wedding)\b/i.test(trimmed);
             if (isAscii && hasEnglishWord) {
                 return trimmed;
             }
@@ -232,10 +247,9 @@ export class Catalog {
                 }
             }
 
-            const kitsuResolved = fribbItem && fribbItem.kitsu_id ? `kitsu:${fribbItem.kitsu_id}` : (await fromAnilist.resolveKitsu());
-            const id = imdbId || kitsuResolved;
-            if (!id) continue;
+            const id = imdbId || `anilist_${anime.id}`;
 
+            const kitsuResolved = fribbItem && fribbItem.kitsu_id ? `kitsu:${fribbItem.kitsu_id}` : (await fromAnilist.resolveKitsu());
             let kitsuAttrs: any = null;
             if (kitsuResolved) {
                 kitsuAttrs = await this.fetchKitsuInfo(kitsuResolved);
@@ -248,6 +262,7 @@ export class Catalog {
                 (kitsuAttrs && kitsuAttrs.titles && (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us))
             );
             const hasBannerYet = Boolean(
+                imdbId ||
                 anime.bannerImage ||
                 (kitsuAttrs && kitsuAttrs.coverImage && (kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large))
             );
@@ -257,7 +272,7 @@ export class Catalog {
                 jikanData = await this.fetchJikanInfo(malId);
             }
 
-            // 1. Judul Bahasa Inggris (AniList -> Cinemeta -> Kitsu -> MAL/Jikan -> Sinonim Inggris -> Romaji)
+            // 1. Judul Bahasa Inggris
             const kitsuEnglish = kitsuAttrs && kitsuAttrs.titles ? (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us) : undefined;
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
             const jikanEnglish = jikanData && typeof jikanData.title_english === "string" ? jikanData.title_english : undefined;
@@ -265,11 +280,11 @@ export class Catalog {
 
             const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
 
-            // 2. Gambar Latar Widescreen HD (Hindari /medium/ yang buram di TV)
+            // 2. Prioritaskan Backdrop 16:9 Asli (Metahub/Cinemeta) SEBELUM AniList banner strip agar tidak di-zoom TV
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
-            let background: string | undefined = anime.bannerImage || undefined;
+            let background: string | undefined = undefined;
 
-            if (!background && imdbId) {
+            if (imdbId) {
                 const largeMetahubBg = `https://images.metahub.space/background/large/${imdbId}/img`;
                 if (await this.isImageReachable(largeMetahubBg)) {
                     background = largeMetahubBg;
@@ -283,6 +298,10 @@ export class Catalog {
                 } else if (await this.isImageReachable(cinemetaMeta.background)) {
                     background = cinemetaMeta.background;
                 }
+            }
+
+            if (!background && anime.bannerImage) {
+                background = anime.bannerImage;
             }
 
             if (!background && kitsuAttrs && kitsuAttrs.coverImage) {
@@ -347,7 +366,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "33";
+        const minor = parts[1] || "35";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -421,7 +440,7 @@ export class Manifest implements AbstractManifest {
 
     async update(today: Date) {
         this.lastUpdatedAt = today;
-        this.resources = ["catalog"];
+        this.resources = ["catalog", "meta"];
         this.types = ["series"];
         let [major, minor, patch] = this.version.split(".");
         this.version = major + "." + (Number.parseInt(minor) + 1) + "." + patch;
@@ -436,10 +455,10 @@ export class Manifest implements AbstractManifest {
             name: this.name,
             description: this.description,
             logo: this.logo,
-            resources: ["catalog"],
+            resources: ["catalog", "meta"],
             types: ["series"],
             catalogs: this.catalogs,
-            idPrefixes: ["tt", "kitsu"],
+            idPrefixes: ["anilist_"],
             lastUpdatedAt: this.lastUpdatedAt,
         }, null, 2));
     }
@@ -462,7 +481,7 @@ export class Manifest implements AbstractManifest {
         public catalogs: CatalogDescription[],
         public lastUpdatedAt: Date = new Date(1970, 0, 1)
     ){
-        this.resources = ["catalog"];
+        this.resources = ["catalog", "meta"];
         this.types = ["series"];
         this.seasons = Manifest.dateToSeasons(lastUpdatedAt);
         this.years = Manifest.dateToYears(lastUpdatedAt);
@@ -480,9 +499,9 @@ export class Manifest implements AbstractManifest {
             obj.name,
             obj.description,
             obj.logo,
-            ["catalog"],
+            ["catalog", "meta"],
             ["series"],
-            ["tt", "kitsu"],
+            ["anilist_"],
             obj.catalogs,
             obj ? obj.lastUpdatedAt : undefined
         );
@@ -490,14 +509,14 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.33.0",
+            version: "1.35.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
-            resources: ["catalog"],
+            resources: ["catalog", "meta"],
             types: ["series"],
             catalogs: [],
-            idPrefixes: ["tt", "kitsu"]
+            idPrefixes: ["anilist_"]
           } as AbstractManifest);
     }
     static async fromFile(filePath: string) : Promise<Manifest> {
