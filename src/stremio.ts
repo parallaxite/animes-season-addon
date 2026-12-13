@@ -61,6 +61,10 @@ export class Catalog {
             .trim();
     }
 
+    private sleep(ms: number): Promise<void> {
+        return new Promise((resolve) => setTimeout(resolve, ms));
+    }
+
     private async isImageReachable(url?: string): Promise<boolean> {
         if (!url) return false;
         try {
@@ -69,6 +73,47 @@ export class Catalog {
         } catch {
             return false;
         }
+    }
+
+    private async fetchAnilistExtraMap(ids: number[]): Promise<any> {
+        const extraMap: any = {};
+        if (!ids || ids.length === 0) return extraMap;
+        try {
+            const gql = `
+                query ($ids: [Int]) {
+                    Page(perPage: 50) {
+                        media(id_in: $ids, type: ANIME) {
+                            id
+                            idMal
+                            synonyms
+                            trailer {
+                                id
+                                site
+                            }
+                        }
+                    }
+                }
+            `;
+            const res = await (globalThis as any).fetch("https://graphql.anilist.co", {
+                method: "POST",
+                headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                body: JSON.stringify({ query: gql, variables: { ids } })
+            });
+            if (res && res.ok) {
+                const json = await res.json();
+                const mediaList = json && json.data && json.data.Page ? json.data.Page.media : [];
+                if (Array.isArray(mediaList)) {
+                    for (const item of mediaList) {
+                        if (item && typeof item.id === "number") {
+                            extraMap[item.id] = item;
+                        }
+                    }
+                }
+            }
+        } catch {
+            // Abaikan jika gagal mengambil metadata tambahan AniList
+        }
+        return extraMap;
     }
 
     private async fetchCinemetaInfo(imdbId: string, type: TitleType): Promise<any> {
@@ -95,6 +140,48 @@ export class Catalog {
         }
     }
 
+    private async fetchJikanInfo(idMal: number): Promise<any> {
+        try {
+            await this.sleep(380);
+            const res = await (globalThis as any).fetch(`https://api.jikan.moe/v4/anime/${idMal}`);
+            if (!res || !res.ok) return null;
+            const json = await res.json();
+            return json && json.data ? json.data : null;
+        } catch {
+            return null;
+        }
+    }
+
+    private async resolveYoutubeBanner(videoId?: string): Promise<string | undefined> {
+        if (!videoId) return undefined;
+        const maxRes = `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`;
+        if (await this.isImageReachable(maxRes)) {
+            return maxRes;
+        }
+        const hqRes = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+        if (await this.isImageReachable(hqRes)) {
+            return hqRes;
+        }
+        return undefined;
+    }
+
+    private pickEnglishFromSynonyms(synonyms: any, romaji: string): string | undefined {
+        if (!Array.isArray(synonyms)) return undefined;
+        const romajiLower = (romaji || "").toLowerCase().trim();
+        for (const syn of synonyms) {
+            if (typeof syn !== "string") continue;
+            const trimmed = syn.trim();
+            if (!trimmed || trimmed.toLowerCase() === romajiLower) continue;
+            // Pastikan huruf Latin/Inggris (bukan Kanji/Kana/Hangul/Hanzi) dan mengandung kata umum Inggris
+            const isAscii = /^[\x20-\x7E]+$/.test(trimmed);
+            const hasEnglishWord = /\b(the|of|in|to|a|an|my|is|for|with|and|from|as|into|reincarnated|world|life|magic|hero|girl|boy|villainess|dungeon|academy|story|chronicles|tales)\b/i.test(trimmed);
+            if (isAscii && hasEnglishWord) {
+                return trimmed;
+            }
+        }
+        return undefined;
+    }
+
     async populate(year: number, season: Season, type: TitleType) {
         const q = query(year, season, Sorting.POPULARITY_DESC, type);
         const anilist = new Anilist();
@@ -103,6 +190,9 @@ export class Catalog {
         if (!Array.isArray(results)) {
             throw new Error("Unexpected Anilist response shape: missing data.Page.media");
         }
+
+        const animeIds = results.map((a: any) => a.id).filter((id: any) => typeof id === "number");
+        const anilistExtraMap = await this.fetchAnilistExtraMap(animeIds);
 
         if (!cachedFribbLookup) {
             cachedFribbLookup = {};
@@ -127,6 +217,7 @@ export class Catalog {
             const searchName = anime.title.english || anime.title.romaji;
             const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbItem = cachedFribbLookup[anime.id];
+            const extraInfo = anilistExtraMap[anime.id] || {};
 
             const fribbImdb = fribbItem && typeof fribbItem.imdb_id === "string" && fribbItem.imdb_id.startsWith("tt") ? fribbItem.imdb_id : undefined;
             let imdbId: string | undefined = fribbImdb || (await fromAnilist.resolveImdb());
@@ -146,21 +237,40 @@ export class Catalog {
             const id = imdbId || kitsuResolved;
             if (!id) continue;
 
-            // Ambil data Kitsu jika judul Inggris atau banner widescreen belum tersedia
+            // Ambil data Kitsu bila diperlukan
             let kitsuAttrs: any = null;
-            const needsEnglishTitle = !anime.title.english;
-            const needsBanner = !anime.bannerImage && !(cinemetaMeta && cinemetaMeta.background);
-
-            if ((needsEnglishTitle || needsBanner) && kitsuResolved) {
+            if (kitsuResolved) {
                 kitsuAttrs = await this.fetchKitsuInfo(kitsuResolved);
             }
 
-            // 1. Prioritaskan Judul Bahasa Inggris
+            // Cek apakah butuh data Jikan (MAL) untuk judul Inggris atau trailer widescreen
+            const malId = extraInfo.idMal || (fribbItem && fribbItem.mal_id);
+            const hasEnglishYet = Boolean(
+                anime.title.english ||
+                (cinemetaMeta && cinemetaMeta.name) ||
+                (kitsuAttrs && kitsuAttrs.titles && (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us))
+            );
+            const hasBannerYet = Boolean(
+                anime.bannerImage ||
+                (cinemetaMeta && cinemetaMeta.background) ||
+                (kitsuAttrs && kitsuAttrs.coverImage && (kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large))
+            );
+
+            let jikanData: any = null;
+            if ((!hasEnglishYet || !hasBannerYet) && typeof malId === "number") {
+                jikanData = await this.fetchJikanInfo(malId);
+            }
+
+            // 1. Judul Bahasa Inggris (AniList -> Cinemeta -> Kitsu -> MAL/Jikan -> Sinonim Inggris -> Romaji)
             const kitsuEnglish = kitsuAttrs && kitsuAttrs.titles ? (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us) : undefined;
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
-            const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || anime.title.romaji;
+            const jikanEnglish = jikanData && typeof jikanData.title_english === "string" ? jikanData.title_english : undefined;
+            const synonymEnglish = this.pickEnglishFromSynonyms(extraInfo.synonyms, anime.title.romaji);
 
-            // 2. Prioritaskan Background Widescreen Resolusi Tinggi (Anti-Buram)
+            const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
+
+            // 2. Gambar Latar Widescreen 16:9 Tajam (Anti-Buram)
+            const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
             let background: string | undefined = anime.bannerImage || undefined;
 
             if (!background && cinemetaMeta && cinemetaMeta.background) {
@@ -180,7 +290,19 @@ export class Catalog {
                 }
             }
 
-            const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
+            // Cek HD key visual dari YouTube PV Trailer (AniList / Kitsu / MAL)
+            if (!background) {
+                const anilistYt = extraInfo.trailer && extraInfo.trailer.site === "youtube" ? extraInfo.trailer.id : undefined;
+                const kitsuYt = kitsuAttrs && kitsuAttrs.youtubeVideoId ? kitsuAttrs.youtubeVideoId : undefined;
+                const jikanYt = jikanData && jikanData.trailer && jikanData.trailer.youtube_id ? jikanData.trailer.youtube_id : undefined;
+                background = await this.resolveYoutubeBanner(anilistYt || kitsuYt || jikanYt);
+            }
+
+            // Fallback terakhir: bingkai poster HD ke kanvas widescreen 1920x1080 agar TV tidak pernah menarik/memburamkan gambar
+            if (!background && poster) {
+                background = `https://wsrv.nl/?url=${encodeURIComponent(poster)}&w=1920&h=1080&fit=contain&bg=0b0d14`;
+            }
+
             const logo = imdbId ? `https://images.metahub.space/logo/medium/${imdbId}/img` : undefined;
 
             const catalogMeta: Meta = {
@@ -228,7 +350,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "30";
+        const minor = parts[1] || "32";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -371,7 +493,7 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.31.0",
+            version: "1.32.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
