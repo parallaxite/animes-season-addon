@@ -143,6 +143,36 @@ export class Catalog {
         }
     }
 
+    private async searchCinemetaImdb(title: string, year: number, type: TitleType): Promise<string | undefined> {
+        if (!title) return undefined;
+        try {
+            const stremioType = type === "movie" ? "movie" : "series";
+            const url = `https://v3-cinemeta.strem.io/catalog/${stremioType}/top/search=${encodeURIComponent(title)}.json`;
+            const res = await (globalThis as any).fetch(url);
+            if (!res || !res.ok) return undefined;
+            const json = await res.json();
+            const metas = json && Array.isArray(json.metas) ? json.metas : [];
+            const targetNorm = title.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+            for (const m of metas) {
+                if (!m || typeof m.id !== "string" || !m.id.startsWith("tt")) continue;
+                const candidateNorm = String(m.name || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+                const releaseStr = String(m.releaseInfo || "");
+                const yearMatch = !year || releaseStr.includes(String(year)) || releaseStr.includes(String(year - 1));
+                if (yearMatch && (candidateNorm === targetNorm || candidateNorm.includes(targetNorm) || targetNorm.includes(candidateNorm))) {
+                    const detail = await this.fetchCinemetaInfo(m.id, type);
+                    const genres = detail && detail.genres;
+                    if (Array.isArray(genres) && genres.includes("Animation")) {
+                        return m.id;
+                    }
+                }
+            }
+        } catch {
+            // Abaikan jika gagal search Cinemeta
+        }
+        return undefined;
+    }
+
     private async fetchKitsuInfo(kitsuId: number | string): Promise<any> {
         try {
             const cleanId = String(kitsuId).replace("kitsu:", "");
@@ -228,12 +258,41 @@ export class Catalog {
         }
 
         for (const anime of results) {
-            const searchName = anime.title.english || anime.title.romaji;
-            const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbItem = cachedFribbLookup[anime.id];
             const extraInfo = anilistExtraMap[anime.id] || {};
 
+            // 1. Kumpulkan kandidat judul bahasa Inggris terlebih dahulu dari Kitsu / MAL / Sinonim
+            const tempResolver = new IdResolver(
+                IdSource.ANILIST,
+                anime.id,
+                anime.title.english || anime.title.romaji,
+                anime.seasonYear,
+                type,
+                Stremio.removeSeasonDetails
+            );
+            const kitsuResolved = fribbItem && fribbItem.kitsu_id ? `kitsu:${fribbItem.kitsu_id}` : (await tempResolver.resolveKitsu());
+            let kitsuAttrs: any = null;
+            if (kitsuResolved) {
+                kitsuAttrs = await this.fetchKitsuInfo(kitsuResolved);
+            }
+
+            const kitsuEnglish = kitsuAttrs && kitsuAttrs.titles ? (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us) : undefined;
+            const synonymEnglish = this.pickEnglishFromSynonyms(extraInfo.synonyms, anime.title.romaji);
+            const malId = extraInfo.idMal || (fribbItem && fribbItem.mal_id);
+
+            let jikanData: any = null;
+            if (!anime.title.english && !kitsuEnglish && typeof malId === "number") {
+                jikanData = await this.fetchJikanInfo(malId);
+            }
+            const jikanEnglish = jikanData && typeof jikanData.title_english === "string" ? jikanData.title_english : undefined;
+
+            const englishCandidate = anime.title.english || kitsuEnglish || jikanEnglish || synonymEnglish;
+            const searchName = englishCandidate || anime.title.romaji;
+
+            // 2. Cari ID IMDb memakai judul Inggris agar judul baru seperti Firefly Wedding langsung ketemu
+            const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbImdb = fribbItem && typeof fribbItem.imdb_id === "string" && fribbItem.imdb_id.startsWith("tt") ? fribbItem.imdb_id : undefined;
+
             let imdbId: string | undefined = fribbImdb || (await fromAnilist.resolveImdb());
             let cinemetaMeta: any = null;
 
@@ -247,40 +306,20 @@ export class Catalog {
                 }
             }
 
+            // Fallback pencarian langsung ke Cinemeta Search memakai judul Inggris (tanpa embel-embel Season)
+            if (!imdbId && englishCandidate) {
+                const baseEnglish = englishCandidate.replace(/\s*(Season\s*\d+|2nd\s*Season|3rd\s*Season|Part\s*\d+)$/i, "").trim();
+                imdbId = await this.searchCinemetaImdb(baseEnglish, anime.seasonYear || year, type);
+                if (imdbId) {
+                    cinemetaMeta = await this.fetchCinemetaInfo(imdbId, type);
+                }
+            }
+
             const id = imdbId || `anilist_${anime.id}`;
-
-            const kitsuResolved = fribbItem && fribbItem.kitsu_id ? `kitsu:${fribbItem.kitsu_id}` : (await fromAnilist.resolveKitsu());
-            let kitsuAttrs: any = null;
-            if (kitsuResolved) {
-                kitsuAttrs = await this.fetchKitsuInfo(kitsuResolved);
-            }
-
-            const malId = extraInfo.idMal || (fribbItem && fribbItem.mal_id);
-            const hasEnglishYet = Boolean(
-                anime.title.english ||
-                (cinemetaMeta && cinemetaMeta.name) ||
-                (kitsuAttrs && kitsuAttrs.titles && (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us))
-            );
-            const hasBannerYet = Boolean(
-                imdbId ||
-                anime.bannerImage ||
-                (kitsuAttrs && kitsuAttrs.coverImage && (kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large))
-            );
-
-            let jikanData: any = null;
-            if ((!hasEnglishYet || !hasBannerYet) && typeof malId === "number") {
-                jikanData = await this.fetchJikanInfo(malId);
-            }
-
-            // 1. Judul Bahasa Inggris
-            const kitsuEnglish = kitsuAttrs && kitsuAttrs.titles ? (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us) : undefined;
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
-            const jikanEnglish = jikanData && typeof jikanData.title_english === "string" ? jikanData.title_english : undefined;
-            const synonymEnglish = this.pickEnglishFromSynonyms(extraInfo.synonyms, anime.title.romaji);
-
             const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
 
-            // 2. Prioritaskan Backdrop 16:9 Asli (Metahub/Cinemeta) SEBELUM AniList banner strip agar tidak di-zoom TV
+            // 3. Prioritaskan Backdrop 16:9 Asli (Metahub/Cinemeta) SEBELUM AniList banner strip
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
             let background: string | undefined = undefined;
 
@@ -366,7 +405,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "35";
+        const minor = parts[1] || "36";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -509,7 +548,7 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.35.0",
+            version: "1.36.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
