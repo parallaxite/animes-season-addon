@@ -279,7 +279,7 @@ export class Catalog {
             const englishCandidate = anime.title.english || kitsuEnglish || jikanEnglish || synonymEnglish;
             const searchName = englishCandidate || anime.title.romaji;
 
-            // 2. Cari ID IMDb memakai judul Inggris
+            // 2. Cari ID IMDb memakai judul Inggris (untuk fallback & aset logo/backdrop HD)
             const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbImdb = fribbItem && typeof fribbItem.imdb_id === "string" && fribbItem.imdb_id.startsWith("tt") ? fribbItem.imdb_id : undefined;
 
@@ -304,9 +304,9 @@ export class Catalog {
                 }
             }
 
-            // Urutan ID: IMDb -> TMDB -> Kitsu
+            // Urutan prioritas ID: TMDB dulu (agar Season 2+ lengkap thumbnail), lalu IMDb, lalu Kitsu
             const fribbTmdb = fribbItem && fribbItem.themoviedb_id ? `tmdb:${fribbItem.themoviedb_id}` : undefined;
-            const id = imdbId || fribbTmdb || kitsuResolved;
+            const id = fribbTmdb || imdbId || kitsuResolved;
             if (!id) continue;
 
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
@@ -398,7 +398,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "38";
+        const minor = parts[1] || "39";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -541,7 +541,7 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.38.0",
+            version: "1.39.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
