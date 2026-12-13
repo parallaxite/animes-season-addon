@@ -47,7 +47,7 @@ export class Catalog {
         await fs.writeFile(
             this.pathFile,
             JSON.stringify({
-                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tmdb:") || m.id.startsWith("tt") || m.id.startsWith("kitsu")))
+                metas: this.metas.filter((m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("kitsu")))
             }, null, 2)
         );
     }
@@ -61,16 +61,37 @@ export class Catalog {
             .trim();
     }
 
-    private async isValidAnimeImdb(imdbId: string, type: TitleType): Promise<boolean> {
+    private async isImageReachable(url?: string): Promise<boolean> {
+        if (!url) return false;
+        try {
+            const res = await (globalThis as any).fetch(url, { method: "HEAD" });
+            return Boolean(res && res.ok);
+        } catch {
+            return false;
+        }
+    }
+
+    private async fetchCinemetaInfo(imdbId: string, type: TitleType): Promise<any> {
         try {
             const stremioType = type === "movie" ? "movie" : "series";
             const res = await (globalThis as any).fetch(`https://v3-cinemeta.strem.io/meta/${stremioType}/${imdbId}.json`);
-            if (!res || !res.ok) return false;
+            if (!res || !res.ok) return null;
             const json = await res.json();
-            const genres = json && json.meta && json.meta.genres;
-            return Array.isArray(genres) && genres.includes("Animation");
+            return json && json.meta ? json.meta : null;
         } catch {
-            return false;
+            return null;
+        }
+    }
+
+    private async fetchKitsuInfo(kitsuId: number | string): Promise<any> {
+        try {
+            const cleanId = String(kitsuId).replace("kitsu:", "");
+            const res = await (globalThis as any).fetch(`https://kitsu.io/api/edge/anime/${cleanId}`);
+            if (!res || !res.ok) return null;
+            const json = await res.json();
+            return json && json.data && json.data.attributes ? json.data.attributes : null;
+        } catch {
+            return null;
         }
     }
 
@@ -103,46 +124,69 @@ export class Catalog {
         }
 
         for (const anime of results) {
-            const originalName = anime.title.english || anime.title.romaji;
-            const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, originalName, anime.seasonYear, type, Stremio.removeSeasonDetails);
+            const searchName = anime.title.english || anime.title.romaji;
+            const fromAnilist = new IdResolver(IdSource.ANILIST, anime.id, searchName, anime.seasonYear, type, Stremio.removeSeasonDetails);
             const fribbItem = cachedFribbLookup[anime.id];
-
-            let resolvedId: string | undefined;
-
-            if (fribbItem && typeof fribbItem.themoviedb_id === "number") {
-                try {
-                    const tmdbRes = await (globalThis as any).fetch(`https://94c8cb9f702d-tmdb-addon.baby-beamup.club/meta/series/tmdb:${fribbItem.themoviedb_id}.json`);
-                    if (tmdbRes && tmdbRes.ok) {
-                        const tmdbJson = await tmdbRes.json();
-                        if (tmdbJson && tmdbJson.meta && tmdbJson.meta.id && tmdbJson.meta.name) {
-                            resolvedId = `tmdb:${fribbItem.themoviedb_id}`;
-                        }
-                    }
-                } catch {
-                    // Lanjut ke fallback IMDb/Kitsu
-                }
-            }
 
             const fribbImdb = fribbItem && typeof fribbItem.imdb_id === "string" && fribbItem.imdb_id.startsWith("tt") ? fribbItem.imdb_id : undefined;
             let imdbId: string | undefined = fribbImdb || (await fromAnilist.resolveImdb());
+            let cinemetaMeta: any = null;
+
             if (imdbId && imdbId.startsWith("tt")) {
-                const isAnime = await this.isValidAnimeImdb(imdbId, type);
+                cinemetaMeta = await this.fetchCinemetaInfo(imdbId, type);
+                const genres = cinemetaMeta && cinemetaMeta.genres;
+                const isAnime = Array.isArray(genres) && genres.includes("Animation");
                 if (!isAnime) {
                     imdbId = undefined;
+                    cinemetaMeta = null;
                 }
             }
 
-            const id = resolvedId || imdbId || (await fromAnilist.resolveKitsu());
+            const kitsuResolved = fribbItem && fribbItem.kitsu_id ? `kitsu:${fribbItem.kitsu_id}` : (await fromAnilist.resolveKitsu());
+            const id = imdbId || kitsuResolved;
             if (!id) continue;
 
+            // Ambil data Kitsu jika judul Inggris atau banner widescreen belum tersedia
+            let kitsuAttrs: any = null;
+            const needsEnglishTitle = !anime.title.english;
+            const needsBanner = !anime.bannerImage && !(cinemetaMeta && cinemetaMeta.background);
+
+            if ((needsEnglishTitle || needsBanner) && kitsuResolved) {
+                kitsuAttrs = await this.fetchKitsuInfo(kitsuResolved);
+            }
+
+            // 1. Prioritaskan Judul Bahasa Inggris
+            const kitsuEnglish = kitsuAttrs && kitsuAttrs.titles ? (kitsuAttrs.titles.en || kitsuAttrs.titles.en_us) : undefined;
+            const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
+            const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || anime.title.romaji;
+
+            // 2. Prioritaskan Background Widescreen Resolusi Tinggi (Anti-Buram)
+            let background: string | undefined = anime.bannerImage || undefined;
+
+            if (!background && cinemetaMeta && cinemetaMeta.background) {
+                if (await this.isImageReachable(cinemetaMeta.background)) {
+                    background = cinemetaMeta.background;
+                }
+            }
+
+            if (!background && kitsuAttrs && kitsuAttrs.coverImage) {
+                background = kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large || undefined;
+            }
+
+            if (!background && imdbId) {
+                const largeMetahubBg = `https://images.metahub.space/background/large/${imdbId}/img`;
+                if (await this.isImageReachable(largeMetahubBg)) {
+                    background = largeMetahubBg;
+                }
+            }
+
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
-            const background = anime.bannerImage || (imdbId ? "https://images.metahub.space/background/medium/" + imdbId + "/img" : undefined);
-            const logo = imdbId ? "https://images.metahub.space/logo/medium/" + imdbId + "/img" : undefined;
+            const logo = imdbId ? `https://images.metahub.space/logo/medium/${imdbId}/img` : undefined;
 
             const catalogMeta: Meta = {
                 id,
                 type,
-                name: originalName,
+                name: displayName,
                 poster,
                 background,
                 logo,
@@ -184,7 +228,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "28";
+        const minor = parts[1] || "30";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -276,7 +320,7 @@ export class Manifest implements AbstractManifest {
             resources: ["catalog"],
             types: ["series"],
             catalogs: this.catalogs,
-            idPrefixes: ["tmdb:", "tt", "kitsu"],
+            idPrefixes: ["tt", "kitsu"],
             lastUpdatedAt: this.lastUpdatedAt,
         }, null, 2));
     }
@@ -319,7 +363,7 @@ export class Manifest implements AbstractManifest {
             obj.logo,
             ["catalog"],
             ["series"],
-            ["tmdb:", "tt", "kitsu"],
+            ["tt", "kitsu"],
             obj.catalogs,
             obj ? obj.lastUpdatedAt : undefined
         );
@@ -327,14 +371,14 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.30.0",
+            version: "1.31.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
             resources: ["catalog"],
             types: ["series"],
             catalogs: [],
-            idPrefixes: ["tmdb:", "tt", "kitsu"]
+            idPrefixes: ["tt", "kitsu"]
           } as AbstractManifest);
     }
     static async fromFile(filePath: string) : Promise<Manifest> {
