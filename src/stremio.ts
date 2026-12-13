@@ -30,6 +30,7 @@ export type ActiveSeasonTarget = {
 }
 
 let cachedFribbLookup: any = null;
+let cachedImdbToTmdb: any = null;
 
 export class Catalog {
     private metas: Meta[] = [];
@@ -54,6 +55,12 @@ export class Catalog {
                 metas: validMetas
             }, null, 2)
         );
+    }
+
+    private getTmdbApiKey(): string | undefined {
+        const env = (globalThis as any).process && (globalThis as any).process.env;
+        const key = env && typeof env.TMDB_API_KEY === "string" ? env.TMDB_API_KEY.trim() : "";
+        return key || undefined;
     }
 
     private cleanDescription(description?: string): string {
@@ -163,6 +170,88 @@ export class Catalog {
         return undefined;
     }
 
+    private async resolveTmdbViaApi(
+        imdbId: string | undefined,
+        titles: string[],
+        year: number,
+        type: TitleType
+    ): Promise<number | undefined> {
+        const apiKey = this.getTmdbApiKey();
+        if (!apiKey) return undefined;
+
+        const isMovie = type === "movie";
+
+        // 1. Jalur paling akurat: cari langsung di TMDB menggunakan ID IMDb
+        if (imdbId && imdbId.startsWith("tt")) {
+            try {
+                const findUrl = `https://api.themoviedb.org/3/find/${encodeURIComponent(imdbId)}?external_source=imdb_id&api_key=${encodeURIComponent(apiKey)}`;
+                const res = await (globalThis as any).fetch(findUrl);
+                if (res && res.ok) {
+                    const data = await res.json();
+                    const list = isMovie ? data.movie_results : data.tv_results;
+                    if (Array.isArray(list) && list.length > 0 && typeof list[0].id === "number") {
+                        return list[0].id;
+                    }
+                }
+            } catch {
+                // Lanjut ke pencarian judul
+            }
+        }
+
+        // 2. Fallback pencarian judul khusus Anime Jepang (genre 16 + origin JP)
+        const endpoint = isMovie ? "movie" : "tv";
+        const uniqueTitles = Array.from(new Set(titles.filter((t) => typeof t === "string" && t.trim().length > 0)));
+
+        for (const rawTitle of uniqueTitles) {
+            const cleanTitle = rawTitle
+                .replace(/\s*(Season\s*\d+|2nd\s*Season|3rd\s*Season|4th\s*Season|Part\s*\d+|Cour\s*\d+)$/i, "")
+                .trim();
+            if (!cleanTitle) continue;
+
+            try {
+                const searchUrl = `https://api.themoviedb.org/3/search/${endpoint}?query=${encodeURIComponent(cleanTitle)}&include_adult=false&api_key=${encodeURIComponent(apiKey)}`;
+                const res = await (globalThis as any).fetch(searchUrl);
+                if (!res || !res.ok) continue;
+
+                const data = await res.json();
+                const results = data && Array.isArray(data.results) ? data.results : [];
+                const targetNorm = cleanTitle.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+                // Filter kandidat yang memiliki genre Animation (16)
+                const animeCandidates = results.filter((r: any) => Array.isArray(r.genre_ids) && r.genre_ids.includes(16));
+                if (animeCandidates.length === 0) continue;
+
+                // Prioritas A: Cocok judul persis + tahun rilis (untuk serial baru)
+                for (const item of animeCandidates) {
+                    const nameNorm = String(item.name || item.title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+                    const origNorm = String(item.original_name || item.original_title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+                    const dateStr = String(item.first_air_date || item.release_date || "");
+                    const itemYear = dateStr ? Number.parseInt(dateStr.slice(0, 4)) : 0;
+                    const yearOk = !year || !itemYear || Math.abs(itemYear - year) <= 1;
+
+                    if (yearOk && (nameNorm === targetNorm || origNorm === targetNorm)) {
+                        return item.id;
+                    }
+                }
+
+                // Prioritas B: Untuk sekuel (Season 2+), tahun pertama tayang di TMDB lebih lama dari tahun season ini
+                for (const item of animeCandidates) {
+                    const nameNorm = String(item.name || item.title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+                    const origNorm = String(item.original_name || item.original_title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+                    const isJp = Array.isArray(item.origin_country) ? item.origin_country.includes("JP") : item.original_language === "ja";
+
+                    if (isJp && (nameNorm === targetNorm || origNorm === targetNorm)) {
+                        return item.id;
+                    }
+                }
+            } catch {
+                // Coba kandidat judul berikutnya
+            }
+        }
+
+        return undefined;
+    }
+
     private async fetchKitsuInfo(kitsuId: number | string): Promise<any> {
         try {
             const cleanId = String(kitsuId).replace("kitsu:", "");
@@ -230,6 +319,7 @@ export class Catalog {
 
         if (!cachedFribbLookup) {
             cachedFribbLookup = {};
+            cachedImdbToTmdb = {};
             try {
                 const res = await (globalThis as any).fetch("https://raw.githubusercontent.com/Fribb/anime-lists/master/anime-list-full.json");
                 if (res && res.ok) {
@@ -238,6 +328,9 @@ export class Catalog {
                         for (const item of list) {
                             if (item && typeof item.anilist_id === "number") {
                                 cachedFribbLookup[item.anilist_id] = item;
+                            }
+                            if (item && typeof item.imdb_id === "string" && item.imdb_id.startsWith("tt") && item.themoviedb_id) {
+                                cachedImdbToTmdb[item.imdb_id] = item.themoviedb_id;
                             }
                         }
                     }
@@ -304,15 +397,28 @@ export class Catalog {
                 }
             }
 
-            // Urutan ID: IMDb -> TMDB -> Kitsu
-            const fribbTmdb = fribbItem && fribbItem.themoviedb_id ? `tmdb:${fribbItem.themoviedb_id}` : undefined;
-            const id = imdbId || fribbTmdb || kitsuResolved;
+            // 3. Resolusi TMDB ID (Fribb -> IMDb Bridge -> Live TMDB API via Secret)
+            const directTmdb = fribbItem && fribbItem.themoviedb_id ? fribbItem.themoviedb_id : undefined;
+            const mappedTmdb = !directTmdb && imdbId && cachedImdbToTmdb ? cachedImdbToTmdb[imdbId] : undefined;
+            let resolvedTmdbNum: number | undefined = directTmdb || mappedTmdb;
+
+            if (!resolvedTmdbNum) {
+                resolvedTmdbNum = await this.resolveTmdbViaApi(
+                    imdbId,
+                    [englishCandidate || "", anime.title.romaji || ""],
+                    anime.seasonYear || year,
+                    type
+                );
+            }
+
+            const tmdbId = resolvedTmdbNum ? `tmdb:${resolvedTmdbNum}` : undefined;
+            const id = tmdbId || imdbId || kitsuResolved;
             if (!id) continue;
 
             const cinemetaEnglish = cinemetaMeta && typeof cinemetaMeta.name === "string" ? cinemetaMeta.name : undefined;
             const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
 
-            // 3. Prioritaskan Backdrop 16:9 Asli (Metahub/Cinemeta) SEBELUM AniList banner strip
+            // 4. Prioritaskan Backdrop 16:9 Asli (Metahub/Cinemeta) SEBELUM AniList banner strip
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
             let background: string | undefined = undefined;
 
@@ -398,7 +504,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "38";
+        const minor = parts[1] || "41";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -541,7 +647,7 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.38.0",
+            version: "1.41.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
