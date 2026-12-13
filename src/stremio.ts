@@ -172,7 +172,6 @@ export class Catalog {
             if (typeof syn !== "string") continue;
             const trimmed = syn.trim();
             if (!trimmed || trimmed.toLowerCase() === romajiLower) continue;
-            // Pastikan huruf Latin/Inggris (bukan Kanji/Kana/Hangul/Hanzi) dan mengandung kata umum Inggris
             const isAscii = /^[\x20-\x7E]+$/.test(trimmed);
             const hasEnglishWord = /\b(the|of|in|to|a|an|my|is|for|with|and|from|as|into|reincarnated|world|life|magic|hero|girl|boy|villainess|dungeon|academy|story|chronicles|tales)\b/i.test(trimmed);
             if (isAscii && hasEnglishWord) {
@@ -237,13 +236,11 @@ export class Catalog {
             const id = imdbId || kitsuResolved;
             if (!id) continue;
 
-            // Ambil data Kitsu bila diperlukan
             let kitsuAttrs: any = null;
             if (kitsuResolved) {
                 kitsuAttrs = await this.fetchKitsuInfo(kitsuResolved);
             }
 
-            // Cek apakah butuh data Jikan (MAL) untuk judul Inggris atau trailer widescreen
             const malId = extraInfo.idMal || (fribbItem && fribbItem.mal_id);
             const hasEnglishYet = Boolean(
                 anime.title.english ||
@@ -252,7 +249,6 @@ export class Catalog {
             );
             const hasBannerYet = Boolean(
                 anime.bannerImage ||
-                (cinemetaMeta && cinemetaMeta.background) ||
                 (kitsuAttrs && kitsuAttrs.coverImage && (kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large))
             );
 
@@ -269,19 +265,9 @@ export class Catalog {
 
             const displayName = anime.title.english || cinemetaEnglish || kitsuEnglish || jikanEnglish || synonymEnglish || anime.title.romaji;
 
-            // 2. Gambar Latar Widescreen 16:9 Tajam (Anti-Buram)
+            // 2. Gambar Latar Widescreen HD (Hindari /medium/ yang buram di TV)
             const poster = anime.coverImage.extraLarge || anime.coverImage.large || anime.coverImage.medium;
             let background: string | undefined = anime.bannerImage || undefined;
-
-            if (!background && cinemetaMeta && cinemetaMeta.background) {
-                if (await this.isImageReachable(cinemetaMeta.background)) {
-                    background = cinemetaMeta.background;
-                }
-            }
-
-            if (!background && kitsuAttrs && kitsuAttrs.coverImage) {
-                background = kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large || undefined;
-            }
 
             if (!background && imdbId) {
                 const largeMetahubBg = `https://images.metahub.space/background/large/${imdbId}/img`;
@@ -290,7 +276,19 @@ export class Catalog {
                 }
             }
 
-            // Cek HD key visual dari YouTube PV Trailer (AniList / Kitsu / MAL)
+            if (!background && cinemetaMeta && typeof cinemetaMeta.background === "string") {
+                const upgradedBg = cinemetaMeta.background.replace("/background/medium/", "/background/large/");
+                if (await this.isImageReachable(upgradedBg)) {
+                    background = upgradedBg;
+                } else if (await this.isImageReachable(cinemetaMeta.background)) {
+                    background = cinemetaMeta.background;
+                }
+            }
+
+            if (!background && kitsuAttrs && kitsuAttrs.coverImage) {
+                background = kitsuAttrs.coverImage.original || kitsuAttrs.coverImage.large || undefined;
+            }
+
             if (!background) {
                 const anilistYt = extraInfo.trailer && extraInfo.trailer.site === "youtube" ? extraInfo.trailer.id : undefined;
                 const kitsuYt = kitsuAttrs && kitsuAttrs.youtubeVideoId ? kitsuAttrs.youtubeVideoId : undefined;
@@ -298,12 +296,11 @@ export class Catalog {
                 background = await this.resolveYoutubeBanner(anilistYt || kitsuYt || jikanYt);
             }
 
-            // Fallback terakhir: bingkai poster HD ke kanvas widescreen 1920x1080 agar TV tidak pernah menarik/memburamkan gambar
             if (!background && poster) {
                 background = `https://wsrv.nl/?url=${encodeURIComponent(poster)}&w=1920&h=1080&fit=contain&bg=0b0d14`;
             }
 
-            const logo = imdbId ? `https://images.metahub.space/logo/medium/${imdbId}/img` : undefined;
+            const logo = imdbId ? `https://images.metahub.space/logo/large/${imdbId}/img` : undefined;
 
             const catalogMeta: Meta = {
                 id,
@@ -350,7 +347,7 @@ export class Manifest implements AbstractManifest {
     bumpPatchVersion() {
         const parts = this.version.split(".");
         const major = parts[0] || "1";
-        const minor = parts[1] || "32";
+        const minor = parts[1] || "33";
         const patch = Number.parseInt(parts[2] || "0") + 1;
         this.version = major + "." + minor + "." + patch;
     }
@@ -493,7 +490,7 @@ export class Manifest implements AbstractManifest {
     static default(pathFile: string) : Manifest {
         return Manifest.fromObject(pathFile, {
             id: "animes-season-addon",
-            version: "1.32.0",
+            version: "1.33.0",
             name: "Animes' season",
             description: "A catalog addon for the latest anime seasons",
             logo: "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
