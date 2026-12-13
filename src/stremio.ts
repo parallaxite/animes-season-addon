@@ -46,7 +46,7 @@ export class Catalog {
 
     async writeToFile() {
         const validMetas = this.metas.filter(
-            (m) => m && m.id && (m.id.startsWith("tt") || m.id.startsWith("tmdb:") || m.id.startsWith("kitsu"))
+            (m) => m && m.id && (m.id.startsWith("tt") || /^tmdb:\d+$/.test(m.id) || m.id.startsWith("kitsu"))
         );
 
         await fs.writeFile(
@@ -55,6 +55,23 @@ export class Catalog {
                 metas: validMetas
             }, null, 2)
         );
+    }
+
+    private extractValidTmdbId(raw: any): number | undefined {
+        if (typeof raw === "number" && Number.isFinite(raw) && raw > 0) {
+            return raw;
+        }
+        if (typeof raw === "string" && /^\d+$/.test(raw.trim())) {
+            const num = Number.parseInt(raw.trim(), 10);
+            return num > 0 ? num : undefined;
+        }
+        if (Array.isArray(raw)) {
+            for (const entry of raw) {
+                const valid = this.extractValidTmdbId(entry);
+                if (valid) return valid;
+            }
+        }
+        return undefined;
     }
 
     private getTmdbApiKey(): string | undefined {
@@ -170,6 +187,29 @@ export class Catalog {
         return undefined;
     }
 
+    private generateTitleVariants(titles: string[]): string[] {
+        const variants = new Set<string>();
+        for (const raw of titles) {
+            if (typeof raw !== "string") continue;
+            const trimmed = raw.trim();
+            if (!trimmed) continue;
+            variants.add(trimmed);
+
+            // Hapus embel-embel Season / Part / Cour / Roman numerals di akhir
+            const strippedSeason = trimmed
+                .replace(/[:\-–—]?\s*(Season\s*\d+|2nd\s*Season|3rd\s*Season|4th\s*Season|5th\s*Season|Final\s*Season|Part\s*\d+|Cour\s*\d+|II|III|IV|V|\d+)$/i, "")
+                .trim();
+            if (strippedSeason) variants.add(strippedSeason);
+
+            // Ambil judul utama sebelum titik dua jika panjang (misal "Title: Subtitle Season 2")
+            if (strippedSeason.includes(":")) {
+                const beforeColon = strippedSeason.split(":")[0].trim();
+                if (beforeColon.length >= 4) variants.add(beforeColon);
+            }
+        }
+        return Array.from(variants);
+    }
+
     private async resolveTmdbViaApi(
         imdbId: string | undefined,
         titles: string[],
@@ -189,8 +229,9 @@ export class Catalog {
                 if (res && res.ok) {
                     const data = await res.json();
                     const list = isMovie ? data.movie_results : data.tv_results;
-                    if (Array.isArray(list) && list.length > 0 && typeof list[0].id === "number") {
-                        return list[0].id;
+                    if (Array.isArray(list) && list.length > 0) {
+                        const validId = this.extractValidTmdbId(list[0].id);
+                        if (validId) return validId;
                     }
                 }
             } catch {
@@ -198,16 +239,11 @@ export class Catalog {
             }
         }
 
-        // 2. Fallback pencarian judul khusus Anime Jepang (genre 16 + origin JP)
+        // 2. Fallback pencarian judul khusus Anime Jepang
         const endpoint = isMovie ? "movie" : "tv";
-        const uniqueTitles = Array.from(new Set(titles.filter((t) => typeof t === "string" && t.trim().length > 0)));
+        const searchVariants = this.generateTitleVariants(titles);
 
-        for (const rawTitle of uniqueTitles) {
-            const cleanTitle = rawTitle
-                .replace(/\s*(Season\s*\d+|2nd\s*Season|3rd\s*Season|4th\s*Season|Part\s*\d+|Cour\s*\d+)$/i, "")
-                .trim();
-            if (!cleanTitle) continue;
-
+        for (const cleanTitle of searchVariants) {
             try {
                 const searchUrl = `https://api.themoviedb.org/3/search/${endpoint}?query=${encodeURIComponent(cleanTitle)}&include_adult=false&api_key=${encodeURIComponent(apiKey)}`;
                 const res = await (globalThis as any).fetch(searchUrl);
@@ -217,11 +253,14 @@ export class Catalog {
                 const results = data && Array.isArray(data.results) ? data.results : [];
                 const targetNorm = cleanTitle.toLowerCase().replace(/[^a-z0-9]/g, "");
 
-                // Filter kandidat yang memiliki genre Animation (16)
-                const animeCandidates = results.filter((r: any) => Array.isArray(r.genre_ids) && r.genre_ids.includes(16));
+                const animeCandidates = results.filter((r: any) => {
+                    const hasAnimGenre = Array.isArray(r.genre_ids) && r.genre_ids.includes(16);
+                    const isJp = Array.isArray(r.origin_country) ? r.origin_country.includes("JP") : r.original_language === "ja";
+                    return hasAnimGenre || isJp;
+                });
                 if (animeCandidates.length === 0) continue;
 
-                // Prioritas A: Cocok judul persis + tahun rilis (untuk serial baru)
+                // Prioritas A: Cocok judul persis + tahun rilis
                 for (const item of animeCandidates) {
                     const nameNorm = String(item.name || item.title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
                     const origNorm = String(item.original_name || item.original_title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -230,18 +269,20 @@ export class Catalog {
                     const yearOk = !year || !itemYear || Math.abs(itemYear - year) <= 1;
 
                     if (yearOk && (nameNorm === targetNorm || origNorm === targetNorm)) {
-                        return item.id;
+                        const validId = this.extractValidTmdbId(item.id);
+                        if (validId) return validId;
                     }
                 }
 
-                // Prioritas B: Untuk sekuel (Season 2+), tahun pertama tayang di TMDB lebih lama dari tahun season ini
+                // Prioritas B: Cocok judul persis untuk sekuel (tahun tayang season 1 lebih lama dari tahun season ini)
                 for (const item of animeCandidates) {
                     const nameNorm = String(item.name || item.title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
                     const origNorm = String(item.original_name || item.original_title || "").toLowerCase().replace(/[^a-z0-9]/g, "");
                     const isJp = Array.isArray(item.origin_country) ? item.origin_country.includes("JP") : item.original_language === "ja";
 
                     if (isJp && (nameNorm === targetNorm || origNorm === targetNorm)) {
-                        return item.id;
+                        const validId = this.extractValidTmdbId(item.id);
+                        if (validId) return validId;
                     }
                 }
             } catch {
@@ -329,8 +370,9 @@ export class Catalog {
                             if (item && typeof item.anilist_id === "number") {
                                 cachedFribbLookup[item.anilist_id] = item;
                             }
-                            if (item && typeof item.imdb_id === "string" && item.imdb_id.startsWith("tt") && item.themoviedb_id) {
-                                cachedImdbToTmdb[item.imdb_id] = item.themoviedb_id;
+                            const validTmdb = this.extractValidTmdbId(item && item.themoviedb_id);
+                            if (item && typeof item.imdb_id === "string" && item.imdb_id.startsWith("tt") && validTmdb) {
+                                cachedImdbToTmdb[item.imdb_id] = validTmdb;
                             }
                         }
                     }
@@ -340,6 +382,7 @@ export class Catalog {
             }
         }
 
+        let addedCount = 0;
         for (const anime of results) {
             const fribbItem = cachedFribbLookup[anime.id];
             const extraInfo = anilistExtraMap[anime.id] || {};
@@ -397,9 +440,9 @@ export class Catalog {
                 }
             }
 
-            // 3. Resolusi TMDB ID (Fribb -> IMDb Bridge -> Live TMDB API via Secret)
-            const directTmdb = fribbItem && fribbItem.themoviedb_id ? fribbItem.themoviedb_id : undefined;
-            const mappedTmdb = !directTmdb && imdbId && cachedImdbToTmdb ? cachedImdbToTmdb[imdbId] : undefined;
+            // 3. Resolusi TMDB ID (Fribb Validated -> IMDb Bridge -> Live TMDB API via Secret)
+            const directTmdb = this.extractValidTmdbId(fribbItem && fribbItem.themoviedb_id);
+            const mappedTmdb = !directTmdb && imdbId && cachedImdbToTmdb ? this.extractValidTmdbId(cachedImdbToTmdb[imdbId]) : undefined;
             let resolvedTmdbNum: number | undefined = directTmdb || mappedTmdb;
 
             if (!resolvedTmdbNum) {
@@ -472,7 +515,9 @@ export class Catalog {
             };
 
             this.addMeta(catalogMeta);
+            addedCount++;
         }
+        console.log(`[${season} ${year}] AniList: ${results.length}, Saved: ${addedCount}`);
     }
 }
 
