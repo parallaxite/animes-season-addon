@@ -152,6 +152,7 @@ export class Catalog {
             const videos: any[] = [];
             let maxTmdbSeason = 0;
             let latestTmdbTime = 0;
+            const nowMs = Date.now();
 
             for (const s of regularSeasons) {
                 const sNum = s.season_number;
@@ -173,11 +174,14 @@ export class Catalog {
                 for (const ep of episodes) {
                     if (!ep || typeof ep.episode_number !== "number") continue;
                     let releasedIso: string | undefined = undefined;
+                    let isAired = false;
+
                     if (ep.air_date) {
                         const parsed = Date.parse(`${ep.air_date}T00:00:00.000Z`);
                         if (!Number.isNaN(parsed)) {
                             releasedIso = new Date(parsed).toISOString();
                             if (parsed > latestTmdbTime) latestTmdbTime = parsed;
+                            isAired = parsed <= nowMs;
                         }
                     }
 
@@ -188,7 +192,7 @@ export class Catalog {
                         episode: ep.episode_number,
                         released: releasedIso,
                         overview: ep.overview || undefined,
-                        thumbnail: ep.still_path ? `https://image.tmdb.org/t/p/w500${ep.still_path}` : undefined,
+                        thumbnail: (isAired && ep.still_path) ? `https://image.tmdb.org/t/p/w500${ep.still_path}` : undefined,
                     });
                 }
             }
@@ -196,30 +200,28 @@ export class Catalog {
             // Cek apakah AniList punya season/sekuel lebih baru yang belum dibuatkan tab-nya di TMDB
             const anilistReleaseIso = this.buildAnilistReleaseIso(anime);
             const explicitSeason = this.detectExplicitSeasonNumber(titles);
+            const anilistTime = anilistReleaseIso ? Date.parse(anilistReleaseIso) : Number.NaN;
+            const sixtyDaysMs = 60 * 24 * 60 * 60 * 1000;
 
-            if (anilistReleaseIso) {
-                const anilistTime = Date.parse(anilistReleaseIso);
-                const sixtyDaysMs = 60 * 24 * 60 * 60 * 1000;
-                const isNewerThanTmdb =
-                    !Number.isNaN(anilistTime) &&
-                    (maxTmdbSeason === 0 || anilistTime > latestTmdbTime + sixtyDaysMs);
-                const hasHigherExplicitSeason =
-                    typeof explicitSeason === "number" && explicitSeason > maxTmdbSeason;
+            const isNewerThanTmdb =
+                !Number.isNaN(anilistTime) &&
+                (maxTmdbSeason === 0 || anilistTime > latestTmdbTime + sixtyDaysMs);
+            const hasHigherExplicitSeason =
+                typeof explicitSeason === "number" && explicitSeason > maxTmdbSeason;
 
-                if (isNewerThanTmdb || hasHigherExplicitSeason) {
-                    const targetSeasonNum = hasHigherExplicitSeason ? explicitSeason! : maxTmdbSeason + 1;
-                    videos.push({
-                        id: `tmdb:${tmdbNum}:${targetSeasonNum}:1`,
-                        title: "Episode 1",
-                        season: targetSeasonNum,
-                        episode: 1,
-                        released: anilistReleaseIso,
-                        overview: this.cleanDescription(anime.description) || "Upcoming season scheduled on AniList.",
-                    });
-                } else if (videos.length === 1 && !videos[0].released) {
-                    // Jika TMDB sudah punya Season 1 Episode 1 tapi tanggal rilisnya masih kosong, isi dari AniList
-                    videos[0].released = anilistReleaseIso;
-                }
+            if (isNewerThanTmdb || hasHigherExplicitSeason) {
+                const targetSeasonNum = hasHigherExplicitSeason ? explicitSeason! : maxTmdbSeason + 1;
+                const fallbackFutureIso = `${anime.seasonYear || new Date().getFullYear() + 1}-01-01T00:00:00.000Z`;
+                videos.push({
+                    id: `tmdb:${tmdbNum}:${targetSeasonNum}:1`,
+                    title: anilistReleaseIso ? "Episode 1" : "Episode 1 (TBA)",
+                    season: targetSeasonNum,
+                    episode: 1,
+                    released: anilistReleaseIso || fallbackFutureIso,
+                    overview: this.cleanDescription(anime.description) || "Upcoming season scheduled on AniList.",
+                });
+            } else if (videos.length === 1 && !videos[0].released && anilistReleaseIso) {
+                videos[0].released = anilistReleaseIso;
             }
 
             const tmdbBackdrop = tvData.backdrop_path
