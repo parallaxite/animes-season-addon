@@ -122,11 +122,12 @@
         "season": 1,
         "episode": 11,
         "released": "2026-12-13T00:00:00.000Z",
+        "overview": "Pia's search starts to gain traction when she discovers the likely source of the mysterious poisonous powder.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/n8beOySnLMbXZHreub1ZMBdH2t3.jpg"
       },
       {
         "id": "tmdb:303060:1:12",
-        "title": "Episode 12",
+        "title": "A Non-Otome Game Happy Ending",
         "season": 1,
         "episode": 12,
         "released": "2026-12-20T00:00:00.000Z"

@@ -91,7 +91,8 @@
         "title": "Legacy News",
         "season": 1,
         "episode": 8,
-        "released": "2026-12-14T00:00:00.000Z"
+        "released": "2026-12-14T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2mATfGAiskI8bf1fw6jYED8zacA.jpg"
       },
       {
         "id": "tmdb:297903:1:9",

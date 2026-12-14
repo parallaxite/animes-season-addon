@@ -15,7 +15,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "6.8",
+    "imdbRating": "7.0",
     "cast": [
       "Souhei Horikane",
       "Ikumi Hasegawa",
@@ -114,11 +114,12 @@
         "season": 1,
         "episode": 10,
         "released": "2026-12-13T00:00:00.000Z",
+        "overview": "Makoto answers Sophia's summons, meets her little brother, Leonard, and tours the capital.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/zgejy0B964sg1jyskZ3VG7mq7Jj.jpg"
       },
       {
         "id": "tmdb:288588:1:11",
-        "title": "Episode 11",
+        "title": "Makoto Takatsuki Attends a Party",
         "season": 1,
         "episode": 11,
         "released": "2026-12-20T00:00:00.000Z"

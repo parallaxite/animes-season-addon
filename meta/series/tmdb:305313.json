@@ -122,7 +122,8 @@
         "season": 1,
         "episode": 11,
         "released": "2026-12-14T00:00:00.000Z",
-        "overview": "As Romelia begins to build her new port, the battle at the northern front intensifies."
+        "overview": "As Romelia begins to build her new port, the battle at the northern front intensifies.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/crpOKyB95ApEgrr884ahK1wyoP.jpg"
       },
       {
         "id": "tmdb:305313:1:12",

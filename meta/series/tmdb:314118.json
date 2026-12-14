@@ -26,15 +26,8 @@
         "id": "tmdb:314118:1:1",
         "title": "Episode 1",
         "season": 1,
-        "episode": 1
-      },
-      {
-        "id": "tmdb:314118:2:1",
-        "title": "Episode 1",
-        "season": 2,
         "episode": 1,
-        "released": "2027-01-01T00:00:00.000Z",
-        "overview": "The straitlaced and serious police inspector Isshiki has earned the respect of everyone around her, but lately, she hasn’t quite been herself at work. Whenever her coworker Rokutanda is around, she gets flustered and slips up! Having no experience with such complicated feelings, Isshiki decides to enter a pseudo-relationship with Rokutanda and figure out what this love thing is all about! (Source: Yen Press)"
+        "released": "2027-01-07T00:00:00.000Z"
       }
     ],
     "behaviorHints": {

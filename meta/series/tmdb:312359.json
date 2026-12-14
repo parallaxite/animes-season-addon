@@ -109,11 +109,13 @@
         "title": "Gold 'F'",
         "season": 1,
         "episode": 10,
-        "released": "2026-12-13T00:00:00.000Z"
+        "released": "2026-12-13T00:00:00.000Z",
+        "overview": "Thanks to his training, Goku transforms into \"Super Saiyan God Super Saiyan.\" However, even when facing the power of a god, Frieza's eerie smile never fades as he transforms into his further evolved, ultimate form!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iaXyuQLBqht9yo6io77jGW4qOSe.jpg"
       },
       {
         "id": "tmdb:312359:1:11",
-        "title": "Episode 11",
+        "title": "Climax 'F'",
         "season": 1,
         "episode": 11,
         "released": "2026-12-20T00:00:00.000Z"
