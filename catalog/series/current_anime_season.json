@@ -135,6 +135,22 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:326247",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+      "background": "https://images.metahub.space/background/large/tt43613803/img",
+      "logo": "https://images.metahub.space/logo/large/tt43613803/img",
+      "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself. Kamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of transfloration. Ready to give his body up for a payday, Kamiya is about to explore the limits of society’s waning humanity. (Source: VIZ Media)",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt38268282",
       "type": "series",
       "name": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
@@ -148,22 +164,6 @@
         "Drama",
         "Mystery",
         "Supernatural"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:326247",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
-      "background": "https://images.metahub.space/background/large/tt43613803/img",
-      "logo": "https://images.metahub.space/logo/large/tt43613803/img",
-      "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself. Kamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of transfloration. Ready to give his body up for a payday, Kamiya is about to explore the limits of society’s waning humanity. (Source: VIZ Media)",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller"
       ],
       "releaseInfo": "2026"
     },
@@ -365,6 +365,21 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:280042",
+      "type": "series",
+      "name": "A Wild Last Boss Appeared! Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
+      "background": "https://images.metahub.space/background/large/tt33258199/img",
+      "logo": "https://images.metahub.space/logo/large/tt33258199/img",
+      "description": "The second season of Yasei no Last Boss ga Arawareta!",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:117061",
       "type": "series",
       "name": "The Detective Is Already Dead Season 2",
@@ -378,21 +393,6 @@
         "Mystery",
         "Romance",
         "Supernatural"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:280042",
-      "type": "series",
-      "name": "A Wild Last Boss Appeared! Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
-      "background": "https://images.metahub.space/background/large/tt33258199/img",
-      "logo": "https://images.metahub.space/logo/large/tt33258199/img",
-      "description": "The second season of Yasei no Last Boss ga Arawareta!",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
       ],
       "releaseInfo": "2026"
     },

@@ -117,10 +117,12 @@
       },
       {
         "id": "tmdb:316694:1:11",
-        "title": "Episode 11",
+        "title": "So What's Wrong with Not Wanting to Let Anyone Die?",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-14T00:00:00.000Z"
+        "released": "2026-12-14T00:00:00.000Z",
+        "overview": "Akira finds he must make some difficult decisions if he wants to cope with Kignas's cruel harassment.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kQdy5CyYnL7SDEyTV4sMCnKTkgt.jpg"
       },
       {
         "id": "tmdb:316694:1:12",
