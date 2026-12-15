@@ -16,14 +16,7 @@
     "releaseInfo": "2025",
     "imdbRating": "8.2",
     "cast": [
-      "Yohei Azakami",
-      "Natsuki Hanae",
-      "Seiichiro Yamashita",
-      "Chiaki Kobayashi",
-      "Ryota Suzuki",
-      "Tatsuyuki Kobayashi",
-      "Mitsuru Miyamoto",
-      "Noriaki Sugiyama"
+      "Yohei Azakami"
     ],
     "videos": [
       {
@@ -103,8 +96,7 @@
         "title": "Episode 1",
         "season": 2,
         "episode": 1,
-        "released": "2026-12-23T00:00:00.000Z",
-        "overview": "The second season of Disney Twisted-Wonderland: THE ANIMATION."
+        "released": "2026-12-23T00:00:00.000Z"
       }
     ],
     "behaviorHints": {
