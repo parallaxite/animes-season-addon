@@ -120,11 +120,13 @@
         "title": "I Even Worked at a Haunted House!",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-15T00:00:00.000Z"
+        "released": "2026-12-15T00:00:00.000Z",
+        "overview": "Koharu works at a haunted house and meets Reiko. Sota and Rinka decide to go in the haunted house together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lxldxvVyGpB8XhZUJe4um6s2pmn.jpg"
       },
       {
         "id": "tmdb:316891:1:12",
-        "title": "Episode 12",
+        "title": "The Cold Sato-san is Only **** to Me",
         "season": 1,
         "episode": 12,
         "released": "2026-12-22T00:00:00.000Z"

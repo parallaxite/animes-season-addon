@@ -120,7 +120,8 @@
         "title": "Episode 11",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-16T00:00:00.000Z"
+        "released": "2026-12-16T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3o3Ua3DTvrByWbRjBRQGBGdmoFe.jpg"
       },
       {
         "id": "tmdb:321518:1:12",

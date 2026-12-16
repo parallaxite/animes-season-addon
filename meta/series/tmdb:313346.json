@@ -15,7 +15,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.9",
+    "imdbRating": "8.6",
     "cast": [
       "Daiki Yamashita",
       "Lynn",
@@ -119,10 +119,12 @@
       },
       {
         "id": "tmdb:313346:1:11",
-        "title": "Episode 11",
+        "title": "Day After Day, I’ve Piled Lies Upon Lies as a Deceiving, Faking, and Betraying Useless and Scummy Royally Selected Adventurer... But I Still Wanted Someone to Acknowledge Me.",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-16T00:00:00.000Z"
+        "released": "2026-12-16T00:00:00.000Z",
+        "overview": "Rein goes to talk to Martina, who has locked herself inside her home since her lies were exposed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cTY9x2s1W36LLjm1m58J2CdgBu8.jpg"
       },
       {
         "id": "tmdb:313346:1:12",

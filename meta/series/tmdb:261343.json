@@ -229,11 +229,12 @@
         "season": 1,
         "episode": 23,
         "released": "2026-12-15T00:00:00.000Z",
+        "overview": "Saku is hurt, but the team needs him. Will the game provide the answers he and Haru are looking for?",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5Fch8PcIgEx6xDRMpMaSotgHNPF.jpg"
       },
       {
         "id": "tmdb:261343:1:24",
-        "title": "Episode 24",
+        "title": "A Sunny Smile",
         "season": 1,
         "episode": 24,
         "released": "2026-12-22T00:00:00.000Z"
@@ -249,7 +250,7 @@
         "title": "Episode 1",
         "season": 2,
         "episode": 1,
-        "released": "2026-12-15T14:00:00.000Z",
+        "released": "2026-12-22T14:00:00.000Z",
         "overview": "The second part of Chitose-kun wa Ramune Bin no Naka."
       }
     ],

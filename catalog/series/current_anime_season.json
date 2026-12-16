@@ -120,21 +120,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:207347",
-      "type": "series",
-      "name": "Blue Box Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-      "background": "https://images.metahub.space/background/large/tt32639706/img",
-      "logo": "https://images.metahub.space/logo/large/tt32639706/img",
-      "description": "The second season of Ao no Hako. As Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals. (Source: Netflix, edited)",
-      "genres": [
-        "Romance",
-        "Slice of Life",
-        "Sports"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:326247",
       "type": "series",
       "name": "Fool Night",
@@ -147,6 +132,21 @@
         "Psychological",
         "Sci-Fi",
         "Thriller"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:207347",
+      "type": "series",
+      "name": "Blue Box Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+      "background": "https://images.metahub.space/background/large/tt32639706/img",
+      "logo": "https://images.metahub.space/logo/large/tt32639706/img",
+      "description": "The second season of Ao no Hako. As Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals. (Source: Netflix, edited)",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports"
       ],
       "releaseInfo": "2026"
     },
@@ -397,15 +397,19 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:316891",
+      "id": "tmdb:316694",
       "type": "series",
-      "name": "The Cold Sato-san is Only Sweet to Me",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691365/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691365/img",
-      "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
+      "name": "So What's Wrong with Getting Reborn as a Goblin?",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+      "background": "https://images.metahub.space/background/large/tt43691383/img",
+      "logo": "https://images.metahub.space/logo/large/tt43691383/img",
+      "description": "Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever! (Source: Yen Press) Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026",
       "genres": [
+        "Action",
+        "Adventure",
         "Comedy",
+        "Drama",
+        "Fantasy",
         "Romance"
       ],
       "releaseInfo": "2026"
@@ -426,19 +430,15 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:316694",
+      "id": "tmdb:316891",
       "type": "series",
-      "name": "So What's Wrong with Getting Reborn as a Goblin?",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691383/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691383/img",
-      "description": "Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever! (Source: Yen Press) Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026",
+      "name": "The Cold Sato-san is Only Sweet to Me",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+      "background": "https://images.metahub.space/background/large/tt43691365/img",
+      "logo": "https://images.metahub.space/logo/large/tt43691365/img",
+      "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
       "genres": [
-        "Action",
-        "Adventure",
         "Comedy",
-        "Drama",
-        "Fantasy",
         "Romance"
       ],
       "releaseInfo": "2026"
