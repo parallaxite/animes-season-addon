@@ -225,11 +225,13 @@
         "title": "Mother Worm",
         "season": 2,
         "episode": 11,
-        "released": "2026-12-17T00:00:00.000Z"
+        "released": "2026-12-17T00:00:00.000Z",
+        "overview": "The fight with the mother worm is now a real fight to the death due to the abnormality in the Shadow World.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1GUeQhE4Xqi8qxqZePZ1yeZDh4D.jpg"
       },
       {
         "id": "tmdb:230050:2:12",
-        "title": "Episode 12",
+        "title": "Imperial Sword \"Royal Guard\"",
         "season": 2,
         "episode": 12,
         "released": "2026-12-24T00:00:00.000Z"

@@ -230,11 +230,12 @@
         "season": 2,
         "episode": 11,
         "released": "2026-12-16T00:00:00.000Z",
+        "overview": "Hel, Siesta, and Kimihiko try to stop Seed from taking over the world.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/dyfmPZwZBF2fNistgQBsvCDEL6T.jpg"
       },
       {
         "id": "tmdb:117061:2:12",
-        "title": "Episode 12",
+        "title": "Scales of Justice",
         "season": 2,
         "episode": 12,
         "released": "2026-12-23T00:00:00.000Z"

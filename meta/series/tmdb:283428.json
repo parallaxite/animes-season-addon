@@ -251,7 +251,8 @@
         "title": "Episode 26",
         "season": 1,
         "episode": 26,
-        "released": "2026-12-17T00:00:00.000Z"
+        "released": "2026-12-17T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zPcj0zlWqTRRC8erg60HPO5b4Ut.jpg"
       },
       {
         "id": "tmdb:283428:1:27",

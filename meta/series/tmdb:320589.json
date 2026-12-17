@@ -1,11 +1,12 @@
 {
   "meta": {
     "id": "tmdb:320589",
+    "imdb_id": "tt48280888",
     "type": "series",
     "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
     "poster": "https://image.tmdb.org/t/p/w780/dZZP0G71eTRszWA7NwDt9p6uNGp.jpg",
-    "background": "https://i.ytimg.com/vi/FKMTWu5Lzok/maxresdefault.jpg",
-    "description": "40-year-old unemployed Satoshi Osako who is restructuring the company and is absorbed in the VRRPG \"Sword and Sorcery\". In the game, he called himself Zeros Merlin and climbed to the top player, but he died in an accident while logging in. However, Osako was in a large forest that he had never seen before. The goddess of another world who caused the accident informed me that she was reincarnated in another world with the status of the game as it was.",
+    "background": "https://image.tmdb.org/t/p/original/gDTft5huNiH9B12iuZMhlRp03xZ.jpg",
+    "description": "After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke's daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered!",
     "genres": [
       "Animation",
       "Action & Adventure",

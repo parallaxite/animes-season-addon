@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "id": "tmdb:328525",
+    "imdb_id": "tt49560901",
+    "type": "series",
+    "name": "Wound & Bandage",
+    "poster": "https://image.tmdb.org/t/p/w780/mbU7JEQWGI1waT63pTltZ8nQ5wU.jpg",
+    "background": "https://image.tmdb.org/t/p/original/e2HqpCXHpav4uU80n2uJf3XKAIq.jpg",
+    "description": "Gō Kiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to look after Riyo Washizu, the daughter of the Washizugumi organization's chairman. Expecting her to be an obedient young lady, Kiritani soon discovers that Riyo has an unusual fetish, called \"Yowaraa\", seeing strong or tough people become weak and helpless. Their unexpected dynamic leads to a romantic comedy between the young heiress and her caretaker.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Hisako Kanemoto",
+      "Chikahiro Kobayashi",
+      "Shoya Ishige",
+      "Ko Bonkobara",
+      "Kengo Takanashi",
+      "Yuka Iguchi",
+      "Yoko Hikasa"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:328525:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-09T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

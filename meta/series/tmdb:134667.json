@@ -229,14 +229,16 @@
         "season": 2,
         "episode": 11,
         "released": "2026-12-17T00:00:00.000Z",
-        "overview": "They've finally breached the palace. Now, the final battles await."
+        "overview": "They've finally breached the palace. Now, the final battles await.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zBv3fIFLts4b0aO53rEQWhv9OSE.jpg"
       },
       {
         "id": "tmdb:134667:2:12",
         "title": "The Last Supper of Curry",
         "season": 2,
         "episode": 12,
-        "released": "2026-12-24T00:00:00.000Z"
+        "released": "2026-12-24T00:00:00.000Z",
+        "overview": "The battle for Speedrun comes to a close. But, as always, when one adventure ends, another begins..."
       }
     ],
     "behaviorHints": {

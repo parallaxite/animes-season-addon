@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "id": "tmdb:306120",
+    "imdb_id": "tt48276204",
+    "type": "series",
+    "name": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+    "poster": "https://image.tmdb.org/t/p/w780/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
+    "background": "https://image.tmdb.org/t/p/original/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+    "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Daiki Yamashita",
+      "Hana Hishikawa",
+      "Haruka Terui",
+      "Nobuyuki Hiyama",
+      "Hiro Shimono",
+      "Megumi Ogata"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:306120:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-07T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

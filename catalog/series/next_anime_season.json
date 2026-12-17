@@ -7,7 +7,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
       "background": "https://images.metahub.space/background/large/tt21209804/img",
       "logo": "https://images.metahub.space/logo/large/tt21209804/img",
-      "description": "The third season of MASHLE, adapting the Tri-Magic-Athalon Divine Visionary Final Exam Arc.",
+      "description": "The third season of MASHLE. This is a world of magic. A world where everyone wields magic, and where magic determines a person's worth. In this world lives Mash Burnedead, a boy who cannot use magic.To reclaim the peaceful life he shares with his family, he sets his sights on becoming a Divine Visionary—the highest honor in the magical world! After overcoming the Divine Visionary Candidate Exam despite an attack by Innocent Zero, Mash and his friends finally face the ultimate challenge: the Tri-Magicathlon Divine Visionary Final Exam. But as the finest students from the elite magic schools gather for the exam, new assassins begin to move in the shadows. This unusual magical fantasy where overwhelming muscle power crushes every spell enters its third chapter! (Source: MASHLE: MAGIC AND MUSCLES Official USA Website)",
       "genres": [
         "Action",
         "Comedy",
@@ -139,22 +139,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:301944",
-      "type": "series",
-      "name": "Marriagetoxin",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-UNsERPORVGfJ.jpg",
-      "background": "https://images.metahub.space/background/large/tt39122769/img",
-      "logo": "https://images.metahub.space/logo/large/tt39122769/img",
-      "description": "The second season of MARRIAGETOXIN.",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:306231",
       "type": "series",
       "name": "Now That We Draw",
@@ -170,9 +154,25 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:301944",
+      "type": "series",
+      "name": "MARRIAGETOXIN Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-YfDpYySkg9ZM.jpg",
+      "background": "https://images.metahub.space/background/large/tt39122769/img",
+      "logo": "https://images.metahub.space/logo/large/tt39122769/img",
+      "description": "The second season of MARRIAGETOXIN. A looming threat. Is that poison a salvation or a curse? One of the Five Great Families, The Gero Family, makes its move... The mission for love just became a Gero family affair! (Source: MARRIAGETOXIN EN)",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:309176",
       "type": "series",
-      "name": "Are You a Landmine, Chihara-san?",
+      "name": "Are You a Jirai Girl, Chihara-san?",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204579-2MZs9F70Fp2M.png",
       "background": "https://images.metahub.space/background/large/tt43691472/img",
       "logo": "https://images.metahub.space/logo/large/tt43691472/img",
@@ -190,7 +190,7 @@
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
       "background": "https://i.ytimg.com/vi/Ym-Wgdx_hvk/maxresdefault.jpg",
-      "description": "The second season of Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta.",
+      "description": "The second season of Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta. Yuuya’s double life takes a darker turn as he learns to master a newfound power. (Source: Crunchyroll News, edited)",
       "genres": [
         "Action",
         "Adventure",
@@ -381,7 +381,7 @@
     {
       "id": "tmdb:314118",
       "type": "series",
-      "name": "Ms. Isshiki Wants to Know About Love",
+      "name": "Isshiki-san Wants to Know Love",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
       "background": "https://images.metahub.space/background/large/tt43691466/img",
       "logo": "https://images.metahub.space/logo/large/tt43691466/img",
@@ -468,7 +468,7 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:50355",
+      "id": "tmdb:306120",
       "type": "series",
       "name": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
@@ -573,12 +573,12 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:327596",
+      "id": "kitsu:51215",
       "type": "series",
-      "name": "Gacha Girls Corps",
+      "name": "Gacha Girl Corps",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
       "background": "https://i.ytimg.com/vi/HJFvCv3h6ag/maxresdefault.jpg",
-      "description": "For some reason, he was invited to another world after he rolled the gacha like he usually does. The gacha from the social game is available in his trusted smartphone. It was a convenient and cheat tool that can give out equipment and beautiful girl characters. He now aims to create the world's strongest army of beautiful girls in another world.",
+      "description": "UR-GUARANTEED—TO HAVE THE ADVENTURE OF A LIFETIME! Ready for an adventure that's out of this world? We've gacha covered. Norl's a cutting-edge cutie with a cutting edge who's a cut above the rest. Heihachi's just your average mobile game addict with a whale-sized hole in his wallet. But one day, he pulls an item that pulls him into another world, spinning his life around with a spin of the gacha. Attacked by monsters, and left without options, Heihachi does what he knows best—roll gacha! To his surprise, he watches his unit materialize before his eyes. Heihachi's used to seeing cute girls pop up on his phone, but he's never seen one pop out of his phone! Join him on his quest to collect OP UR QTs! (That's Overpowered Ultra Rare Cuties.) (Source: Crunchyroll)",
       "genres": [
         "Action",
         "Adventure",
@@ -598,7 +598,23 @@
       "logo": "https://images.metahub.space/logo/large/tt43691459/img",
       "description": "During the Bakumatsu era in the city of Kyoto, a soldier, his memories lost, is aided by Soji Okita, assistant officer of the Mibu Roshigumi. \"Your name is Jinsuke Tachikawa.\" Jinsuke's life begins anew living among the Mibu soldiers. Portraying the fleeting youth of these young people who lived in turbulent times, this original anime will bring their stories to life with sharp detail and a fresh perspective. (Source: Aniplex Online Fest 2025)",
       "genres": [
-        "Action"
+        "Action",
+        "Slice of Life"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:312047",
+      "type": "series",
+      "name": "My Sword Saint Master Is Too Cute to Live With!",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
+      "background": "https://i.ytimg.com/vi/d5Xox91max8/maxresdefault.jpg",
+      "description": "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this? (Source: KADOKAWA, translated)",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -613,21 +629,6 @@
       "genres": [
         "Adventure",
         "Fantasy"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "kitsu:51205",
-      "type": "series",
-      "name": "My Female Sword Master, Who I Live with, Is So Cute That I’m Happy Every Day",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
-      "background": "https://i.ytimg.com/vi/d5Xox91max8/maxresdefault.jpg",
-      "description": "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this? (Source: KADOKAWA, translated)",
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -647,20 +648,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:284029",
-      "type": "series",
-      "name": "Neko to Ryuu",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
-      "background": "https://images.metahub.space/background/large/tt41278620/img",
-      "logo": "https://images.metahub.space/logo/large/tt41278620/img",
-      "description": "The second season of Neko to Ryuu.",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "kitsu:50605",
       "type": "series",
       "name": "Isekai Tensei Soudouki",
@@ -669,6 +656,20 @@
       "description": "Bard Cornelius: the son of a nobleman of Mauricia, an empire located in a parallel universe. But Bard is no ordinary boy―he's got three souls packed into one body! Aside from his own consciousness, he's got Oka Sanai, a miserly samurai, and Masaharu Oka, a high school otaku who loves animal ears. With his extra knowledge of military tactics and business acumen, Bard's ready to cheat his way to the top! (Source: One Peace Books)",
       "genres": [
         "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:284029",
+      "type": "series",
+      "name": "Neko to Ryuu",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
+      "background": "https://images.metahub.space/background/large/tt41278620/img",
+      "logo": "https://images.metahub.space/logo/large/tt41278620/img",
+      "description": "The second season of Neko to Ryuu.",
+      "genres": [
         "Adventure",
         "Fantasy"
       ],
@@ -692,25 +693,12 @@
       "type": "series",
       "name": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
-      "background": "https://i.ytimg.com/vi/pNe2xybVZVQ/maxresdefault.jpg",
+      "background": "https://i.ytimg.com/vi/E2B0hRj_yiQ/maxresdefault.jpg",
       "description": "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins... (Source: MANGA UP!)",
       "genres": [
         "Adventure",
         "Comedy",
         "Fantasy"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "kitsu:51221",
-      "type": "series",
-      "name": "Kizuguchi to Houtai",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
-      "background": "https://i.ytimg.com/vi/DyimnIi9nJk/maxresdefault.jpg",
-      "description": "Kiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to be the caretaker for Riyo Washizu, the daughter of the Washizugumi organization's grand chairman. Although Kiritani initially thinks this task will be easy because Riyo appears obedient, Kiritani later discovers that Riyo has a specific fetish called 'Yowaraa.' This fetish makes Riyo feel aroused whenever she sees someone strong or tough become weak and helpless. The story focuses on the romantic comedy relationship between the young yakuza lady and her caretaker. (Source: MAL News)",
-      "genres": [
-        "Comedy",
-        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -725,6 +713,19 @@
         "Action",
         "Adventure",
         "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:328525",
+      "type": "series",
+      "name": "Wound & Bandage",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
+      "background": "https://i.ytimg.com/vi/DyimnIi9nJk/maxresdefault.jpg",
+      "description": "Kiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to be the caretaker for Riyo Washizu, the daughter of the Washizugumi organization's grand chairman. Although Kiritani initially thinks this task will be easy because Riyo appears obedient, Kiritani later discovers that Riyo has a specific fetish called 'Yowaraa.' This fetish makes Riyo feel aroused whenever she sees someone strong or tough become weak and helpless. The story focuses on the romantic comedy relationship between the young yakuza lady and her caretaker. (Source: MAL News)",
+      "genres": [
+        "Comedy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },

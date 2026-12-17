@@ -415,6 +415,20 @@
       "releaseInfo": "2026"
     },
     {
+      "id": "tmdb:316891",
+      "type": "series",
+      "name": "The Cold Sato-san is Only Sweet to Me",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+      "background": "https://images.metahub.space/background/large/tt43691365/img",
+      "logo": "https://images.metahub.space/logo/large/tt43691365/img",
+      "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tmdb:321518",
       "type": "series",
       "name": "The World's Strongest Witch",
@@ -426,20 +440,6 @@
         "Action",
         "Comedy",
         "Fantasy"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:316891",
-      "type": "series",
-      "name": "The Cold Sato-san is Only Sweet to Me",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691365/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691365/img",
-      "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
-      "genres": [
-        "Comedy",
-        "Romance"
       ],
       "releaseInfo": "2026"
     },
