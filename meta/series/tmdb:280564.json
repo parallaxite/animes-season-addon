@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "id": "tmdb:280564",
+    "imdb_id": "tt38754770",
+    "type": "series",
+    "name": "False Memory",
+    "poster": "https://image.tmdb.org/t/p/w780/sSvgBIvcwGoWmbdlbpZI5kHBtVv.jpg",
+    "background": "https://image.tmdb.org/t/p/original/87dXuwNNgUrf2DxMlZgNehSKJnx.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt38754770/img",
+    "description": "In his desperate quest to return to the past, Guan Chao scours the world for the \"Burning Stone\" — the energy source capable of powering the Time Gun. But his search takes an unexpected turn when he accidentally falls into the Memory Bureau.\n\nTo find his way back to reality, Guan Chao must join forces with memory administrators Fang Tang, Bai Zhong, and others, clearing BUG beings layer by layer through the strata of memory. Yet as battle after battle draws to a close, what awaits him is far more than corrupted data… The deepest truth buried within memory itself is beginning to stir.",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.1",
+    "cast": [
+      "Moling",
+      "Ran Tu",
+      "B. Monkey",
+      "Shi Zekun",
+      "Ruoxun Yi",
+      "Zhixiao Liu",
+      "Chen Ning Xi",
+      "Shuai Guan"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:280564:1:1",
+        "title": "Go Back to the Past Before the End of the World",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-08-02T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/XtRSQn02BgV6HVe9MsaFftkcGn.jpg"
+      },
+      {
+        "id": "tmdb:280564:1:2",
+        "title": "The Top, the Memory Layer, and the Administrator",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-08-02T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v4pchqroBdpfmmrlBNe4dQ62qtI.jpg"
+      },
+      {
+        "id": "tmdb:280564:1:3",
+        "title": "Waking Up Just to Go to Work",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-08-02T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s0o4F8d9B3sFgbLkwObI3NCplU.jpg"
+      },
+      {
+        "id": "tmdb:280564:1:4",
+        "title": "Lamp-lighting and Ash-fire",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-08-09T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uxM4oCbS8MmrD02ImXmoKBnaogO.jpg"
+      },
+      {
+        "id": "tmdb:280564:1:5",
+        "title": "Forgetting is a Good Thing",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-16T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mbAa7rY83DObzuyE65b4CBERb6O.jpg"
+      },
+      {
+        "id": "tmdb:280564:1:6",
+        "title": "Hollow",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-23T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vXLkeMbZrjWzmPoI0FWWrLvA80l.jpg"
+      },
+      {
+        "id": "tmdb:280564:1:7",
+        "title": "Memories are Such Fragile Things",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-30T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aqUwCLDnACOF5pOMNCA6siV9El7.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

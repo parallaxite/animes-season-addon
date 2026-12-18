@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "id": "tmdb:222623",
+    "imdb_id": "tt27187054",
+    "type": "series",
+    "name": "The Elusive Samurai",
+    "poster": "https://image.tmdb.org/t/p/w780/8NJUcSC7okVHB2JuRdofh52WHY.jpg",
+    "background": "https://image.tmdb.org/t/p/original/cN8u7s6vaQezheTy2mGOzEmF7Hg.jpg",
+    "description": "Set between the Kamakura and Muromachi periods, during the Kenmu Restoration, the story follows the tale of Hojo Tokiyuki, a boy on the run after his family is overthrown by Ashikaga Takauji. With his only allies being a shady priest and his followers, the young lord must seek revenge and regain his glory, with his only weapon: a superhuman ability to flee and hide.",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2024",
+    "imdbRating": "7.7",
+    "cast": [
+      "Nina Hanamiya"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:222623:1:1",
+        "title": "May 22nd",
+        "season": 1,
+        "episode": 1,
+        "released": "2024-07-06T00:00:00.000Z",
+        "overview": "The year is 1333, Kamakura. Tokiyuki Hojo, the rightful heir to the regent who rules the Kamakura shogunate, is a kind boy with a heart of gold who dislikes conflict – even though he’s the son of a warrior.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ikmfWtuh5WNgU4hcgCi130lUTfw.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:2",
+        "title": "The Gentle Uncle",
+        "season": 1,
+        "episode": 2,
+        "released": "2024-07-13T00:00:00.000Z",
+        "overview": "Takauji Ashikaga, once considered the guardian of the Kamakura shogunate, stages a rebellion that led to its quick destruction. Tokiyuki’s older brother, Kunitoki, successfully evades the eyes of the warriors loyal to Takauji, and he is placed under the care of their uncle, Muneshige Godaiin.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tjtW3JNQeP7rywJVUvuZdrkY31M.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:3",
+        "title": "A Forest Inhabited by a God",
+        "season": 1,
+        "episode": 3,
+        "released": "2024-07-20T00:00:00.000Z",
+        "overview": "Tokiyuki risks his life and wins a game of tag, defeating the enemy who betrayed his brother. As soon as he arrives in Suwa, Yorishige urges him to begin his lessons and training to take back Kamakura.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fbl8XaZoLO6VvsgwZxT8diaLPeI.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:4",
+        "title": "Sadamune Appears!",
+        "season": 1,
+        "episode": 4,
+        "released": "2024-07-27T00:00:00.000Z",
+        "overview": "Tokiyuki spends his days undergoing strenuous training to perfect his sword techniques – something he’s told to do to take back Kamakura for himself. However, everyone was surprised by how weak his swordsmanship was. It turns out that Tokiyuki was much better with another weapon: the bow.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kFI0EACLdIFG3KB5yPOPwSNyBLE.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:5",
+        "title": "Settling the Score! A Dog-Shooting Competition, and Then…",
+        "season": 1,
+        "episode": 5,
+        "released": "2024-08-03T00:00:00.000Z",
+        "overview": "Tokiyuki faces off against Sadamune in a dog-shooting competition, even though his opponent excels with the bow and possesses an almost prodigy-like eye for detail. With a large lead in points, Tokiyuki faces defeat as he gets hit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jUBXUbJFwVlSwWzvjpaCLm9e7AZ.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:6",
+        "title": "Steal the Imperial Command from Ogasawara's Residence at Night",
+        "season": 1,
+        "episode": 6,
+        "released": "2024-08-10T00:00:00.000Z",
+        "overview": "Tokiyuki and Genba sneak into the Ogasawara's residence and successfully infiltrate the warehouse where the Emperor’s Imperial Command is kept. However, Sadamune’s subordinate, Sukefusa Ichikawa, catches on and hears what these two are doing…",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lkZ4FKxCRMFiDmZvnqAKXAv4kOK.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:7",
+        "title": "Children in Winter",
+        "season": 1,
+        "episode": 7,
+        "released": "2024-08-17T00:00:00.000Z",
+        "overview": "Tokiyuki reigns in the new year for the first time in Suwa. As the chaos from the downfall lulls throughout the country, skirmishes still break out here and there, and another crisis knocks on Suwa’s doors.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vOyG9kvTt7TFRHJTWGVGbAF3tBu.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:8",
+        "title": "A War of Hide and Seek",
+        "season": 1,
+        "episode": 8,
+        "released": "2024-08-24T00:00:00.000Z",
+        "overview": "The Elusive Warriors make their way to Nakayama Manor in the northern extremities of Suwa. There, Tokiyuki meets a young boy named Fubuki.\n\nIn a village where Ogasawara and his forces killed all the grown-ups, Fubuki took charge and continually looked after all the children who were left in the aftermath.\n\nThe warriors join forces with Fubuki, who’s familiar with military strategies, and go on a mission to meet the enemy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ztsdIuMJ1mtkMXisXJpLqoOXM3s.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:9",
+        "title": "My Buddha",
+        "season": 1,
+        "episode": 9,
+        "released": "2024-08-31T00:00:00.000Z",
+        "overview": "The Elusive Warriors engage in a fierce battle with the Seigi Party, a group spearheaded by Shokan himself. Stuck in a small chamber and faced with opponents wearing armor, Tokiyuki uses the “escape” technique he learned from Fubuki to face off against General Shokan.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xk0rHb0sc4HibVNlYBZIP6jgdz.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:10",
+        "title": "A Perverted Kid and Disturbances of Holy Power",
+        "season": 1,
+        "episode": 10,
+        "released": "2024-09-14T00:00:00.000Z",
+        "overview": "Yorishige tells Tokiyuki there are times when he cannot see the future; as some people have come to rely on Yorishige's reputation and power as a god, he cannot reveal this shortcoming to anyone.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lGq4GO08AcgtO9ULwoaNPY290A4.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:11",
+        "title": "Samurais Who Are Eager to Die & An Elusive Samurai",
+        "season": 1,
+        "episode": 11,
+        "released": "2024-09-21T00:00:00.000Z",
+        "overview": "The imperial court assigns a new provincial official for Shinano: Shinanonokami Kiyohara. Kiyohara did not hesitate to wield his power over people. He was considered a corrupt provincial official who made the people living in his territory suffer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h2RLt6Mmbgmulge4aRMCAyT1MCN.jpg"
+      },
+      {
+        "id": "tmdb:222623:1:12",
+        "title": "Hang in There, Tokiyuki, Until the Day You Retake Kamakura",
+        "season": 1,
+        "episode": 12,
+        "released": "2024-09-28T00:00:00.000Z",
+        "overview": "Hoshina and his army decide to retreat from Kawanakajima after hearing what Tokiyuki and Saemontaro Shinomiya, a Suwa Sect warrior, had to say. But Kiyohara is evil and crafty – he won’t let this slide without a fight.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mV0AQzHD8USQXFc1SQkJj9976lY.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:1",
+        "title": "Longing for Sea Bream!",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-07-17T00:00:00.000Z",
+        "overview": "It is the first year of the Kenmu era (1334), in Suwa, Shinano province. Tokiyuki, now fully accustomed to life in Suwa, is reminded of meals from his days in Kamakura during a casual conversation. He recalls how much he loved eating freshly caught sea bream from Yuigahama, seasoned with wasabi and soy sauce from Izu.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zkIkqDDc738DmfT741hNKPlIJ2T.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:2",
+        "title": "Ayako's Heart-Pounding Operation!",
+        "season": 2,
+        "episode": 2,
+        "released": "2026-07-24T00:00:00.000Z",
+        "overview": "The Ashikaga forces keep a vigilant watch across the country, searching for remnants of the Hojo clan scattered throughout Japan. Sadamune, the governor of Shinano, has grown suspicious of “Chojumaru,” a young warrior who has repeatedly distinguished himself in battle—first during the dog-shooting competition, and later on the battlefield.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zPBDbcy3eBwPguyy0hWlU0Yxv5X.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:3",
+        "title": "Tokiyuki and Three Great Generals",
+        "season": 2,
+        "episode": 3,
+        "released": "2026-07-31T00:00:00.000Z",
+        "overview": "Provincial official Kiyohara returns to Shinano after fleeing back to Kyo following the previous battle. Having grown even more ruthless, Kiyohara launches a large-scale invasion against pro-Hojo factions in northern Shinano. To oppose the combined forces of Kiyohara and Sadamune, the three great generals of the Suwa faith—Nezu, Mochizuki, and Unno, retainers directly serving Yorishige.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uqbzSPqBxUT0yDKXI2NaqFMeu7x.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:4",
+        "title": "The Warrior of Love: Shinano Mask!",
+        "season": 2,
+        "episode": 4,
+        "released": "2026-08-07T00:00:00.000Z",
+        "overview": "Tokiyuki and his companions race across the battlefield, sparing even the slightest moments of rest in order to relay information to their allies. However, when they arrive at the northern front where Mochizuki and Tokoiwa are fighting, what they witness is a fortress engulfed in flames, falliing into ruin... Ayako collapses in grief as she thinks of her father, Shigenobu Mochizuki.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kFOSkyzTSrq4Gxr2ovio3BsNS4E.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:5",
+        "title": "The Unyielding",
+        "season": 2,
+        "episode": 5,
+        "released": "2026-08-14T00:00:00.000Z",
+        "overview": "The central battlefield descends into total chaos. Just as victory seems within reach for the Hoshina–Shinomiya forces, a new obstacle suddenly appears before them: Kiyohara’s newly devised battle mikoshi. Originally intended as a palanquin for issuing commands from the rear, it is now reinforced with heavy armor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z4dDWucgJHIzS8G07MADQjlA2K1.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:6",
+        "title": "The Boy Who Became a God",
+        "season": 2,
+        "episode": 6,
+        "released": "2026-08-21T00:00:00.000Z",
+        "overview": "The battle ends in defeat for the Suwa Sect. Although they manage to keep casualties to a minimum, the losses they suffer are significant. As they look toward the next great conflict, everyone in the Suwa Sect comes to share an even stronger resolve. The battle becomes another valuable lesson for Tokiyuki as well—one that helps him grow even further.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AoOSvb63DJkNBk4tRU0XNsnjdjN.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:7",
+        "title": "My Uncle",
+        "season": 2,
+        "episode": 7,
+        "released": "2026-08-28T00:00:00.000Z",
+        "overview": "Tokiyuki’s uncle, Yasuie Hojo, is still alive! Once a key figure at the heart of the Kamakura Shogunate, Yasuie survives the fall of Kamakura. Afterward, he travels throughout the Tohoku region, continuing to fight alongside the remaining Hojo loyalists. But after suffering defeat after defeat, he eventually finds his way to Suwa.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2326xr1L55Hs5xFYbnqwZ3VB4bJ.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:8",
+        "title": "Irreplaceable",
+        "season": 2,
+        "episode": 8,
+        "released": "2026-09-04T00:00:00.000Z",
+        "overview": "At the suggestion of Yorishige and Yasuie, Tokiyuki sets out for the capital, Kyo, together with the Elusive Warriors. Major Counselor Kinmune Saionji, an ally of Yasuie, awaits their arrival in Kyo. While Yasuie and Kinmune conduct a secret discussion, Tokiyuki and his companions venture out into the city.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cnudixNIlcnD230aJrTXeDDspK0.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:9",
+        "title": "The Man Called Masashige Kusunoki",
+        "season": 2,
+        "episode": 9,
+        "released": "2026-09-11T00:00:00.000Z",
+        "overview": "Having grown closer over a game of dice, Mima invites Tokiyuki and his companions on a tour of Kyo. Even though they know she is the daughter of their enemy, the Elusive Warriors accept her kindness and spend a brief, youthful moment enjoying themselves as ordinary boys and girls. However, upon returning to the Saionji's residence, Tokiyuki and the others are informed of a plan for an uprising.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xRcKG1ifQN02KxfD4sIId9gKMRI.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:10",
+        "title": "The Night of the Assassination",
+        "season": 2,
+        "episode": 10,
+        "released": "2026-09-18T00:00:00.000Z",
+        "overview": "Through his dialogue with the warrior Masashige Kusunoki, known as a “god of war,” Tokiyuki is moved by Kusunoki's unwavering convictions and develops an even deeper sense of confidence in the possibilities of “fleeing.” Just as he is smiling over this fortunate encounter, everything suddenly changes when he hears news of his sworn enemy Takauji’s movements.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3f4vF5ASY6PDJJOwfbNdrFYs7cn.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:11",
+        "title": "My Buddha, Part Two",
+        "season": 2,
+        "episode": 11,
+        "released": "2026-09-25T00:00:00.000Z",
+        "overview": "Although the attempt to assassinate Takauji ends in failure, Tokiyuki has grown significantly as a warrior through his experiences in Kyo. Upon his return to Suwa, Yorishige tells him that the time has finally come. The attempted assassinations of both the Emperor and Takauji plunged Kyo into chaos, where warriors from the Kanto area were summoned and the city's defenses were reinforced.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kJVcoU30nlYtH07tODbObii3mw6.jpg"
+      },
+      {
+        "id": "tmdb:222623:2:12",
+        "title": "The Age",
+        "season": 2,
+        "episode": 12,
+        "released": "2026-10-02T00:00:00.000Z",
+        "overview": "With preparations for war complete, the Suwa forces are finally about to ignite the great conflict. Tokiyuki is appointed commander-in-chief, taking command of the “Kamakura Party,” a unit formed from surviving retainers of the Hojo clan—while keeping his true identity hidden. Can he prove himself worthy as a leader to those who feel uneasy about serving under a child?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A9pNtcCz4haWbeXvzcsudQPdjsl.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

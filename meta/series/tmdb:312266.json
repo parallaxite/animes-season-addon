@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "id": "tmdb:312266",
+    "imdb_id": "tt41276828",
+    "type": "series",
+    "name": "Hanaori-san Still Wants to Fight in the Next Life",
+    "poster": "https://image.tmdb.org/t/p/w780/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
+    "background": "https://image.tmdb.org/t/p/original/rGpovV6h1XSyksXyHRn0zzQNW8V.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41276828/img",
+    "description": "Once the Demon King, now a shut-in NEET—Ryusei Narukami's second life is anything but peaceful! When Meteor Hanaori, the Hero who once defeated him, suddenly returns as a normal high school girl, his world is thrown into chaos. Determined to change, Ryusei reenters society as a teacher and ends up teaching at her school! Their explosive reunion reignites the past—and sparks an unexpected love!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.0",
+    "cast": [
+      "Akira Sekine",
+      "Jun Fukuyama",
+      "Seena Hoshiki",
+      "Hitomi Ueda",
+      "Sora Tokui",
+      "Nene Hieda",
+      "Rie Takahashi",
+      "Hiromi Igarashi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:312266:1:1",
+        "title": "When Ryusei Met Meteor...",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-12T00:00:00.000Z",
+        "overview": "The reincarnated Hero visits the reincarnated Demon Lord, and the former NEET becomes a teacher at her school.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hTTUIKQcDmhZV3EFyZ9ZNjWhwtJ.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:2",
+        "title": "The Witches of Oz",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-19T00:00:00.000Z",
+        "overview": "Meteor and Ryusei get to know the two new transfer students, and then their secret identities are revealed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xOWE4fyhg5WihG9M7PxT02Fr6zZ.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:3",
+        "title": "Midnight Run",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-26T00:00:00.000Z",
+        "overview": "Meteor and Ryusei discuss the food of their old and new lives. Then they go on a dungeon date.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b52ptCLZmTPNJOfFLi2dDK2CyCg.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:4",
+        "title": "Those Who Can't Be Forgiven",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-08-02T00:00:00.000Z",
+        "overview": "Ryusei fights off a Returner. Ryusei and Hanaori go through couples therapy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/evW2QwhCYlFglv1smes6QwznK6j.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:5",
+        "title": "Much Ado About Nothing",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-09T00:00:00.000Z",
+        "overview": "Ryusei resolves some of the girls' troubles. Then he goes on a not-date with Meteor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yGhUSvN3d93kOLG1sGnyriyVvLA.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:6",
+        "title": "Pulp Fiction",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-16T00:00:00.000Z",
+        "overview": "Hanaori gets turned into a cat. Then silenced. Then a magical girl from a parallel world attacks Ryusei.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cj2w6M1adYEEWJtqexeWaeFKwGw.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:7",
+        "title": "Seven",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-23T00:00:00.000Z",
+        "overview": "The witches gripe about their work for Oz. Hanaori gets corrupted and fights Ryusei.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tQwdZdHZNvYbA3spJuh6fE21VBb.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:8",
+        "title": "Training Day",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-30T00:00:00.000Z",
+        "overview": "Meteor finds out the holy sword Ryusei gave her is worth 1 billion yen. Ryusei trains the witches.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/of2EWx2r8z28Qr1LH5N7j0ASacr.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:9",
+        "title": "Scream",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-06T00:00:00.000Z",
+        "overview": "Ryusei deals with a robot from another world and ghosts at the cultural festival. Ayame faces her bullies.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cQXJ5kG5I7ho6yWCuhcIZGrX6Eg.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:10",
+        "title": "Triangle of Sadness",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-13T00:00:00.000Z",
+        "overview": "A mage from Earth 13 tries to fuse their dimensions together, and Ryusei's princess comes to their world.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/juLPRmiuFyTFqiMpLDi3IYRwYri.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:11",
+        "title": "Romeo and Juliet",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-20T00:00:00.000Z",
+        "overview": "Ryusei and Meteor fight together to defeat the evil princess.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gcXJu0DJ1E2Za8IKgpDb5ghK16a.jpg"
+      },
+      {
+        "id": "tmdb:312266:1:12",
+        "title": "Love Actually",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-27T00:00:00.000Z",
+        "overview": "After regaining their daily lives, Ryusei's home burns down and his cohabitation arc with Meteor begins.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3QnybWSeIupuxzCtXqU5JyV9RxG.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

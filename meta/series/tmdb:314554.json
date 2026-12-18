@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "id": "tmdb:314554",
+    "imdb_id": "tt40550160",
+    "type": "series",
+    "name": "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+    "poster": "https://image.tmdb.org/t/p/w780/p4TE3kK2iyuADfDYIRDTxjahdNa.jpg",
+    "background": "https://image.tmdb.org/t/p/original/44cpdAd87SSmOVew1Y4LsEWjqPf.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt40550160/img",
+    "description": "The great sage Ephtal dies in despair after failing to reach the peak of magic—but 400 years later, he’s reborn with all his memories and power intact! In a world where magic has decayed and ancient spells are treated as miracles, Ephtal storms into a prestigious magic academy to reclaim the true art of sorcery. As his power shakes the world, long-forgotten legends begin to awaken!",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.0",
+    "cast": [
+      "Shuichiro Umeda",
+      "Reo Osanai",
+      "Haruka Shiraishi",
+      "Emiri Kato",
+      "Daisuke Hirakawa",
+      "Kentaro Ito",
+      "Naomi Kusumi",
+      "Masaya Fukunishi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:314554:1:1",
+        "title": "Prologue",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-02T00:00:00.000Z",
+        "overview": "A sage with no magical talent begins his second reincarnation.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5VFIVQqPcSiJRV7ukwobwabBR8u.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:2",
+        "title": "Lost Technology",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-09T00:00:00.000Z",
+        "overview": "Eftal learns that magic in this new era is far weaker than he thought.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qeXs1gla848K2TRtaiKFdsgCdtD.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:3",
+        "title": "OVERKILL",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-16T00:00:00.000Z",
+        "overview": "Eftal's father sets out on a plot to kill the crown prince, and Eftal gets involved.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3IlvadOf49nG7IhDCZ0xw601c7Q.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:4",
+        "title": "Seek Freedom",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-23T00:00:00.000Z",
+        "overview": "Eftal happens upon a slave and frees her from her wicked master.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cDt490shK0TXAkzs1jGerw45ztD.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:5",
+        "title": "Through Her Eyes",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-07-30T00:00:00.000Z",
+        "overview": "Eftal is reunited with his old student.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rUu86cvqX40TqOFK97lAZYjmFxp.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:6",
+        "title": "Dear Eftal",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-06T00:00:00.000Z",
+        "overview": "Eftal battles Merlin and shows off his strongest spell.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4xTDrmEvNUuyywxWJxBattBMUC9.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:7",
+        "title": "Master Smile",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-13T00:00:00.000Z",
+        "overview": "Eftal becomes a student at a new magic academy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kj57MNdcRTuS8o7EeF1QX624Pdl.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:8",
+        "title": "No Escape",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-20T00:00:00.000Z",
+        "overview": "Anastasia steals Raikiri and escapes to her real master.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qPe266Za6YEdVLf6EQh4FfkgdLc.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:9",
+        "title": "Let Me Pay",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-27T00:00:00.000Z",
+        "overview": "Anastasia turns to Eftal for help against her master.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3J1V7o4hpkbHePxjSeX5xwyEkcR.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:10",
+        "title": "Veiled Truth",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-03T00:00:00.000Z",
+        "overview": "Anastasia and Merlin are afflicted by a curse that turns them into little children.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ozdnZp7kctPAMbXFcnOz1b7et0q.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:11",
+        "title": "False Dawn",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-10T00:00:00.000Z",
+        "overview": "Eftal battles the contract beast to free Anastasia.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jGXVb2wcUWg4yGbVjVSgDiUc6Mi.jpg"
+      },
+      {
+        "id": "tmdb:314554:1:12",
+        "title": "I Am Eftal",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-17T00:00:00.000Z",
+        "overview": "Eftal finishes the fight to free Anastasia.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fLUzRRppw96OIwGhgNJJtfIDjG9.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

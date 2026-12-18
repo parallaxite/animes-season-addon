@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "id": "tmdb:312849",
+    "imdb_id": "tt41278600",
+    "type": "series",
+    "name": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
+    "poster": "https://image.tmdb.org/t/p/w780/5vVcJljxO9z1Y5pt4f2axv4NFpb.jpg",
+    "background": "https://image.tmdb.org/t/p/original/5GF3fifAe3uElhci6TI09VHBMHA.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41278600/img",
+    "description": "Hinako Konohana is the perfect young lady—graceful, elegant, and flawless… or so everyone thinks. Behind closed doors, she's a total disaster who can't handle basic chores! When ordinary student Itsuki Tomonari becomes her caretaker, he's thrown into 24/7 damage control, maintaining her \"perfect\" image. It's awkward, nonstop chaos—but it starts softening into something that feels like love…",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.6",
+    "cast": [
+      "Yuto Uemura",
+      "Konomi Kohara",
+      "Saori Onishi",
+      "Rio Tsuchiya",
+      "Kentaro Kumagai",
+      "Ami Maeshima",
+      "Ami Koshimizu",
+      "Takehito Koyasu"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:312849:1:1",
+        "title": "The Perfect Lady",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-05T00:00:00.000Z",
+        "overview": "Itsuki, an ordinary guy, crosses paths with Hinako, a wealthy, perfect girl who is his polar opposite.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bh2aDPh9UhzuAb6PBUAxvm43OTd.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:2",
+        "title": "Caretaker Day 1",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-12T00:00:00.000Z",
+        "overview": "Itsuki starts his first day as Hinako's caretaker and experiences life at a top-class school.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/17wBBOzdtRx8HYvblLcbM6A5Z9H.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:3",
+        "title": "Reunion",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-19T00:00:00.000Z",
+        "overview": "Itsuki is reunited with Miyakojima Narika, whose standoffish demeanor prevents her from making friends.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qgwrRkOU20PWE9xURhhtjMzqcqD.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:4",
+        "title": "Lies and Secrets",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-26T00:00:00.000Z",
+        "overview": "Itsuki grows closer to Hinako after she has a fainting spell.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7II5En8bc94vVwyx6vJccTpAtwj.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:5",
+        "title": "Kidnap Me",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-02T00:00:00.000Z",
+        "overview": "Itsuki attends a business luncheon with Hinako.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uiKi8PiQRkJAYAuqMYmV5Tb15W7.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:6",
+        "title": "Tennoji Mirei's Proposal",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-09T00:00:00.000Z",
+        "overview": "Mirei makes an appealing offer to Itsuki.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vhZOrUBmVekiZBR5cSLMcWiAlQm.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:7",
+        "title": "A Lady's Concerns",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-16T00:00:00.000Z",
+        "overview": "Hinako is grouchy after Itsuki spends the night out, and Mirei seems anxious about getting married.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m3QQ6pV8uSpdp92zuv9M64YsLuI.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:8",
+        "title": "No Lies",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-23T00:00:00.000Z",
+        "overview": "Mirei confronts Itsuki about the secrets he's been keeping.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eablCcfEGvc9UvhUNBErS30b4ig.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:9",
+        "title": "The Lady's Day Off",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-30T00:00:00.000Z",
+        "overview": "Itsuki takes Mirei on a much-needed day out.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6ML1pAvyMiZpCWKgspjI4J0hT3O.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:10",
+        "title": "The Plan to Free Narika From Isolation",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-06T00:00:00.000Z",
+        "overview": "Hinako and Itsuki try several strategies to make Narika more approachable to her classmates.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5pRR4I3Guw61JWIkRH81S3lO7iV.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:11",
+        "title": "The Lady's Showdown",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-13T00:00:00.000Z",
+        "overview": "Hinako and Narika face off in a tennis match for the right to an outing with Itsuki.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cbaKHTheBgbBJXmrwd7au3HETZb.jpg"
+      },
+      {
+        "id": "tmdb:312849:1:12",
+        "title": "All Out of My League",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-20T00:00:00.000Z",
+        "overview": "Narika feels confident as the day of the sports competition arrives.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mv4DBpjlcByhIVVzkqrYYCE8plC.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

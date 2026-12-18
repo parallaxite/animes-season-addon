@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "id": "tmdb:308874",
+    "imdb_id": "tt39246964",
+    "type": "series",
+    "name": "KAIJU GIRL CARAMELISE",
+    "poster": "https://image.tmdb.org/t/p/w780/jnzPR4Pb8T8zwOl6k5ekuW3MSBa.jpg",
+    "background": "https://image.tmdb.org/t/p/original/vvbIW2xspYigrgTHTmTSzVDgfKl.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt39246964/img",
+    "description": "Kuroe Akaishi just wants a normal high school life—but that’s impossible with a rare condition that turns her into a giant kaiju whenever her emotions spike! Things get even worse when she falls for Arata Minami, the most popular boy in class. Now every blush, heartbeat, and crush could trigger a monster transformation. Can Kuroe survive high school love before it destroys everything around her?!",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Comedy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.4",
+    "cast": [
+      "Hikari Senga",
+      "Daishi Kajita",
+      "Akira Sekine",
+      "Haruka Shiraishi",
+      "Kotono Mitsuishi",
+      "Katsuyuki Konishi",
+      "Eriko Matsui"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:308874:1:1",
+        "title": "The Kaiju Girl Appears in Tokyo",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-03T00:00:00.000Z",
+        "overview": "Outsider Kuroe begins to experience the complicated physiological changes of adolescence.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/izUk4dmeE4l4xSn22nwcZcfZRcm.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:2",
+        "title": "The Unopened Door",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-10T00:00:00.000Z",
+        "overview": "Following her outburst, Kuroe deals with the consequences of her growing mutual attraction.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q2H07GeK3KWb3g1CyEHkncBE1pR.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:3",
+        "title": "A Sparkling Weekend ~Where Dreams Come True~",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-17T00:00:00.000Z",
+        "overview": "Kuroe accepts Minami's invitation to a theme park, with a gameplan in mind in case kaiju appear.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y8Ecg5oMYq0WVyiLHqQ2Lx2vLBc.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:4",
+        "title": "The Scary Kaiju Fest",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-24T00:00:00.000Z",
+        "overview": "Rinko's old paramour returns to take Kuroe to a heavy metal festival.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sIGU41VUvvYBKP1NECuJ6FMh1NV.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:5",
+        "title": "A Gyaru and Lipstick",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-07-31T00:00:00.000Z",
+        "overview": "A new school year puts Kuroe in class with an unexpected ally.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/993dzedm0Kalv5cV9R4YUixyMSn.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:6",
+        "title": "Rairi's Forest",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-07T00:00:00.000Z",
+        "overview": "A field trip gives Kuroe and Minami a chance to grow closer, while Raimu deals with an unexpected problem.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xtakCzHbcUqpCV9MiN9i0BWupDD.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:7",
+        "title": "All Eyes on Arata",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-14T00:00:00.000Z",
+        "overview": "Arata deals with the fallout of his newfound fame.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xPez0LbsgfGlwBQxwjDhLOLvNWD.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:8",
+        "title": "Fly to Manatsu's Kaiju Island!!",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-21T00:00:00.000Z",
+        "overview": "Manatsu takes a trip to woo Harugon and invites Kuroe and Raimu to be her wingmen.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/muLpHYab3tPcPOlLGhS0muvjsQY.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:9",
+        "title": "Release the Torrent of Complaints, Kaiju Girl!",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-28T00:00:00.000Z",
+        "overview": "Arata's first TV appearance sparks an influx of insecurities for Kuroe.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4G89b0rbyBt5PBTVbmSNKp6Qu4O.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:10",
+        "title": "Don't Cry, Heartbroken Kaiju",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-04T00:00:00.000Z",
+        "overview": "Kuroe bonds with a kindred spirit while experiencing friction in her relationship with Arata.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5QKbxSg0YyH9Bv354LDZNggrAfc.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:11",
+        "title": "Kuroe vs. Akae",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-11T00:00:00.000Z",
+        "overview": "While Kuroe is at rock bottom, a giant flying kaiju threatens the city.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sLqaXguaUGv9V6yRxK6JLVfMp6q.jpg"
+      },
+      {
+        "id": "tmdb:308874:1:12",
+        "title": "Charge This One Strike with Love",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-18T00:00:00.000Z",
+        "overview": "The threat of the flying kaiju continues as all hope seems lost.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t4K0tOjV4djnOoDQebXq4TimFXG.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

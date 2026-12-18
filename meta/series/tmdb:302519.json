@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "id": "tmdb:302519",
+    "imdb_id": "tt38273525",
+    "type": "series",
+    "name": "Victoria of Many Faces",
+    "poster": "https://image.tmdb.org/t/p/w780/7Wci7R75gJDzVugs3EzHKGDhPLE.jpg",
+    "background": "https://image.tmdb.org/t/p/original/az2Y3Cfy3JcDUuCicU2u3MnNUo4.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt38273525/img",
+    "description": "Betrayed by her own organization, Chloe flees her life as a spy and starts over under the new identity of Victoria in the Kingdom of Ashberry. Victoria wants a simple civilian life, but the locals have other plans, becoming enmeshed with an abandoned girl and a knight. As the trio bonds and Victoria’s past catches up to her, the skills she perfected as a spy prove useful in her new life.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.4",
+    "cast": [
+      "Chika Anzai",
+      "Shion Wakayama",
+      "Yohei Azakami"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:302519:1:1",
+        "title": "Free, Unbound by Anyone",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-08T00:00:00.000Z",
+        "overview": "Chloe decides to leave her life as an agent behind to start over as \"Victoria Sellars\" and seek her happiness.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/accJ1RV7Yi3caWECgWlipxXV7J8.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:2",
+        "title": "No One Should Feel Sorry for Me",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-15T00:00:00.000Z",
+        "overview": "After finding a job and a place, Victoria is reunited with Jeffrey.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6F9I1JbdfW4lp7XtXMd1mHcq4eI.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:3",
+        "title": "I Couldn't Become Someone to Be Depended Upon",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-22T00:00:00.000Z",
+        "overview": "Victoria and Jeffrey attend the royal ball, and an incident happens.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/93ZvyYhXAxRDdaBfSh16oYxr8hS.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:4",
+        "title": "Are You Going to Arrest Me?",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-29T00:00:00.000Z",
+        "overview": "After being followed, Victoria takes down a mysterious man in mask.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/scGtjeKh0PYUbgis3cX2sdAsHuw.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:5",
+        "title": "Prepared to Pay for What I've Done",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-05T00:00:00.000Z",
+        "overview": "Victoria gets the attacker from the dance party out of prison.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4cEF3A1TUXd177jumSsINrTkYBe.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:6",
+        "title": "Think About This Child's Happiness",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-12T00:00:00.000Z",
+        "overview": "Just when Victoria seems to be gaining allies, a Barone shows up and asks to adopt Nonna.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sFi42SnsezD2fGOT6HoVdwYS8XM.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:7",
+        "title": "I Made Great Memories",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-19T00:00:00.000Z",
+        "overview": "Nonna comes back, but Victoria makes a decision to leave.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ifaEQIt9nU4A6LhPZInzdcIezOD.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:8",
+        "title": "I Am Truly Thankful",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-26T00:00:00.000Z",
+        "overview": "Victoria and Nonna live in Randall under aliases, and Jeffrey resigns from his job to find Victoria.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pMlSDHkoPCa4hWuE1Ti7eeWKjpx.jpg"
+      },
+      {
+        "id": "tmdb:302519:1:9",
+        "title": "No Matter What Happens in the Future",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-02T00:00:00.000Z",
+        "overview": "Jeffrey finds Victoria at the Cadiz summer festival, and they confess their secrets to each other.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/89cSZOBffh20Ifl6UcUGfitcV0W.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

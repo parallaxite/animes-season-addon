@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "id": "tmdb:260823",
+    "imdb_id": "tt35346717",
+    "type": "series",
+    "name": "From Old Country Bumpkin to Master Swordsman",
+    "poster": "https://image.tmdb.org/t/p/w780/ujQp5egkJOkDHx4TehlgHePFcRv.jpg",
+    "background": "https://image.tmdb.org/t/p/original/sEagMcuLL3beaHc3ToiZicMuYSb.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt35346717/img",
+    "description": "Beryl Gardenant, a middle-aged swordsman running a dojo in the backwaters, lives a quiet life, until Allucia, former student and Commander of the Royal Order of Knights, appears! Beryl’s life is about to change dramatically! City life. Old students. New friends and formidable foes. It’s all too much. But after years of training, he has mad skills, and he’s been dubbed “the backwater swordmaster.”",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Comedy"
+    ],
+    "releaseInfo": "2025",
+    "imdbRating": "7.3",
+    "cast": [
+      "Hiroaki Hirata"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:260823:1:1",
+        "title": "The Old Country Bumpkin Goes to the Capital",
+        "season": 1,
+        "episode": 1,
+        "released": "2025-04-05T00:00:00.000Z",
+        "overview": "Beryl Gardenant lives a quiet life running a dojo in the backwaters, until Allucia, his former student, appears with a new job for him – special instructor to the knights she commands! Beryl accepts the job, but Vice-Commander Henblitz doesn’t think he’s up to the task and challenges him to a duel.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fN2oP5mwqQrieHWuJwZ9AjU7Z2k.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:2",
+        "title": "The Old Country Bumpkin Is Astounded by a Wizard",
+        "season": 1,
+        "episode": 2,
+        "released": "2025-04-12T00:00:00.000Z",
+        "overview": "Allucia reminisces about her training with Beryl, and her resolve to have him instruct the knights hardens. While taking in the city sights with Curuni, Beryl meets up with Ficelle, another former student. She surprises him with her magic. But another wizard gives him even more of a surprise!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hQD0eOu9tVdeozQ9TBgB8XicOD7.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:3",
+        "title": "The Old Country Bumpkin Weathers a Fierce Attack",
+        "season": 1,
+        "episode": 3,
+        "released": "2025-04-19T00:00:00.000Z",
+        "overview": "Former student and top-ranking adventurer Surena enlists Beryl’s help to train new adventurers. At the Adventurer’s Guild, Beryl ends up in a duel with her to prove he has what it takes for the job. He isn’t really happy with the turn of events, but Surena seems to feel differently.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iEtfZyiY9Q2cmWsukUCPqutmtJE.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:4",
+        "title": "The Old Country Bumpkin Takes Flight With a Monster",
+        "season": 1,
+        "episode": 4,
+        "released": "2025-04-26T00:00:00.000Z",
+        "overview": "To protect the new adventurers, Beryl faces off against a dangerous monster. Unlike other opponents, it acts on instinct, and he’s drawn into a ferocious battle, unable to get a read on its moves. Later on, he faces an encounter that will turn his future upside down.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ivChYvdHv1HHbd1IoDOb8suDbeQ.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:5",
+        "title": "The Old Country Bumpkin Gets Enraged by the Bad Guys",
+        "season": 1,
+        "episode": 5,
+        "released": "2025-05-03T00:00:00.000Z",
+        "overview": "Beryl encounters a pickpocket. Seeing the despair in her eyes, he confronts her in an attempt to get her to open up, but it’s not as easy as he thinks. With the help of Allucia and Lucy, he strives to help her free herself from the clutches of shadowy forces and the evil that binds her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eco8LR3aqjMUe56ok1BOW2eKv4r.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:6",
+        "title": "The Old Country Bumpkin Faces the Dead",
+        "season": 1,
+        "episode": 6,
+        "released": "2025-05-10T00:00:00.000Z",
+        "overview": "Someone is controlling the lowlifes taking advantage of Mewi behind the scenes. Religion and international relations come to the forefront, and with no ties that might cause an international incident, Beryl is asked to flush out the mastermind. New sword in hand, Beryl battles for Mewi’s future.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wUZzO0uWxbUqwypk0dzmaaTxaTc.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:7",
+        "title": "The Old Country Bumpkin Learns the Challenges of Parenting",
+        "season": 1,
+        "episode": 7,
+        "released": "2025-05-17T00:00:00.000Z",
+        "overview": "Beryl and Mewi start living in the house Lucy gave Beryl. Although unsure, Beryl works on becoming a parent figure for Mewi. When they find out that the magic institute Mewi is enrolled at has a student dormitory, Beryl wonders whether it is best for her to live with him, or on campus.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vrd8UwqZkMkExE1Hom4825HTNr.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:8",
+        "title": "The Old Country Bumpkin Gets Struck by a Lightning-Fast Sword",
+        "season": 1,
+        "episode": 8,
+        "released": "2025-05-24T00:00:00.000Z",
+        "overview": "When a delegation from a neighboring country arrives, Allucia asks Beryl to help guard the VIPs, and he can’t refuse. Beryl needs the right clothes for the job, so he and Allucia go shopping. It’s just like a date! The next day, Allucia approaches Beryl with an offer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nDta186D8z2EuPSYLcQVYOtkxvU.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:9",
+        "title": "The Old Country Bumpkin Goes on His First Hunt in Ages",
+        "season": 1,
+        "episode": 9,
+        "released": "2025-05-31T00:00:00.000Z",
+        "overview": "Mewi needs a new bag for school, so Beryl goes shopping. But he quickly realizes just how expensive bags can be! A job offer from Surena provides a means to make some extra cash, and he jumps at the chance. But he soon realizes – this job is one even high-ranking adventurers have never completed!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eiCBW8evSk7qHSsaEBTBbGvnbPz.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:10",
+        "title": "The Old Country Bumpkin Guards a Princess",
+        "season": 1,
+        "episode": 10,
+        "released": "2025-06-07T00:00:00.000Z",
+        "overview": "The Vice Commander of the Holy Order of the Church of Sphene is Beryl’s former student, Rose, and he renews his ties with her. When the delegation arrives, Beryl is assigned to guard the two royal families as they tour the capital. But a shadow looms over what is supposed to be a joyous event.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ipJuDHr6ltEW8xIyQXXeyP6Y1OH.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:11",
+        "title": "The Old Country Bumpkin Throws Himself into a Deadly Fight",
+        "season": 1,
+        "episode": 11,
+        "released": "2025-06-14T00:00:00.000Z",
+        "overview": "Beryl helps protect the royal family from assassins, but the assassins all kill themselves, and any clues to the mastermind are lost. Lucy thinks a conflict between royalty and religion is at play. Despite Beryl wanting to cancel the tour of the capital to keep the prince safe, the plan goes ahead.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lBLyb8Pg780toRJouX6uO5xfXmV.jpg"
+      },
+      {
+        "id": "tmdb:260823:1:12",
+        "title": "The Old Country Bumpkin Gets Praised as a Master Swordsman",
+        "season": 1,
+        "episode": 12,
+        "released": "2025-06-21T00:00:00.000Z",
+        "overview": "It was Rose behind the flood of assassins. Beryl confronts her in an effort to find where her true intentions lie. Rose tells him, and the two draw their swords against each other. What will the outcome be in this battle between master and student?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bViPaj52dtLGQFnvA6l4a8a5eXb.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:1",
+        "title": "The Old Country Bumpkin Takes on a New Position",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-07-08T00:00:00.000Z",
+        "overview": "A few months into his appointment as the Liberion Order's special instructor, Beryl Gardenant is settling into his new life in the capital. One day, he's visited by Lucy and Ficelle, who ask him to become a temporary instructor at the Magic Institute. Beryl joins the sword magic course where Mewi is enrolled, witnesses Ficelle's teaching methods, and finds himself facing off against her...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iRvo8QxVm4FNGWNCDUuMLazALy2.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:2",
+        "title": "The Old Country Bumpkin Watches Them Grow",
+        "season": 2,
+        "episode": 2,
+        "released": "2026-07-15T00:00:00.000Z",
+        "overview": "Beryl wrestles with teaching Ficelle - who is a terrible teacher - how to actually teach. Mewi struggles to fit in with her fellow students, but a conversation with Cindy at lunch hints at that beginning to change. At a small party, Beryl views both Mewi and Ficelle's growth with satisfaction. And then an unexpected disturbance rocks the Magic Institute.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p2vWK6HOQMorOs2Ptp8sDG6TFWV.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:3",
+        "title": "The Old Country Bumpkin Sees Himself in an Old Man",
+        "season": 2,
+        "episode": 3,
+        "released": "2026-07-22T00:00:00.000Z",
+        "overview": "Wolf-shaped shadows attack the teachers and magic is rendered useless on campus. Able to fight even without magic, Beryl and Ficelle force their way into the school in an effort to uncover the cause of the strange happenings. When shadow wolves appear in the cafeteria, Mewi and her classmates decide to confront them, despite their inexperience. Two battles unfold - so how will they end?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oNQVsqbnY0hEnN6BN2ANFr9VQh2.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:4",
+        "title": "The Old Country Bumpkin Returns Home",
+        "season": 2,
+        "episode": 4,
+        "released": "2026-07-29T00:00:00.000Z",
+        "overview": "A letter addressed to Beryl arrives from Beaden. Sent by his father Mordea, it urges him to return to the village for an annual event unique to the village. With the Magic Institute on summer break, Beryl invites Mewi to accompany him and Henblitz. Then Curuni invites herself along. It's the first time Beryl's been home since his move to the city. The next day, an unexpected confrontation occurs.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cOPM3holAzpUTq8BfFTU6JQkm9k.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:5",
+        "title": "The Old Country Bumpkin Lets Out a Roar",
+        "season": 2,
+        "episode": 5,
+        "released": "2026-08-05T00:00:00.000Z",
+        "overview": "Their mission to take down the saberboar begins. Curuni achieves her long-cherished goal of taking one down and realizes how much stronger she has become. Randrid makes full use of the skills he honed as an adventurer and puts his swordsmanship to good use. Impressed, Henblitz challenges him to a sparring match - which ignites something in the hearts of both Beryl and another swordsman.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mbb1wfZplcE7M6NTqrkltDEuGyb.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:6",
+        "title": "The Old Country Bumpkin Faces Off Against His Father",
+        "season": 2,
+        "episode": 6,
+        "released": "2026-08-12T00:00:00.000Z",
+        "overview": "With the saberboar threat eliminated, Beaden holds its annual festival. The friendship between Henblitz and Randrid grows, while Adel and Edel fuss over Mewi. Beryl watches it all and reflects on his own feelings over the years. Then Mordea arrives and the two head for the dojo. Can Beryl overcome the giant wall that is his father?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5u3YeCiFhHwISflTdGfq7R4qmAX.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:7",
+        "title": "The Old Country Bumpkin Gets an Invitation from Nobility",
+        "season": 2,
+        "episode": 7,
+        "released": "2026-08-19T00:00:00.000Z",
+        "overview": "A banquet is being held in the lands of the Margrave of Flumvelk, a region bordering Sphenedyardvania, and both Allucia and Beryl have been invited. The visit is also a chance to confirm the route the soon-to-be-wed Princess Salacia will take to her new home. Along the way, Beryl gives advice to a young knight. When he arrives at his destination, an unexpected reunion awaits him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/whkbZVFXfV4bD5wRJ96mzefqXKV.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:8",
+        "title": "The Old Country Bumpkin Gets a Marriage Proposal",
+        "season": 2,
+        "episode": 8,
+        "released": "2026-08-26T00:00:00.000Z",
+        "overview": "Shueste, the sister of Beryl's former student Warren, relentlessly pursues Beryl - but for a good reason. Seeing this upsets Allucia, Warren explains both his and Shueste's motives, and encourages Allucia to make her own move. Beryl's actions at the banquet leave Shueste even more smitten. Having finished their assignment, Beryl and Allucia head home - but face an unforseen encounter on the way.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lDAEzObRmO40F45a1xwTOO0lGXf.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:9",
+        "title": "The Old Country Bumpkin Goes to the Holy City",
+        "season": 2,
+        "episode": 9,
+        "released": "2026-09-02T00:00:00.000Z",
+        "overview": "Back in the capital, Beryl struggles to shake his guilt over Vesper's grave injuries, while Surena tries to cheer him up. The day of Princess Salacia's wedding draws near, and Beryl joins the escort detail. After a short reunion with Shueste and with the threat of an attack by the Verdapis Mercenary Company looming, they reach Dilmahakha, the holy city of Sphenedyardvania. But who is watching him?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bbab7XKwesfBM80RaHuPswbuBWT.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:10",
+        "title": "The Old Country Bumpkin Sees in the New Year",
+        "season": 2,
+        "episode": 10,
+        "released": "2026-09-09T00:00:00.000Z",
+        "overview": "Allucia and Gatoga visit Beryl at his lodgings in Dilmahakha, and Gatoga shows Beryl around the city. Once they're alone, Gatoga tells him what became of Rose. Back in Baltrain, Curuni and Ficelle put Mewi through special training, while Lucy and Ibroy meet in secret. The new year arrives, bringing Princess Salacia's wedding - and screams of terror ring out through the cathedral.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1arhwEzL0GnpdYu7HTKVzncaLJg.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:11",
+        "title": "The Old Country Bumpkin Flies into a Rage",
+        "season": 2,
+        "episode": 11,
+        "released": "2026-09-16T00:00:00.000Z",
+        "overview": "The Verdapis Mercenary Company bursts into the cathedral. Beryl moves to stop them, but Ibroy yells, \"They're on our side!\" Forced into an uneasy alliance, Beryl and the others escort the prince and princess safely to the palace. Along the way, Beryl's rage clashes with Hanoy's pride as a mercenary. But an even greater crisis engulfs the Holy City - caused by none other than Pope Morris himself.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/54lYU8CzpA5yicrMmajy9Jb2OUO.jpg"
+      },
+      {
+        "id": "tmdb:260823:2:12",
+        "title": "The Old Country Bumpkin Goes Home",
+        "season": 2,
+        "episode": 12,
+        "released": "2026-09-23T00:00:00.000Z",
+        "overview": "The masked White Maiden is revealed to be none other than Beryl's former student, Rose. Beryl and the White Maiden meet up with Allucia and Surena, who have successfully taken down the Chimera, and they head to back up the Verdapis Mercenary Company. There, they find Hanoy on the brink of defeat - and Pope Morris standing calmly before him. The final battle is about to begin.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4ow7MDbeObpoDRKph3xdsUwuYbe.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

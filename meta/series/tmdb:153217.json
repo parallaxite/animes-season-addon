@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "id": "tmdb:153217",
+    "imdb_id": "tt38939446",
+    "type": "series",
+    "name": "Sparks of Tomorrow",
+    "poster": "https://image.tmdb.org/t/p/w780/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+    "background": "https://image.tmdb.org/t/p/original/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt38939446/img",
+    "description": "In an alternate past, an unlikely duo team up to look for a missing catalog that could bring electricity to the smoke-filled streets of Kyoto.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.3",
+    "cast": [
+      "Yuma Uchida",
+      "Sora Amamiya",
+      "Koki Uchiyama",
+      "Daisuke Ono",
+      "Shunsuke Takeuchi",
+      "Minako Kotobuki",
+      "You Taichi",
+      "Natsumi Kawaida"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:153217:1:1",
+        "title": "The Electric Boy",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-05T00:00:00.000Z",
+        "overview": "Early 20th-century Kyoto. Kihachi witnesses the wonders of electricity with Seiroku. Four years later, alone and cynical, he meets a girl deep in prayer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ayf2wRte1LbYnnpRGSEKsPDiQMt.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:2",
+        "title": "The Mysteries of the Catalog",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-12T00:00:00.000Z",
+        "overview": "In a haze of incense, Yosuke storms into Kihachi's workshop and demands the Catalog — and his fiancée. But why does Inako have it in the first place?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/npoELyxTAcP9qKjRjnmi6OVa1tp.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:3",
+        "title": "Their Dream",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-19T00:00:00.000Z",
+        "overview": "Full of denial, Yosuke clashes with Kihachi. Later, Inako's sharp senses reveal a secret and her belief inspires Kihachi to recreate an invention.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oUaQ5bCO3RWRYu9uoNjfpwMoiEi.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:4",
+        "title": "The Steadfast Girl",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-26T00:00:00.000Z",
+        "overview": "Inako meets a grieving shop owner whose loss echoes her own. Fully believing in Kihachi's skills, she asks him to build an electric machine to help.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jOPP1KT8azBzsEFh79mGh0RD4eb.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:5",
+        "title": "Proof of Love",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-02T00:00:00.000Z",
+        "overview": "Kihachi's latest experiment catches the eye of a strange university graduate, who's convinced that it can help him prove his passion to his crush.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lkXLBaKAO2EgNLzWBSX7LB9aipJ.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:6",
+        "title": "The Sound of Innovation",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-09T00:00:00.000Z",
+        "overview": "Yosuke challenges Kihachi and the gang to a music battle. With only Inako having musical experience, can they master electric instruments in a week?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/851Wb2Ihn16SwJm0Df9LXDISlPW.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:7",
+        "title": "Elopement",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-16T00:00:00.000Z",
+        "overview": "On the day of Inako's engagement ceremony, Kihachi urges her to chase her dreams and helps her escape. Guided by Stuart's letter, they head for Shiga.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oMxHUC8SJl5f3RmjmDH0K64F0U4.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:8",
+        "title": "His Brother's Footsteps",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-23T00:00:00.000Z",
+        "overview": "Before Kihachi can figure out how to fix the electric key, Kengo breaks down and confesses the secret he's been carrying for the past three years.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3xQRRmYBop34ho5jpJzmFlzqRWt.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:9",
+        "title": "Time to Part",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-30T00:00:00.000Z",
+        "overview": "Kihachi makes a shocking decision to protect Inako, but she takes matters into her own hands. Yosuke reminisces about his first meeting with Seiroku.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r6RC0IP6OWMqKKUs9u4UpBe65IX.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:10",
+        "title": "Engagement Trouble",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-06T00:00:00.000Z",
+        "overview": "Yosuke makes a critical discovery. After Inako and Kihachi clear up their misunderstanding, they help Kengo reconcile with Noriko using a shocking plan.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n8512j5Qq29CLG4zbXzGObcYyDr.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:11",
+        "title": "The Enticing Circuit",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-13T00:00:00.000Z",
+        "overview": "After Inako and Saki sneak into Yosuke's office to find clues about the Electric Brocade, Kihachi vanishes. Inako realizes that her father holds the key.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gsv8bViwjm41uvz9rlpoIH6WHUK.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:12",
+        "title": "Electric Brain",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-20T00:00:00.000Z",
+        "overview": "Inako and Kihachi throw themselves into pursuing their dreams. Determined to fulfill Seiroku's vision, Yosuke ropes Kihachi into a colossal project.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wJ8jfKOmUxY5fOXuXhIwDfdZTCq.jpg"
+      },
+      {
+        "id": "tmdb:153217:1:13",
+        "title": "To the Future We Desire",
+        "season": 1,
+        "episode": 13,
+        "released": "2026-09-27T00:00:00.000Z",
+        "overview": "As the Electric Brain goes berserk, Kihachi, Inako and Yosuke confront their destinies. Who will stay stuck in the past or look towards the future?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cYA5KHIYZLN7gzT6qRaw7Kovjv7.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

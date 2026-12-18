@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "id": "tmdb:293489",
+    "imdb_id": "tt39113208",
+    "type": "series",
+    "name": "The Ogre's Bride",
+    "poster": "https://image.tmdb.org/t/p/w780/oZHzniVRilau9vY7mOe36smC09T.jpg",
+    "background": "https://image.tmdb.org/t/p/original/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt39113208/img",
+    "description": "In a world where humans and ayakashi–supernatural beings–coexist, being chosen as an ayakashi’s bride is the ultimate honor. Yuzu, an ordinary schoolgirl, has been overlooked her whole life, eclipsed by the shadow of her sister Karin, a chosen bride. Just when Yuzu has had enough, she unexpectedly captures the heart of Reiya, a dashing ogre from a powerful clan who claims Yuzu as his own.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.4",
+    "cast": [
+      "Saori Hayami",
+      "Yuuichirou Umehara",
+      "Manaka Iwami",
+      "Ryota Osaka",
+      "Sayaka Senbongi",
+      "Natsuki Hanae"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:293489:1:1",
+        "title": "Destiny",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-05T00:00:00.000Z",
+        "overview": "Yuzu dreams of being loved by someone, since her family has always cast her aside.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gBkgyL3k4K2qqTNu4YYNv7bGh3L.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:2",
+        "title": "Special Someone",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-12T00:00:00.000Z",
+        "overview": "Reiya brings Yuzu to his home and announces that she is his bride.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oQWjLtlMLTAQCQhNvGJi5wbr7FJ.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:3",
+        "title": "Decision",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-19T00:00:00.000Z",
+        "overview": "Yuzu returns to her parents' house to collect personal items and finalize her adoption by her grandparents.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cczV732dNAc9TKqDMpmjQVp46Gx.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:4",
+        "title": "Is Their Love for Their Brides Eternal?",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-26T00:00:00.000Z",
+        "overview": "As Reiya provides Yuzu with everything she needs, she is reluctant to become too dependent on him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b1T9dNM6YHl69UbJV8uINV4ym94.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:5",
+        "title": "My Rival is a Capable Secretary",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-02T00:00:00.000Z",
+        "overview": "Yuzu begins working for Reiya and learns more about his relationship with his secretary Takamichi.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1dQGhai6FVqraPp9cSKS3RbCl0z.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:6",
+        "title": "Touko and Nyankichi",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-09T00:00:00.000Z",
+        "overview": "While Yuzu puzzles over her feelings for Reiya, Touko explains how she and Nyankichi got together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tLAVcGCXaZFdtxOQOfxmgGEM5hi.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:7",
+        "title": "Reiya's Secret Lover",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-16T00:00:00.000Z",
+        "overview": "Sakurako visits Yuzu and warns her not to get between Reiya and Takamichi.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tp15hAM7eqUBXmJqpedopilCDrJ.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:8",
+        "title": "The Bewitching Visitor",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-23T00:00:00.000Z",
+        "overview": "Yuzu's sister and parents break into her grandparents' house and demand that she come home.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iNKLdfeaxPVclUjTVCPq3JRfs44.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:9",
+        "title": "Self-Awareness",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-30T00:00:00.000Z",
+        "overview": "Yuzu confronts Reiya about the rumors she's been hearing.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A4LG2HBRihQn7imh4oT3SUsW4ZM.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:10",
+        "title": "The Demon Banquet",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-06T00:00:00.000Z",
+        "overview": "Yuzu attends the demon banquet, where she meets Reiya's parents and runs into her sister.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k9KFc7ctxkCddWZ3iIGjy93H7GD.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:11",
+        "title": "The Bride Sisters",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-13T00:00:00.000Z",
+        "overview": "Years before Karin had such disdain for Yuzu, she adored her older sister.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oTfERq8anVUlSbzQbppYrlRrmfb.jpg"
+      },
+      {
+        "id": "tmdb:293489:1:12",
+        "title": "The Ogre's Bride",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-20T00:00:00.000Z",
+        "overview": "Yuzu says goodbye to her sister forever and embraces her new life.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/N5tzjpVr6C6PKoFfNFMYb6pCpu.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

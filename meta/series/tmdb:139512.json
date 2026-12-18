@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "id": "tmdb:139512",
+    "imdb_id": "tt16255458",
+    "type": "series",
+    "name": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+    "poster": "https://image.tmdb.org/t/p/w780/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
+    "background": "https://image.tmdb.org/t/p/original/c0oFoz7PttzMLsQOQn54Lcu8V9d.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt16255458/img",
+    "description": "An ordinary office worker is reincarnated as Leon into a particularly punishing dating sim video game, where women reign supreme and only beautiful men have a seat at the table. But Leon has a secret weapon: he remembers everything from his past life, which includes a complete playthrough of the very game in which he is now trapped. Watch Leon spark a revolution to change this new world in order to fulfill his ultimate desire...of living a quiet, easy life in the countryside!",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2022",
+    "imdbRating": "7.4",
+    "cast": [
+      "Takeo Otsuka",
+      "Kana Ichinose",
+      "Fairouz Ai",
+      "Ayane Sakura",
+      "Kenichi Suzumura",
+      "Kohsuke Toriumi",
+      "Shinnosuke Tachibana",
+      "Koji Yusa"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:139512:1:1",
+        "title": "I Hate This World",
+        "season": 1,
+        "episode": 1,
+        "released": "2022-04-03T00:00:00.000Z",
+        "overview": "Leon is reincarnated in the world of the \"otome game\" he was playing as the third son of an impoverished baron. While he's trying to find happiness as a \"mob\" or background character, he's offered a terrible marriage proposal.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fNLjnBgnvk6dld2qaadgAHtsk63.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:2",
+        "title": "Hey, Girl. Wanna Get Some Tea?",
+        "season": 1,
+        "episode": 2,
+        "released": "2022-04-10T00:00:00.000Z",
+        "overview": "Leon officially begins attending the academy. Though the romantic interests he saw in the game are present, for some reason the girl with them is not the protagonist of the otome game, but a girl he doesn't recognize. Leon feels there is something off about the situation...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/al07YxqooDeZ0fYZW1Fhd7AVWJ4.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:3",
+        "title": "Let's Duel, Prince",
+        "season": 1,
+        "episode": 3,
+        "released": "2022-04-17T00:00:00.000Z",
+        "overview": "Marie is being bullied by Angelica's followers. Because events don't match what happened in the otome game, Leon attempts to gather information on Marie.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yYk6AhWhJj8RVoe1pFDqT9NXXiO.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:4",
+        "title": "Mind If I Go Easy on You?",
+        "season": 1,
+        "episode": 4,
+        "released": "2022-04-24T00:00:00.000Z",
+        "overview": "Leon's Armor Arroganz is mocked for being old fashioned, and the weapon Luxion has prepared for him is... a shovel! The audience ridicules Leon, but will he be able to defeat his five opponents?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3KIvhHQtZ89lG0HT2A35qtDZjv3.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:5",
+        "title": "It's Awesome",
+        "season": 1,
+        "episode": 5,
+        "released": "2022-05-01T00:00:00.000Z",
+        "overview": "Leon's duel against Julius and his kingdom's best Armor begins. Why does Julius choose Marie over Angelica? His feelings drive him to attack Leon...!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lod97GqJGX9hAPhm6JnNQNm4b8x.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:6",
+        "title": "A Cultural Festival? It'll Be My First",
+        "season": 1,
+        "episode": 6,
+        "released": "2022-05-08T00:00:00.000Z",
+        "overview": "Leon and his friends open a cafe at the school festival. However, Julius' posse open their own cafe, and a mysterious girl trying to get close to Leon appears before Olivia. It looks like there's trouble ahead at this school festival...!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i66pPpoSgvOH34x2hj6ntpKIB5v.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:7",
+        "title": "We Both Hate Hot Guys",
+        "season": 1,
+        "episode": 7,
+        "released": "2022-05-15T00:00:00.000Z",
+        "overview": "Jilk appears in the bike race held on the final day of the academy festival. However, he is obstructed by the followers of his ex-fiancee and is badly injured. The situation develops further, and Leon finds himself dragged into it...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/coYlQNFXe8lsaIR4fL241plfTwZ.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:8",
+        "title": "This Isn't a Game",
+        "season": 1,
+        "episode": 8,
+        "released": "2022-05-22T00:00:00.000Z",
+        "overview": "Olivia finds herself pushed into a corner by Stephanie. Meanwhile, while understanding Olivia should resolve the pirate hunting situation, he chooses to prioritize efficiency and gets involved.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ggRzZY7uhCgvoSbkPhm6mEquRBJ.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:9",
+        "title": "She's a Doormat",
+        "season": 1,
+        "episode": 9,
+        "released": "2022-05-29T00:00:00.000Z",
+        "overview": "Leon's attempt to support Olivia backfires. He attempts to clearly define their relationship as one between mob and protagonist, but... Meanwhile, during a sword fight against Brad, he realizes the difference in their resolve.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o9AKY6aXhErv1pqMZKfF3YRuMpj.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:10",
+        "title": "Unlike You Wannabe Nobles",
+        "season": 1,
+        "episode": 10,
+        "released": "2022-06-05T00:00:00.000Z",
+        "overview": "The school trip begins, and Leon heads to the southern island where the item he seeks can be found. Once there, he runs into Angelica and Olivia at a shrine dedicated to marriage while things are still awkward between them.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWuTnMyEWn98Em82HKsA4hoawap.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:11",
+        "title": "What I Can Do Now",
+        "season": 1,
+        "episode": 11,
+        "released": "2022-06-12T00:00:00.000Z",
+        "overview": "Leon weaves his way through the horde of monsters alone in order to rescue Angelica. Meanwhile, Chris and Olivia battle fiercely alongside the other students on the passenger ship, but they're surrounded by the duchy's fleet...!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cG6gGHLW7QzDhg1P20r9lxU19NJ.jpg"
+      },
+      {
+        "id": "tmdb:139512:1:12",
+        "title": "No Matter How Tough the World of Otome Games Is",
+        "season": 1,
+        "episode": 12,
+        "released": "2022-06-19T00:00:00.000Z",
+        "overview": "Forced to face off against the Black Knight, Leon, through cunning tactics, manages to defeat his formidable opponent and bring the enemy forces to his mercy. This act gains him more fame and notoriety with the Holfort Kingdom, and he is appointed as Viscount.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tcKwRtdGkzcVif63EaujHaFwumo.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:1",
+        "title": "It's Always Love That Saves the World",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-07-08T00:00:00.000Z",
+        "overview": "Leon's hopes for a peaceful life are shattered when he's appointed to be one of the Saint's guards.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/26U0U6bMnqW16QFxi3UfGd9an0q.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:2",
+        "title": "Do You Enjoy the Aesthetics of Destruction?",
+        "season": 2,
+        "episode": 2,
+        "released": "2026-07-15T00:00:00.000Z",
+        "overview": "Leon and his companions head to an elf island in search of treasure.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4lYfFA3m24YbLlM69ZkGIn6buqu.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:3",
+        "title": "Hey, Brat",
+        "season": 2,
+        "episode": 3,
+        "released": "2026-07-22T00:00:00.000Z",
+        "overview": "The expedition is successful, but Leon's problems begin before he can even make it back to the academy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xDaMDbGXTBnSVvdaxrZqIWAp9y3.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:4",
+        "title": "They're Flip-Flopping Again?",
+        "season": 2,
+        "episode": 4,
+        "released": "2026-07-29T00:00:00.000Z",
+        "overview": "Leon is arrested for treason, and Marquis Frampton and the duchy appear to be conspiring together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c40MqHhEmZIKzBjMqOlegSh5OFm.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:5",
+        "title": "I Love Facades",
+        "season": 2,
+        "episode": 5,
+        "released": "2026-08-05T00:00:00.000Z",
+        "overview": "Julius and the idiots attempt to rescue Leon, and Marie crumbles on the front line.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iTgjzEW9FA7lA61WwBwduiOibQy.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:6",
+        "title": "If I Don't Like It, I'll Just Run",
+        "season": 2,
+        "episode": 6,
+        "released": "2026-08-12T00:00:00.000Z",
+        "overview": "Leon says he can defeat the invaders, but only if he's made supreme commander.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gHUeGOYCYk4f6MZ9eDmb5bmcF7M.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:7",
+        "title": "Shut Your Filthy Mouth, Scum",
+        "season": 2,
+        "episode": 7,
+        "released": "2026-08-19T00:00:00.000Z",
+        "overview": "Leon and Marie realize they know each other from their past lives, and Leon confronts Marquis Frampton.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AwyOUPajn9CvD2tiiiaP1qA8lfg.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:8",
+        "title": "You Can't Quantify Love!",
+        "season": 2,
+        "episode": 8,
+        "released": "2026-08-26T00:00:00.000Z",
+        "overview": "Marie and the idiots are recruited to activate the royal ship, and Leon prepares for war.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/53p4XxrgqFFQc6HYwbbOCzSGyva.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:9",
+        "title": "Livia...",
+        "season": 2,
+        "episode": 9,
+        "released": "2026-09-02T00:00:00.000Z",
+        "overview": "Leon's forces engage the guardians of the sky and sea.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z605BW0wQPK0P86p5RaDsuRSQhV.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:10",
+        "title": "They Hit Where It Hurts",
+        "season": 2,
+        "episode": 10,
+        "released": "2026-09-09T00:00:00.000Z",
+        "overview": "The light unleashed from the royal ship robs everyone of their will to fight, except for Vandel.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/imqi39UxhBYXbsAkl93mYuu9Dli.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:11",
+        "title": "I Don't Care About That!",
+        "season": 2,
+        "episode": 11,
+        "released": "2026-09-16T00:00:00.000Z",
+        "overview": "Olivia, Angelica, and Marie make a final desperate attempt to stop the fighting.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wNNvrxt3JKh2WbNbOR0wSLt6H0Q.jpg"
+      },
+      {
+        "id": "tmdb:139512:2:12",
+        "title": "This World Is Tough for Mobs",
+        "season": 2,
+        "episode": 12,
+        "released": "2026-09-23T00:00:00.000Z",
+        "overview": "The war between the kingdom and principality ends, and Leon looks forward to a quiet and relaxing life.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zDpvhKZIbx3WRwZtVNRTZw9iKis.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

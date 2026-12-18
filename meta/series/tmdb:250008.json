@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "id": "tmdb:250008",
+    "imdb_id": "tt41278615",
+    "type": "series",
+    "name": "Oh Boy, Was I Wrong About Her",
+    "poster": "https://image.tmdb.org/t/p/w780/mtOOvLqkttNz0xjlVv9MbartfN6.jpg",
+    "background": "https://image.tmdb.org/t/p/original/9PBeccJiwTMPE9ZR7IHrUxSCb9s.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41278615/img",
+    "description": "Seven years after making a childhood promise to always be friends, Hayato is reunited with his formerly tomboyish pal Haruki at a city high school–only now, Haruki has transformed into the girl every guy dreams about! While Haruki’s looks may have changed, with Hayato, she’s still the same pal he remembers. Despite years apart, their promise and feelings remain and deepen into something stronger.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.9",
+    "cast": [
+      "Ikumi Hasegawa",
+      "Shunichi Toki",
+      "Miharu Hanai",
+      "Natsumi Haruse",
+      "Fuka Izumi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:250008:1:1",
+        "title": "Beginning with a Summer Day",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-06T00:00:00.000Z",
+        "overview": "Childhood buddies Hayato and Haruki are reunited when Hayato moves to Tokyo and sees Haruki at his new school.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/viUUyyGeTq06gVQNBG3iylWd7up.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:2",
+        "title": "I Really Suck at Girl Talk",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-13T00:00:00.000Z",
+        "overview": "As the two old friends continue to get reacquainted, Haruki starts teasing Hayato for not owning a cell phone.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cwdAHlTyqNTClxFPvnu0DG4xpv4.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:3",
+        "title": "Produced by Himeko",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-20T00:00:00.000Z",
+        "overview": "Himeko meets Haruki for the first time in years and decides to take her shopping to help update her wardrobe.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/45VMWEw5YpAF1prXFNFQrcTuXZs.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:4",
+        "title": "Small Hands, Broad Shoulders",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-27T00:00:00.000Z",
+        "overview": "Hayato and Haruki go phone shopping together and then Haruki ends up spending the night at Hayato's apartment.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4iDK2WBOftbhKqjQ1bGb7gIusXM.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:5",
+        "title": "Discipline, Young Maiden",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-03T00:00:00.000Z",
+        "overview": "Himeko and Haruki decide to go on a diet, so Hayato starts asking friends for health-conscious recipe ideas.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rr96qpumot11oSIngkLwgFmeVQZ.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:6",
+        "title": "What About Your Camouflage!?",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-10T00:00:00.000Z",
+        "overview": "Hayato steps in when he sees Kazuki trying to make a move on Haruki, who keeps dropping her nice girl facade.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xwI3mqFtTRBeyzuBYJi2Plz2JUA.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:7",
+        "title": "You're Special",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-17T00:00:00.000Z",
+        "overview": "Hayato visits his mother in the hospital and then makes plans with Haruki and Himeko to go somewhere together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kgVK05oDSbtLZN0eBjklrWENOCu.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:8",
+        "title": "Where the Heart Is",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-24T00:00:00.000Z",
+        "overview": "Hayato, Haruki, and Himeko go to the movies as planned but end up catching an unexpected guest along the way.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kSWa2eTcx0mjU5iNWijHsL4Ntk3.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:9",
+        "title": "Truly Special",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-31T00:00:00.000Z",
+        "overview": "Haruki opens up about family issues after her rough night and Kazuki keeps trying to stir up drama at school.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2x6an4rqUwCQ1OEJvR5wMHYbQDy.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:10",
+        "title": "We Are Friends, Right?",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-07T00:00:00.000Z",
+        "overview": "Himeko sets up a group chat with Saki from Tsukinose and Hayato and his pals make plans for a day at the pool.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dGbC7Na0dcrRSQoUvBUhZbsstGu.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:11",
+        "title": "As Long As We're Together",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-14T00:00:00.000Z",
+        "overview": "Hayato and Haruki adjust to their new job and the girls shop for new swimsuits to wear on their big pool date.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/neplCRItC6WZGMo5g3FeAaZpQ3T.jpg"
+      },
+      {
+        "id": "tmdb:250008:1:12",
+        "title": "A Fresh Start",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-21T00:00:00.000Z",
+        "overview": "Hayato and friends enjoy their long-awaited pool day and then take a trip to revisit their roots in Tsukinose.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vTkuLee2HhpTonr1OagO6Wnd1VS.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

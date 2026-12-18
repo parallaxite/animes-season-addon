@@ -132,14 +132,6 @@
         "released": "2026-09-19T00:00:00.000Z",
         "overview": "Cat Dragon is headed to the Royal Capital Festival, but he doesn't seem excited.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/9B9HZH7fQ3rYLVYSZEXMMnBjZ1z.jpg"
-      },
-      {
-        "id": "tmdb:284029:2:1",
-        "title": "Episode 1",
-        "season": 2,
-        "episode": 1,
-        "released": "2027-01-09T12:00:00.000Z",
-        "overview": "The second season of Neko to Ryuu."
       }
     ],
     "behaviorHints": {

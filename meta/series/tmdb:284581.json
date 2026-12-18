@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "id": "tmdb:284581",
+    "imdb_id": "tt32862795",
+    "type": "series",
+    "name": "The Insipid Prince's Furtive Grab for the Throne",
+    "poster": "https://image.tmdb.org/t/p/w780/1h0g4w6Vh0RenRga2bmtNXT08R0.jpg",
+    "background": "https://image.tmdb.org/t/p/original/rbxKqzKkw9zrO9lKgqvXHOo4sZo.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt32862795/img",
+    "description": "To the empire, Prince Arnold is one big joke, a completely inept prince outshone by his more talented twin, Leonard. But in secret, Arnold operates as Silver, one of only five magic-wielding SS-rank adventurers on the continent. As the bloody battle for the throne intensifies after the crown prince’s death, Arnold pulls the strings from the shadows to crown his twin emperor to his own advantage.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.6",
+    "cast": [
+      "Yuma Uchida",
+      "Kikunosuke Toya",
+      "Manaka Iwami",
+      "Maaya Uchida",
+      "Kaede Hondo",
+      "Kazuhiko Inoue",
+      "Atsushi Tamaru",
+      "Ryota Takeuchi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:284581:1:1",
+        "title": "The Insipid Prince",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-06T00:00:00.000Z",
+        "overview": "Prince Arnold is willing to do whatever it takes for his twin brother to secure the throne.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rAeXjfL8dbKXpmzBg78s1GDQCY8.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:2",
+        "title": "Date at the Capital?",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-13T00:00:00.000Z",
+        "overview": "Back in the capital, Prince Arnold continues helping his brother, now with Finne by his side.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Amg6Y0oxNCnCKb9amE1zDxELOMc.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:3",
+        "title": "Elna Attacks",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-20T00:00:00.000Z",
+        "overview": "The emperor has decided to hold a competition among the princes.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9AX2AIPnZiJNEdvSn9uCf3dWyIM.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:4",
+        "title": "In Town, the Night Before the Knights’ Festival of the Hunt",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-27T00:00:00.000Z",
+        "overview": "It's the day before the Knights' Festival of the Hunt and thieves are reported to be on the loose.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sPkMGo6YJjo2hBpDYzoMoVKgo8Z.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:5",
+        "title": "The Knights' Festival of the Hunt (1)",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-03T00:00:00.000Z",
+        "overview": "The festival begins, and Elna has no intention of cutting Arnold any slack.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Nm9pG1U41qWXB8ZgLvOaRsuqm4.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:6",
+        "title": "The Knights' Festival of the Hunt (2)",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-10T00:00:00.000Z",
+        "overview": "Arnold and Elna take on the vampires, Dean and Sam.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rubIa1ppnyWjN9Xy90Krt0IzHmU.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:7",
+        "title": "Furtive Activities and Engagements",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-17T00:00:00.000Z",
+        "overview": "Arnold tries to find someone to protect Finne in his absence.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5lBGgdNelxKPhQEqlH1nP0sKCv1.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:8",
+        "title": "Shelter from the Rain",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-24T00:00:00.000Z",
+        "overview": "Arnold takes Elna on a date.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zKFYShwyovKq5vEbt6dmtVAVgVq.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:9",
+        "title": "Switching Places, and the Struggles of Arnold",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-31T00:00:00.000Z",
+        "overview": "With their ships separated, Arnold is forced to pretend to be Leonard.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fC8Gxq91DWo6jZtKMjayThVY9Fc.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:10",
+        "title": "Each of Their Roles",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-07T00:00:00.000Z",
+        "overview": "Arnold comes up with a plan to take down a dragon.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uGVsIY4dwPKyS0NrmSarEZgBGxd.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:11",
+        "title": "Leviatano Roars",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-14T00:00:00.000Z",
+        "overview": "Arnold goes back to the capital to get permission to use Elna's holy sword.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mI8NTskJXywGHNgcI5Gl7NGcGlR.jpg"
+      },
+      {
+        "id": "tmdb:284581:1:12",
+        "title": "Final Battle! Leviatano",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-21T00:00:00.000Z",
+        "overview": "Elna and Silver fight the sea dragon Leviatano.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gVt27cuIoNtD5YgxokQkJyYpFAd.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

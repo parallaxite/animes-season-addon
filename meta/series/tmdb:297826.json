@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "id": "tmdb:297826",
+    "imdb_id": "tt32869308",
+    "type": "series",
+    "name": "Tomb Raider King",
+    "poster": "https://image.tmdb.org/t/p/w780/xDW6cor12UD0b2IqboQWnrIn0UO.jpg",
+    "background": "https://image.tmdb.org/t/p/original/irM3WhxOorkklhx5To9cfG2ktM6.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt32869308/img",
+    "description": "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics granting overwhelming power, triggering a global power struggle to claim them for dominion. Among the havoc, a raider, Jooheon Suh, is betrayed and left for dead until a second chance brings him back years before the relics. Fueled by fury and future knowledge, he sets out to raid each tomb before they arise.",
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.0",
+    "cast": [
+      "Hwang Chang-yung",
+      "Lee Yu-ri",
+      "Min Eung-sik",
+      "Shim Kyu-hyuck",
+      "Koseki Kogure",
+      "Yoshimasa Hosoya",
+      "Saori Hayami",
+      "Miyu Irino"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:297826:1:1",
+        "title": "Once Again from the End",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-09T00:00:00.000Z",
+        "overview": "When Jooheon Suh is mortally wounded in battle, a mysterious talking crow gives him another chance.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tQLJ7h3XxIPwloSEhVUGHTVn4aE.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:2",
+        "title": "Those Who Seek to Own Relics",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-16T00:00:00.000Z",
+        "overview": "Jooheon returns home only to find that a tomb has opened where his apartment used to be.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6GCVImS5QXTqE1HXEP03QnvkLM0.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:3",
+        "title": "One Suited for Domination",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-23T00:00:00.000Z",
+        "overview": "When the tomb housing the Masamune relic appears, Jooheon races to claim it before a foreigner can.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nnX6lJXEL1et4KAYjD8544o08Ny.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:4",
+        "title": "The One Who Stole the Future",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-30T00:00:00.000Z",
+        "overview": "The Future Guide hints at a powerful relic that will be up for auction in Las Vegas.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sG7HGNdQLG7g0CRMIErfPuhkFHV.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:5",
+        "title": "The Owner of the Tree of Life",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-06T00:00:00.000Z",
+        "overview": "Jooheon wins several relics at the Midas auction house, but Chairman Taejoon Kwon wastes no time tracking him down.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wmvw6aM5c2k7mBC1hvGiTLrxkxC.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:6",
+        "title": "The Great Tombification",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-13T00:00:00.000Z",
+        "overview": "When Kwon tries to use his relic to force Jooheon into submission, its power awakens another set of relics.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8V7SRioQA2KvQSzF3PL4emIJfxf.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:7",
+        "title": "Restoration of Relics",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-20T00:00:00.000Z",
+        "overview": "Jooheon seeks out the aid of a certain individual to restore the relics that broke in his fight against Kwon.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6YIa7k5B6Dyucn29QeKy75zvpwG.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:8",
+        "title": "The Secret of the Crow",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-27T00:00:00.000Z",
+        "overview": "Jooheon is offered a job finding a relic for the \"Queen of War,\" an American military general.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4jP8YpKfXPmpGCUUFeEyUKPZVUk.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:9",
+        "title": "The Ruler of Relics",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-03T00:00:00.000Z",
+        "overview": "Jooheon pockets the map relic he fetched for General Kiera and makes a plan to destroy her other map relics.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Dh5qL3279BVWHhrSBVgqO8jCm8.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:10",
+        "title": "The Curse of Relics",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-10T00:00:00.000Z",
+        "overview": "An international organization called Pandora is founded to keep relics out of the hands of citizens.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3vEqqvr8LKrA2mWgZFz7nachHbM.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:11",
+        "title": "Tian Fu's Relic",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-17T00:00:00.000Z",
+        "overview": "While searching for Tian Fu's Relic, Jooheon finds an underground tea field being worked by children.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yO8W8j7zhwDeDFKThdDai7XeHhz.jpg"
+      },
+      {
+        "id": "tmdb:297826:1:12",
+        "title": "Tomb Raider King",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-10-01T00:00:00.000Z",
+        "overview": "Jooheon and Irene return to the Holton home to heal her parents... only to find that it's been attacked.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yzWCytDsX3I3MEuF78DWHGJmjpb.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "id": "tmdb:295071",
+    "imdb_id": "tt38049145",
+    "type": "series",
+    "name": "Goodbye, Lara",
+    "poster": "https://image.tmdb.org/t/p/w780/b6MTa4eZA9uQBEBeSRnGXLjutc5.jpg",
+    "background": "https://image.tmdb.org/t/p/original/2ZiCNiuOiUGfAF0j73RI8DX1Z1N.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt38049145/img",
+    "description": "Once upon a time, a mermaid princess named Lara fell in love with a human prince. To be with him, she used a witch’s potion to become human—but the magic came at a cost: If she failed to find true love, she would vanish into sea foam forever. Now, 200 years later, Lara awakens in Lake Biwa with one final chance at life and love.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.4",
+    "cast": [
+      "Hana Hishikawa",
+      "Nana Kawaishi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:295071:1:1",
+        "title": "Mermaid Princess Lara",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-06T00:00:00.000Z",
+        "overview": "Grace, the banished witch, gives Lara, a mermaid princess, a potion that turns her into a human.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3QodUhz0nD2zTRdB5MQfawavnKl.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:2",
+        "title": "Running Through Shiga",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-13T00:00:00.000Z",
+        "overview": "Lara wakes up in the human world in Shiga and encounters Grace in pet fish form, kept by Mari.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8rwFK9Lshh0StPRqVxiANXlgKnT.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:3",
+        "title": "Look Away and You Lose",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-20T00:00:00.000Z",
+        "overview": "Lara is curious about \"school,\" and Mari fights her senior to participate in the next boxing tournament.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rvB4ZXgLnStEtmeAecH5kwzGvyY.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:4",
+        "title": "The Princess and the Prince",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-27T00:00:00.000Z",
+        "overview": "Lara convinces Mari to take her to school and meets Himeka and asks her about her \"prince.\"",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vsrunFfhhf4591IGaPuxKrQyUOo.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:5",
+        "title": "I'm Willing to Die for Cake!",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-03T00:00:00.000Z",
+        "overview": "Lara and Mari get hired at a bakery. Lara struggles with the pressures of the job and finding her prince.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6T8x2SBmEvcxbOuZWP8ZNbf4dVL.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:6",
+        "title": "The Light That Shines on Me",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-10T00:00:00.000Z",
+        "overview": "Lisa's and Kota's past and how they became humans are revealed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/JVeiCNrMACXUvq3G7g20qJrQqT.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:7",
+        "title": "Meet Me at Biwako Terrace Saturday at 10",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-17T00:00:00.000Z",
+        "overview": "Lara encounters Luca, a boy who looks exactly like the prince she once loved.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kVDqW9owcq3r7SqMMEpi4s4jInj.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:8",
+        "title": "The Night of the Final Match",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-24T00:00:00.000Z",
+        "overview": "With the finals of the boxing tournament looming, Mari realizes that she has little time left for Lara. While Mari meets Lisa, Lara begins to not feel well as her time is about to run out.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p5UjeKi73R6Tzx85oX5szi9E4IN.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:9",
+        "title": "True Love",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-31T00:00:00.000Z",
+        "overview": "Lara feels the pressure to find true love as the witch's magic is running out. Is Luca the one?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cs1Ql9VUvFI5TzLuJIPZH2Vv3CC.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:10",
+        "title": "The Princess with a Blade",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-07T00:00:00.000Z",
+        "overview": "Lara's family starts to awaken as the witch's magic is lifted. They are desperate for Lara's light.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bsrIvaUyuQo4qkxxa0IFRgNLL3O.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:11",
+        "title": "Grace the Witch",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-14T00:00:00.000Z",
+        "overview": "Grace and twin sister Rigmor once shared a dream. But that dream leads Rowan to create a strict law.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lizYPLiNhZblIMhUg1KIzGsACOh.jpg"
+      },
+      {
+        "id": "tmdb:295071:1:12",
+        "title": "Goodbye, Lara",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-21T00:00:00.000Z",
+        "overview": "Lara must pierce the one she loves. The only one who comes to mind is Mari.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3zsPBBzLOdZ4psiCptzJyw5ydM8.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

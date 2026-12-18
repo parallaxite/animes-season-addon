@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "id": "tmdb:296436",
+    "imdb_id": "tt41278636",
+    "type": "series",
+    "name": "The Oblivious Saint Can't Contain Her Power",
+    "poster": "https://image.tmdb.org/t/p/w780/xrgC96oAFYSSjCysOg8oCAVzVSg.jpg",
+    "background": "https://image.tmdb.org/t/p/original/5JJNvKX3OEJ29If8RQTTaY45nFp.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41278636/img",
+    "description": "Overshadowed by her saintly sister Flora, plain Carolina seizes a chance to be useful by agreeing to political marriage with a prince rumored to be cruel. But the prince is nothing as expected—he’s a gentleman, and Carolina feels valued for once in her life. As Carolina blossoms, she discovers a sense of self-worth and a mysterious power, while Flora’s perfect life back home starts to crumble.",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.4",
+    "cast": [
+      "Rie Takahashi",
+      "Makoto Furukawa",
+      "Haruka Shiraishi",
+      "Shunichi Toki",
+      "Inori Minase",
+      "Nobuhiko Okamoto",
+      "Atsushi Tamaru",
+      "Mitsuru Miyamoto"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:296436:1:1",
+        "title": "Episode 1: The Disgrace of the Ducal House of Sanchez",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-06-30T00:00:00.000Z",
+        "overview": "Carolina Sanchez is given one option to redeem herself as a disgrace: to marry the Bloodthirty prince.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xSvW5XxBhZZT3mkniSVWswVaGVy.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:2",
+        "title": "The Bloodthirty Second Prince",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-07T00:00:00.000Z",
+        "overview": "Leaving her country, Carolina heads for a rendezvous point to meet said Bloodthirsty Prince, when...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1IzH3EiWnZWPa3IJLj8A4ao5fOD.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:3",
+        "title": "Founder's Day Fete",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-14T00:00:00.000Z",
+        "overview": "With preparations for the Fete coming along, Carolina receives a letter from her father with surprising news.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t8UWROf20oE6MbVlCsGptnyYqs1.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:4",
+        "title": "Red Eyes and Ruby",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-21T00:00:00.000Z",
+        "overview": "Carolina expresses her gratitude towards her maid for all her hard work when a certain plan stirs Marisa.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xgFcHIL0KJ6d26RiF0xsJPkHopx.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:5",
+        "title": "Hidden Divinity",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-07-28T00:00:00.000Z",
+        "overview": "With the issue with Marielle resolved, Carolina now faces the moment of truth as she takes the aptitude test.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pSVnX5jJmiIwyqdGUoaClJdvSTf.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:6",
+        "title": "First Prince Gilbert",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-04T00:00:00.000Z",
+        "overview": "Gilbert's conditions improve thanks to Carolina, but unpleasant rumors of the two drives Edward to...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8f3RDq4grgg3sNaJWfHKN3aCxBC.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:7",
+        "title": "The Waver of the Perfect Young Lady",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-11T00:00:00.000Z",
+        "overview": "With Jonathan on her case, the Empire must find a way to prevent the Archbishop from taking Carolina away.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/goYdnLGdO6YNzW9r67ciBiQuakK.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:8",
+        "title": "Jonathan's Scheme",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-18T00:00:00.000Z",
+        "overview": "Jonathan feels pressured as the Royal family and friends begin making preparations to present their proposal.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ez7AjxUUcnUE8TYybfDKN9bN18x.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:9",
+        "title": "The Exposed Sin",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-25T00:00:00.000Z",
+        "overview": "Preparations to arrest the Archbishop are completed, but he's nowhere to be found! Will the exam run smoothly?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ndH9Uy4MKMkEtFM0I62j7I0yZU0.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:10",
+        "title": "Saintly Trials",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-01T00:00:00.000Z",
+        "overview": "Time had come for Carolina to show off her skills at the Saintly Trials. Will things go well with Flora there?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dcXUEVTL4tCOHUD7nnEEW9HqqMN.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:11",
+        "title": "The Perfect Young Lady's Resolve",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-08T00:00:00.000Z",
+        "overview": "With the Saintly Trials over, Carolina checks on Flora's condition, when she finds out from Teodore that",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2qL9AsjBCZ0WQtwWB0PJkYchlH0.jpg"
+      },
+      {
+        "id": "tmdb:296436:1:12",
+        "title": "Executing the Revenge",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-15T00:00:00.000Z",
+        "overview": "Flora is determined to do whatever it takes to ruin Carolina's happiness, even if it meant...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yQTshCCOo8LNLBjigiRgXhE8yHw.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

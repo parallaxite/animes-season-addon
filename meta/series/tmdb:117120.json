@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "id": "tmdb:117120",
+    "imdb_id": "tt37015024",
+    "type": "series",
+    "name": "Young Ladies Don't Play Fighting Games",
+    "poster": "https://image.tmdb.org/t/p/w780/kN8or9S0PLClMR2QKSPJAEi2C3L.jpg",
+    "background": "https://image.tmdb.org/t/p/original/yCRq49YINwI7psAK5VEzbKLLSFk.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt37015024/img",
+    "description": "Aya Mitsuki has one goal at the elite Kuromi Girls’ Academy: to become a refined young lady like the school’s flawless “White Lily,” Mio Yorue. But her image of Mio shatters when Aya accidentally catches her...playing fighting games?! Turns out, the elegant Mio is actually a hardcore gamer—and she wants to duel Aya! The battle (and their friendship) begins.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "7.3",
+    "cast": [
+      "Ikumi Hasegawa",
+      "Kana Ichinose",
+      "Sayaka Senbongi",
+      "Shino Shimoji",
+      "Maria Naganawa",
+      "Yumiri Hanamori",
+      "Nobuyuki Hiyama",
+      "Yohei Azakami"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:117120:1:1",
+        "title": "I'm Done with Fighting Games",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-07T00:00:00.000Z",
+        "overview": "Aya goes to boarding school to become a proper young lady, only to find the school idol gaming in secret.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l7e6yvTyC7ePfbK5zzfjjWBXksi.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:2",
+        "title": "Good Game",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-14T00:00:00.000Z",
+        "overview": "Aya tries to lay low after nearly getting caught gaming, but Mio has her heart set on a rematch.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ePAmgm44ayFPod3cYFs0lZtNm0o.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:3",
+        "title": "Late-Night Locals",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-21T00:00:00.000Z",
+        "overview": "Aya and Mio discover the perfect gaming spot, only for the dorm monitors to catch them red-handed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rZwEOAyF3zDhfXc7iiHEmEpfSm6.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:4",
+        "title": "Late-Night Study Sessions",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-28T00:00:00.000Z",
+        "overview": "Looming exams bring Mio to tears. Can she put her stick down long enough to earn a passing grade?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4qwYvo5pooz57uuC9FKF5DDuQ5o.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:5",
+        "title": "The Night Before",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-04T00:00:00.000Z",
+        "overview": "The girls decide to enter a tournament in Tokyo, but Mio needs permission from her game-hating mother.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xZP8hcz3YOtJCOEEIKGHvRJ3ac7.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:6",
+        "title": "A Noble Duel",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-11T00:00:00.000Z",
+        "overview": "A balance patch nerfs Aya's main and buff's Mio's. Mio sets out to master a new technique.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/faYE3zndbvSu6OKwYnDX8eqAwjx.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:7",
+        "title": "The Lesser Devil",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-18T00:00:00.000Z",
+        "overview": "The girls play their first tournament matches, to mixed results, while two pros settle an old score.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qMAK5HkY6PqaUkXkd6FONdrhzWJ.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:8",
+        "title": "Guaranteed to Lose",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-25T00:00:00.000Z",
+        "overview": "Aya and Mio find themselves playing against pros. Are they destined to drown in pools?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dflJ6rVrPsT0hCSp0QqRm6vHmm2.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:9",
+        "title": "Playing for Fun",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-01T00:00:00.000Z",
+        "overview": "Aya and Mio struggle after a strong start. Tamaki tries to find fun in her match with Arisa.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p9rP8y8HnjDh3C4Bq6xehNhIkz4.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:10",
+        "title": "But I Did Think It",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-08T00:00:00.000Z",
+        "overview": "Aya's match is over, but Mio's is still heating up. Watching her friend play shakes Aya's confidence.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gYjxPNbwye1wMMQK67I8IGSYk0I.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:11",
+        "title": "The Beast",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-15T00:00:00.000Z",
+        "overview": "Mio's match goes viral, and the attention follows her into her next match against a furious Arisa.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w1ZN1HBBRkvTLVpPVP90II3Ir2d.jpg"
+      },
+      {
+        "id": "tmdb:117120:1:12",
+        "title": "Good Luck, Have Fun!",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-22T00:00:00.000Z",
+        "overview": "Mio's Ryu struggles against Arisa's Guile. Aya watches, breathless. What will each learn from the outcome?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u37vDheO1Ipfe2HFZi7zFmGOmiw.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

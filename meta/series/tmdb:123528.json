@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "id": "tmdb:123528",
+    "imdb_id": "tt14476236",
+    "type": "series",
+    "name": "Skeleton Knight in Another World",
+    "poster": "https://image.tmdb.org/t/p/w780/qvL6teyHqTemldh30vioZc4Bzo9.jpg",
+    "background": "https://image.tmdb.org/t/p/original/AfJ0xWaW4ApJ0DOOnl9C3t3g41R.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt14476236/img",
+    "description": "One day, a gamer played video games until he fell asleep...and when he woke up, he found himself in the game world—as a skeleton! Equipped with the powerful weapons and armor of his avatar but stuck with its frightening skeletal appearance, Arc has to find a place for himself in this new, fantastical land. All his hopes for a quiet life are dashed when he crosses paths with a beautiful elven warrior, setting him on a journey full of conflict and adventure.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "releaseInfo": "2022",
+    "imdbRating": "7.2",
+    "cast": [
+      "Tomoaki Maeno",
+      "Fairouz Ai",
+      "Nene Hieda",
+      "Miyu Tomita"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:123528:1:1",
+        "title": "The Wandering Knight Sets Out to Make the World a Better Place",
+        "season": 1,
+        "episode": 1,
+        "released": "2022-04-07T00:00:00.000Z",
+        "overview": "A video game lover awakes to find himself in a medieval fantasy world as his character, a Holy Knight named Arc. As exciting as the opportunity seems at first, he realizes that his comical selection of the skull face for his avatar has resulted in a ghastly appearance that will make him a target if revealed. Will Arc be able to undertake the daring life of an adventurer without revealing his identity?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fBtVIQiLuLWHJlqeKphBWXMXGsd.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:2",
+        "title": "A First Job, a Girl's Wish and an Approaching Shadow",
+        "season": 1,
+        "episode": 2,
+        "released": "2022-04-14T00:00:00.000Z",
+        "overview": "Arc begins his days an adventurer-for-hire, but in spite of his fearsome strength, he still needs to keep a low profile. Luckily, he finds the perfect inaugural quest for his inconspicuous new life... or does he?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/um10LevdXEI0R2AYptydlueHcpc.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:3",
+        "title": "An Austere Elf Dances for Her Comrades",
+        "season": 1,
+        "episode": 3,
+        "released": "2022-04-21T00:00:00.000Z",
+        "overview": "Arc encounters the elf warrior Ariane, who is suspicious about humans due to the bigotry that elves face in the realm. But when a slave ring that captures elf children surfaces, Arc's desire for an inconspicuous lifestyle and his compulsion to do the right thing will be weighed against each other.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lZ7YvC4uIYemSJupsZjOoOLjqi6.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:4",
+        "title": "Infiltrating the Slave Market!  In Search of the Worlds Evil",
+        "season": 1,
+        "episode": 4,
+        "released": "2022-04-28T00:00:00.000Z",
+        "overview": "With the help of one of Ariane's comrades, she and Arc head to the town of Diento to break up the local elf slave trade.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rHHR4PqUUz1QW4TOhPbOnFYIwUq.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:5",
+        "title": "A Secret Revealed, and a Bond Forged",
+        "season": 1,
+        "episode": 5,
+        "released": "2022-05-05T00:00:00.000Z",
+        "overview": "Arc and Ariane make their way into the palace of Marquis Diento. What kind of political fallout will there be from one of the Rhoden nobles possessing enslaved elves?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ni7FhGMJIibku27F0e5RUdAg5Yv.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:6",
+        "title": "Learning About the Darkness of This World at the Elf Village",
+        "season": 1,
+        "episode": 6,
+        "released": "2022-05-12T00:00:00.000Z",
+        "overview": "While Ariane and her father travel to the elvish city of Maple to discuss her ongoing mission, Arc finds himself getting an unexpected lesson from her mother, Glenys.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zVnOTb0k3UAr7x5pQiqOBvK4jRY.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:7",
+        "title": "A Miracle for the High-Minded Princess",
+        "season": 1,
+        "episode": 7,
+        "released": "2022-05-19T00:00:00.000Z",
+        "overview": "Arc and Ariane set out for Olav in Rhoden Kingdom in search of slave traders. As they take a shortcut through the forest, they are attacked by the Hounted Wolves. Meanwhile, Yuriarna and her guards are attacked by assassins on their way to Limbult.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dfJ7Yf0EyIfj5npoevyVyPhHElU.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:8",
+        "title": "Allied! Dashing Through the Darkness with the Beastpeople!",
+        "season": 1,
+        "episode": 8,
+        "released": "2022-05-26T00:00:00.000Z",
+        "overview": "Arriving at the royal capital of the Kingdom of Roden, Ark reunites with Chiyome, a girl with animal ears. Ark, who was begged by Chiyome and helped rescue the captive beast humans, participated in an assault operation on the royal capital's largest slave trader, Etuat Shokai. The night of the decisive action ── Ark teams up with Goemon, a ninja who is a fellow of Chiyome and has a muscular bone, and sets out a frontal breakthrough against a company with strict guards.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4w6Si1ZKUftG18L6CxOYtaGmnLc.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:9",
+        "title": "The Capital in Chaos and a Maiden's Oath",
+        "season": 1,
+        "episode": 9,
+        "released": "2022-06-02T00:00:00.000Z",
+        "overview": "Arc, Ariane, Chiyome, and Goemon launch an attack on the Etzat Market, the single largest slave market in the kingdom of Rhoden.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rZUtXhlhizgXbt2r9LSSkgn56bb.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:10",
+        "title": "Hope for the Future Found in the Desert",
+        "season": 1,
+        "episode": 10,
+        "released": "2022-06-09T00:00:00.000Z",
+        "overview": "Arc and Ariane head to the Holy Revlon Empire to hunt elf slave traders, but without a clear way forward their path could be perilous. Luckily, a stranger approaches them with a job offer that could make the way forward clearer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n9yhihLfyCxjYBfsCbHpwipWIcy.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:11",
+        "title": "The Monster-Taming Barbarian Laughs in the Darkness",
+        "season": 1,
+        "episode": 11,
+        "released": "2022-06-16T00:00:00.000Z",
+        "overview": "Arc and Ariane have followed the trail of kidnapped elves to a fortress within the Holy Revlon Empire, but they have no way of knowing the vicious threats waiting inside.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qJtcMoTVyfyLCmEMtL3qkyWS4qu.jpg"
+      },
+      {
+        "id": "tmdb:123528:1:12",
+        "title": "I Shall Cut Through the World’s Evils!",
+        "season": 1,
+        "episode": 12,
+        "released": "2022-06-23T00:00:00.000Z",
+        "overview": "Arc and his friends must face Fumba, the monster tamer, who uses his greatest asset, a hydra that is capable of destroying an entire nation.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9k5pk3KOgjsDrBCwLiv93XSmQfr.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:1",
+        "title": "Duel to the Death? Silver Knight VS Silver Knight!",
+        "season": 2,
+        "episode": 1,
+        "released": "2026-07-04T00:00:00.000Z",
+        "overview": "Arc continues his journey with his new friends, when they run into a human trafficking ring.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vSyxK1kED9YWohtlgE9vMLFyBEz.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:2",
+        "title": "The Toxic Fangs of Assassination Target the Elvish Blade",
+        "season": 2,
+        "episode": 2,
+        "released": "2026-07-13T00:00:00.000Z",
+        "overview": "Arc and Ariane visit a human and elf pair of newlyweds, who are attracting animosity for their marriage.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2LMl67NKxlbyBto5zltrAlZfnMM.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:3",
+        "title": "The Fall of Villains and the Dance of Sibling Love",
+        "season": 2,
+        "episode": 3,
+        "released": "2026-07-20T00:00:00.000Z",
+        "overview": "Arc and Ariane head to a city where a young performer is being manipulated into aiding a kidnapping ring.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5tIuk8G4oXD3f3WKJQZchHROsVy.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:4",
+        "title": "The Saint's Spirit Wanders the Cursed Sanctuary",
+        "season": 2,
+        "episode": 4,
+        "released": "2026-07-27T00:00:00.000Z",
+        "overview": "Ariane's sister, Eevin, calls on Ariane and Arc to help her investigate a sanctuary for elves.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/heyisTqTMdgFobD4yw9YfZvdHhD.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:5",
+        "title": "Terror! Shadows of Undeath Lurking Down Below",
+        "season": 2,
+        "episode": 5,
+        "released": "2026-08-03T00:00:00.000Z",
+        "overview": "After discovering a lurking undead threat, Arc, Ariane, and Eevin fight to free the captives of the plot.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yvX5m2P6vI2mAQx7lujuR0nSeHk.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:6",
+        "title": "The Nature of This World Floats Upon the Dragon Lord's Spring",
+        "season": 2,
+        "episode": 6,
+        "released": "2026-08-10T00:00:00.000Z",
+        "overview": "Arc reaches the spring that could cure his skeletal nature, but first he'll have to get past it's guardian.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mCc1PRFFCGzq3KaYQ63Zso3p4bw.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:7",
+        "title": "The Spirit of Chivalry Blooms at the Shinobi Village!",
+        "season": 2,
+        "episode": 7,
+        "released": "2026-08-17T00:00:00.000Z",
+        "overview": "With a new beastmen village built near the Lord Crown, Chiyome's clan celebrates, and Arc joins in.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ndmpyffvIEt3CvJdfOFkRl9Ccfa.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:8",
+        "title": "The Sea Hears the Tale of the Tragic Kunoichi's Past",
+        "season": 2,
+        "episode": 8,
+        "released": "2026-08-24T00:00:00.000Z",
+        "overview": "As Arc and the group travel to the southern continent, Chiyome shares her past with Sasuke.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/um7GfGZc6OlPfHBNn6akBsfDgA8.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:9",
+        "title": "Reunited to the Sound of a Dark Beast’s Howl",
+        "season": 2,
+        "episode": 9,
+        "released": "2026-08-31T00:00:00.000Z",
+        "overview": "Arc and his party are reunited with Danka, who tells them about his mission and the threat to it.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AsNoiScrF610ssQssU4Zyp5ZmHM.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:10",
+        "title": "The Cold-Blooded Code! Hunting a Brother With Tears in Her Eyes",
+        "season": 2,
+        "episode": 10,
+        "released": "2026-09-07T00:00:00.000Z",
+        "overview": "While trying to prevent attacks on beastman villages, the group is confronted with a familiar face.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3TlaDSAIoYY9Xyi29J8o97t3FHa.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:11",
+        "title": "Blood Duel! Death Amidst The Collapsing City",
+        "season": 2,
+        "episode": 11,
+        "released": "2026-09-14T00:00:00.000Z",
+        "overview": "The masterminds behind the kidnappings and undead experiments are revealed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/afVYMqfIpAJN4Htk6eg9ui3TLT1.jpg"
+      },
+      {
+        "id": "tmdb:123528:2:12",
+        "title": "Divine Punishment! The Skeleton Metes Out Justice That Obliterates Evil!",
+        "season": 2,
+        "episode": 12,
+        "released": "2026-09-21T00:00:00.000Z",
+        "overview": "Arc finds himself in a battle against one of the seven cardinals of the Hilk Church.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8jnNczXyuiZz3KdX9e39yCpOtGZ.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

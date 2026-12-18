@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "id": "tmdb:312020",
+    "imdb_id": "tt41279522",
+    "type": "series",
+    "name": "The World Is Dancing",
+    "poster": "https://image.tmdb.org/t/p/w780/swh5mYGuqixQYwkrfDXfOcltRcl.jpg",
+    "background": "https://image.tmdb.org/t/p/original/yAjGiVs1W5PdkNgJAc7kyVvCTqU.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41279522/img",
+    "description": "In 1374, amid the turmoil of the Northern and Southern Courts' long running conflict, a boy named Oniyasha is born into a family of sarugaku theater performers. He spends his days in a kind of quiet gloom, haunted by a simple but persistent question: Why do people dance? Then, one day, he witnesses a dance that he feels to be “good”—and everything begins to change. This is the story of the beautiful young boy who would one day shape the art of Noh and be remembered as Zeami.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "5.8",
+    "cast": [
+      "Yumiri Hanamori",
+      "Shimba Tsuchiya",
+      "Maaya Uchida",
+      "Romi Park",
+      "Katsuyuki Konishi",
+      "Haruki Ishiya",
+      "Takahiro Sakurai",
+      "Nobuo Tobita"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:312020:1:1",
+        "title": "Why Do People Dance?",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-02T00:00:00.000Z",
+        "overview": "In the midst of an era of conflict, Oniyasha wrestles with a question he cannot answer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6IZlHZzwKY0sDaTbpFRUBvhxjPd.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:2",
+        "title": "You Have a Body",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-09T00:00:00.000Z",
+        "overview": "Fascinated by the woman's haunting performance, Oniyasha seeks her out and requests to watch her dance again.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m8gmDeDjN2BNPgNQ86LFla59wEr.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:3",
+        "title": "You Have Your Own Sense of \"Good\"",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-16T00:00:00.000Z",
+        "overview": "The Kanze Troupe has a once-in-a-lifetime chance to perform for the shogun, but it's an opportunity that weighs heavily on Oniyasha's shoulders.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xJh4sPi8XqvJv9TMEROGLA2UKpf.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:4",
+        "title": "Differing Scales of Progress",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-23T00:00:00.000Z",
+        "overview": "As the Kanze Troupe takes the stage at Imakumano, Oniyasha gains a new perspective on both his father and the shogun.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nAgHOUN7osxYIIsNk4JZLhDp0wU.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:5",
+        "title": "A Budding Throb",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-07-30T00:00:00.000Z",
+        "overview": "Two rival troupes hold a competition, and the stakes couldn't be higher. The losing troupe must forfeit the shogun's patronage and disband.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/FE7MGkWZVEGTNixrPi7Bw17onS.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:6",
+        "title": "Connection",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-06T00:00:00.000Z",
+        "overview": "Oniyasha gets a second chance, but he'll have to regain his confidence before facing Zojiro again.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jEXFyZBJqYS3ZNe19YcncDcWgdS.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:7",
+        "title": "In Between",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-13T00:00:00.000Z",
+        "overview": "Oniyasha and Kogane struggle to accept Toku's fate.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A7xzj6oxa1nNlujQmz1udWAAOLK.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:8",
+        "title": "To the Other Side of the Bridge",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-20T00:00:00.000Z",
+        "overview": "Oniyasha's stunning performance compels Zojiro to concede defeat. Yet the competition continues, and both performers are forced to face their own limitations.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wQyLpx8WPJwRWjQMZxY9vkC0UGM.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:9",
+        "title": "Concealed Feelings",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-27T00:00:00.000Z",
+        "overview": "Oniyasha and Zojiro have decided to collaborate, but that doesn't mean everyone is happy about it. Meanwhile, Chiharu struggles with feelings of inadequacy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2zeybFxa50aUFmA9IqaST41euFM.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:10",
+        "title": "A World Overflowing",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-03T00:00:00.000Z",
+        "overview": "Oniyasha and Zojiro take the stage for the final round, but the competition will end in a way no one predicted.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6rt9mfCoNv30UdBqjqTokea9rdR.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:11",
+        "title": "The Moon Before It's Full",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-10T00:00:00.000Z",
+        "overview": "Years later, the leader of the Hiyoshi Troupe, Inuo, receives a message telling him to come to Sanjobomon.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pvuSvPmtQFHlqtiT200ImhGjwPl.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:12",
+        "title": "Reclaiming Intentions",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-17T00:00:00.000Z",
+        "overview": "Burdened by a changing body, Oniyasha returns to old friends and the village he once called home. Perhaps he can find the resolve to move forward there.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wQ5VnOIcjMXOVriohQ4wjr0GIki.jpg"
+      },
+      {
+        "id": "tmdb:312020:1:13",
+        "title": "Noh",
+        "season": 1,
+        "episode": 13,
+        "released": "2026-09-24T00:00:00.000Z",
+        "overview": "Oniyasha performs with Inuo on stage.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8TPLqge7tqfK7HUtNnpJTNoaV8t.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}
