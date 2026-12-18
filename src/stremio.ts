@@ -729,40 +729,65 @@ export class Manifest implements AbstractManifest {
 
     static getTwoSeasonTargets(today: Date): ActiveSeasonTarget[] {
         const year = today.getFullYear();
-        const month = today.getMonth();
+        const month = today.getMonth(); // 0 = Jan, 1 = Feb, ..., 11 = Des
+        const isThirdMonthOfSeason = month % 3 === 2; // true di Mar (2), Jun (5), Sep (8), Des (11)
 
         let currentSeason: Season;
         let currentYear = year;
         let nextSeason: Season;
         let nextYear = year;
+        let prevSeason: Season;
+        let prevYear = year;
 
         if (month <= 2) {
             currentSeason = Season.WINTER;
             nextSeason = Season.SPRING;
+            prevSeason = Season.FALL;
+            prevYear = year - 1;
         } else if (month <= 5) {
             currentSeason = Season.SPRING;
             nextSeason = Season.SUMMER;
+            prevSeason = Season.WINTER;
         } else if (month <= 8) {
             currentSeason = Season.SUMMER;
             nextSeason = Season.FALL;
+            prevSeason = Season.SPRING;
         } else {
             currentSeason = Season.FALL;
             nextSeason = Season.WINTER;
             nextYear = year + 1;
+            prevSeason = Season.SUMMER;
+        }
+
+        if (isThirdMonthOfSeason) {
+            return [
+                {
+                    id: "next_anime_season",
+                    season: nextSeason,
+                    year: nextYear,
+                    label: `Anime ${Manifest.formatSeasonLabel(nextSeason)} ${nextYear}`
+                },
+                {
+                    id: "current_anime_season",
+                    season: currentSeason,
+                    year: currentYear,
+                    label: `Anime ${Manifest.formatSeasonLabel(currentSeason)} ${currentYear}`
+                }
+            ];
         }
 
         return [
-            {
-                id: "next_anime_season",
-                season: nextSeason,
-                year: nextYear,
-                label: `Anime ${Manifest.formatSeasonLabel(nextSeason)} ${nextYear}`
-            },
             {
                 id: "current_anime_season",
                 season: currentSeason,
                 year: currentYear,
                 label: `Anime ${Manifest.formatSeasonLabel(currentSeason)} ${currentYear}`
+            },
+            {
+                id: "next_anime_season",
+                season: prevSeason,
+                year: prevYear,
+                label: `Anime ${Manifest.formatSeasonLabel(prevSeason)} ${prevYear}`
             }
         ];
     }
