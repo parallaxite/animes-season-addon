@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "id": "tmdb:329093",
+    "imdb_id": "tt51097502",
+    "type": "series",
+    "name": "Tsugumi Project",
+    "poster": "https://image.tmdb.org/t/p/w780/utuEmX3aj30wuecNIzrCY0vZvYE.jpg",
+    "background": "https://image.tmdb.org/t/p/original/v2fHpkQm9MQy0BgNeCSG7XOkLcP.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt51097502/img",
+    "description": "More than two centuries have passed since Japan was devastated by nuclear war. Cut off from the world, the island is now a place of terror and mysteries: wonders of science some believe best forgotten, monuments to a bygone era of human decadence, and irradiated monsters ready to tear apart any humans foolish enough to set foot there. After being wrenched from his family and falsely convicted, a French soldier of fortune named Leon finds himself on a cargo plane to Japan. He and his fellow convicts are given one year to locate a powerful weapon from ages past—a weapon known only by the codename TORATSUGUMI—in exchange for their freedom. But what is the true nature of this weapon, and how is it connected to the taloned, half-human girl who swoops in to save Leon?",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [],
+    "videos": [
+      {
+        "id": "tmdb:329093:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-07T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "released": "2027-01-14T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "released": "2027-01-21T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "released": "2027-01-28T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "released": "2027-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "released": "2027-02-18T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "released": "2027-02-25T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:9",
+        "title": "Episode 9",
+        "season": 1,
+        "episode": 9,
+        "released": "2027-03-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:10",
+        "title": "Episode 10",
+        "season": 1,
+        "episode": 10,
+        "released": "2027-03-11T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "released": "2027-03-18T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:329093:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2027-03-25T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

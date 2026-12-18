@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "tmdb:345576",
+    "type": "series",
+    "name": "DemVAMPS",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+    "background": "https://image.tmdb.org/t/p/original/2lWUZ037JLwrWO2ErIQTYKRjGoD.jpg",
+    "description": "Lavinia, a mysterious vampire girl, and Yoh, the boy destined to serve her… Lavinia has lived in seclusion, hidden from the human world, upon a throne left behind by her former master. Now, vampires are gathering in Tokyo. Can Lavinia survive in this world? Or...",
+    "genres": [
+      "Animation"
+    ],
+    "releaseInfo": "2026",
+    "cast": [
+      "Saori Onishi",
+      "Makoto Koichi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:345576:1:1",
+        "title": "Iekei Ramen",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-12-11T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

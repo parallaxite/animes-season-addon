@@ -10,7 +10,8 @@
     "description": "Buy! Sell! Profit...or lose it all! University student Kurumi Fukuga jumps into the fast-moving world of foreign exchange trading to recover the 20 million yen her late mother lost. Together with fellow FX enthusiasts Mochiko, Mebuki, and Yasuko, she’ll battle volatile markets where every decision can lead to fortune—or disaster!",
     "genres": [
       "Animation",
-      "Comedy"
+      "Comedy",
+      "Drama"
     ],
     "releaseInfo": "2026",
     "imdbRating": "8.7",
@@ -130,7 +131,8 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-17T00:00:00.000Z",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uReE46Hz0UeRgRB46zP6IOFjubQ.jpg"
+        "overview": "With the USD/JPY market making unpredictable moves, Kurumi and Mebuki both have some soul searching to do.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ql54tdAYAsSt2dmgEA68HEjbWH5.jpg"
       }
     ],
     "behaviorHints": {

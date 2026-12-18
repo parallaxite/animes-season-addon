@@ -126,7 +126,7 @@
     {
       "id": "tmdb:229676",
       "type": "series",
-      "name": "Spice and Wolf: Merchant Meets the Wise Wolf",
+      "name": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
       "background": "https://images.metahub.space/background/large/tt28534254/img",
       "logo": "https://images.metahub.space/logo/large/tt28534254/img",
@@ -234,7 +234,7 @@
       "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
       "background": "https://i.ytimg.com/vi/dQx6SfmOiN0/maxresdefault.jpg",
-      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai.",
+      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
       "genres": [
         "Comedy",
         "Romance"
@@ -259,7 +259,7 @@
     {
       "id": "tmdb:284563",
       "type": "series",
-      "name": "He Is a Kept Man for Princess Knight.",
+      "name": "The Kept Man of the Princess Knight",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
       "background": "https://images.metahub.space/background/large/tt43691490/img",
       "logo": "https://images.metahub.space/logo/large/tt43691490/img",
@@ -429,8 +429,7 @@
       "type": "series",
       "name": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-RHN7Jp3VPdFV.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691476/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691476/img",
+      "background": "https://i.ytimg.com/vi/hELUzP0tcAg/maxresdefault.jpg",
       "description": "Wim Strauss is a “granting caster”—a support mage who can increase the strength of his allies through the power of his spells. It’s a useful talent, but since it can’t be used directly in battle, it gets zero respect from the other members of his party. As far as they’re concerned, support magic is dead weight. It isn’t long before they toss him out on his ear, leaving Wim to wonder if his career as an adventurer is over. Lucky for Wim, he has one big chance: his childhood friend Heidemarie is able to get him an audition with her elite A-rank party, Nachtlibelle. The two of them know his magic is good for more than just menial backup, but now he’ll have to prove it. It’s time to show the world that support mages can do more than just stand on the back lines! (Source: Seven Seas Entertainment)",
       "genres": [
         "Action",
@@ -442,29 +441,13 @@
       "id": "tmdb:339929",
       "type": "series",
       "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-m3EHJ33Y8jgT.png",
-      "background": "https://i.ytimg.com/vi/RL0kTGdR_4M/maxresdefault.jpg",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
+      "background": "https://i.ytimg.com/vi/95Xa2W6uq8E/maxresdefault.jpg",
       "logo": "https://images.metahub.space/logo/large/tt50018454/img",
       "description": "Sequel series to BanG Dream! It's MyGO!!!!! and BanG Dream! Ave Mujica.",
       "genres": [
-        "Music"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:238843",
-      "type": "series",
-      "name": "The Fable",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
-      "background": "https://images.metahub.space/background/large/tt28329410/img",
-      "logo": "https://images.metahub.space/logo/large/tt28329410/img",
-      "description": "The second season of The Fable.",
-      "genres": [
-        "Action",
-        "Comedy",
         "Drama",
-        "Romance",
-        "Thriller"
+        "Music"
       ],
       "releaseInfo": "2027"
     },
@@ -479,6 +462,23 @@
         "Action",
         "Adventure",
         "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:238843",
+      "type": "series",
+      "name": "The Fable Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
+      "background": "https://images.metahub.space/background/large/tt28329410/img",
+      "logo": "https://images.metahub.space/logo/large/tt28329410/img",
+      "description": "The second season of The Fable.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Thriller"
       ],
       "releaseInfo": "2027"
     },
@@ -498,20 +498,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:336994",
-      "type": "series",
-      "name": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-      "background": "https://images.metahub.space/background/large/tt48281893/img",
-      "logo": "https://images.metahub.space/logo/large/tt48281893/img",
-      "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel. If she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..! Will Celine be able to find \"peaceful happiness\"? A fantasy love story about a reincarnation in another world where she is loved too much by a Yandere. (Source: Pocket Comics)",
-      "genres": [
-        "Fantasy",
-        "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:337733",
       "type": "series",
       "name": "The Fledgling Demon Lord's Starter Shop",
@@ -524,6 +510,19 @@
         "Adventure",
         "Comedy",
         "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:336994",
+      "type": "series",
+      "name": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+      "background": "https://i.ytimg.com/vi/FTug94f5v68/maxresdefault.jpg",
+      "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel. If she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..! Will Celine be able to find \"peaceful happiness\"? A fantasy love story about a reincarnation in another world where she is loved too much by a Yandere. (Source: Pocket Comics)",
+      "genres": [
+        "Fantasy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -560,12 +559,11 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:329098",
+      "id": "kitsu:51220",
       "type": "series",
-      "name": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+      "name": "Mercedes and the Waning Moon",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691480/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691480/img",
+      "background": "https://i.ytimg.com/vi/TttLnY4rZ1E/maxresdefault.jpg",
       "description": "Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own? Luckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full. (Source: J-Novel Club)",
       "genres": [
         "Action",
@@ -611,8 +609,7 @@
       "type": "series",
       "name": "My Sword Saint Master Is Too Cute to Live With!",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
-      "background": "https://images.metahub.space/background/large/tt48884174/img",
-      "logo": "https://images.metahub.space/logo/large/tt48884174/img",
+      "background": "https://i.ytimg.com/vi/eITY3ntN3rE/maxresdefault.jpg",
       "description": "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this? (Source: KADOKAWA, translated)",
       "genres": [
         "Comedy",
@@ -643,7 +640,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-bqlV0VQajBkN.jpg",
       "background": "https://images.metahub.space/background/large/tt42027051/img",
       "logo": "https://images.metahub.space/logo/large/tt42027051/img",
-      "description": "Matsurika, a female officer in the Inner Palace, had a little special skill, and that was \"a better memory\" than others. One day, she accepted a request to become a practice partner for a marriage meeting of a certain son of a distinguished family. However, the one who appeared was the Emperor, Hakuyou, who wanted to try having a marriage meeting?! And interested in Matsurika's special skill, Hakuyou even said, \"For now, go and pass the civil exam\"...?! A Chinese-style Cinderella story between an emperor and a girl! (Source: Kadokawa, translated)",
+      "description": "Kou Matsurika remembers everything. She can recall the contents of any book and knows exactly where everything in the palace belongs. She's happy keeping to herself, but when Emperor Hakuyou takes an interest in her extraordinary memory, her quiet life takes an unexpected turn. The palace attendant who's always stayed behind the scenes may soon become the Bai Lou Empire's greatest hope (Source: Crunchyroll, edited)",
       "genres": [
         "Drama",
         "Fantasy",
@@ -656,9 +653,8 @@
       "type": "series",
       "name": "Multi-mind Mayhem",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
-      "background": "https://images.metahub.space/background/large/tt48277224/img",
-      "logo": "https://images.metahub.space/logo/large/tt48277224/img",
-      "description": "Bard Cornelius: the son of a nobleman of Mauricia, an empire located in a parallel universe. But Bard is no ordinary boy―he's got three souls packed into one body! Aside from his own consciousness, he's got Oka Sanai, a miserly samurai, and Masaharu Oka, a high school otaku who loves animal ears. With his extra knowledge of military tactics and business acumen, Bard's ready to cheat his way to the top! (Source: One Peace Books)",
+      "background": "https://i.ytimg.com/vi/JErqdAL_lgk/maxresdefault.jpg",
+      "description": "Bard, heir to Count Cornelius, has an unusual secret: his body houses two other souls! One is a Sengoku-era warrior with a knack for battle and business, while the other is a modern-day otaku armed with knowledge from his own world. With three minds sharing one body, Bard has everything he needs to become a powerful ruler and formidable fighter. But just how far can this unlikely trio go? (Source: Crunchyroll)",
       "genres": [
         "Action",
         "Adventure",
@@ -669,7 +665,7 @@
     {
       "id": "tmdb:284029",
       "type": "series",
-      "name": "Neko to Ryuu",
+      "name": "The Cat and the Dragon Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
       "background": "https://images.metahub.space/background/large/tt41278620/img",
       "logo": "https://images.metahub.space/logo/large/tt41278620/img",
@@ -677,19 +673,6 @@
       "genres": [
         "Adventure",
         "Fantasy"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:254017",
-      "type": "series",
-      "name": "YAIBA: Samurai Legend Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199337-YqUdWf4XUYyg.jpg",
-      "description": "The second season of Shin Samurai-den YAIBA.",
-      "genres": [
-        "Action",
-        "Adventure"
       ],
       "releaseInfo": "2027"
     },
@@ -708,12 +691,25 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:254017",
+      "type": "series",
+      "name": "YAIBA: Samurai Legend Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199337-YqUdWf4XUYyg.jpg",
+      "description": "The second season of Shin Samurai-den YAIBA.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:320589",
       "type": "series",
       "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
       "background": "https://i.ytimg.com/vi/FKMTWu5Lzok/maxresdefault.jpg",
-      "description": "Satoshi Oosako was a player of the VRRPG \"Sword and Sorcery\" who defeated the Evil God and died for his troubles. When he awoke again he found himself in a strange unknown forest. Furthermore he possessed his avatar's body and abilities. In other words, he was a cheat. Can a 40-year-old virgin live peacefully in this world? (Source: Shousetsuka ni Narou, translated)",
+      "description": "After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke’s daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered! (Source: Crunchyroll)",
       "genres": [
         "Action",
         "Adventure",
@@ -726,8 +722,7 @@
       "type": "series",
       "name": "Wound & Bandage",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
-      "background": "https://images.metahub.space/background/large/tt49560901/img",
-      "logo": "https://images.metahub.space/logo/large/tt49560901/img",
+      "background": "https://i.ytimg.com/vi/DyimnIi9nJk/maxresdefault.jpg",
       "description": "Kiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to be the caretaker for Riyo Washizu, the daughter of the Washizugumi organization's grand chairman. Although Kiritani initially thinks this task will be easy because Riyo appears obedient, Kiritani later discovers that Riyo has a specific fetish called 'Yowaraa.' This fetish makes Riyo feel aroused whenever she sees someone strong or tough become weak and helpless. The story focuses on the romantic comedy relationship between the young yakuza lady and her caretaker. (Source: MAL News)",
       "genres": [
         "Comedy",
@@ -736,15 +731,17 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:51229",
+      "id": "tmdb:329093",
       "type": "series",
-      "name": "Me and Older Brother Yu",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-D7i6uOvfGD9p.jpg",
-      "background": "https://i.ytimg.com/vi/gVausulga54/maxresdefault.jpg",
-      "description": "After leaving a scar on his best friend's face years ago, Tsubaki feels responsible and is determined to grow up big and strong so he can protect Yuu. Yuu is already in high school and Tsubaki is only in elementary, but he is sure that his feelings will get through and Yuu will eventually come to rely on him.",
+      "name": "Tsugumi Project",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
+      "background": "https://images.metahub.space/background/large/tt51097502/img",
+      "logo": "https://images.metahub.space/logo/large/tt51097502/img",
+      "description": "In the far future, a soldier named Leon is taken from his family on a trumped-up charge and dropped into a suicide mission: Recover a dangerous weapon from a deadly place — a place ruled by huge, irradiated, mutated monsters — a place once known, 200 years ago, as Japan. He and his teammates aren't expected to survive this place. One of the scant pieces of information they have is the weapon's name: Tsugumi. (Source: Kodansha USA)",
       "genres": [
-        "Romance",
-        "Slice of Life"
+        "Action",
+        "Adventure",
+        "Sci-Fi"
       ],
       "releaseInfo": "2027"
     }

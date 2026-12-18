@@ -131,7 +131,8 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-18T00:00:00.000Z",
-        "overview": "Grid is pushed into a corner by Drevigo. But he uses Pagma's Sword Dance to do an incredible combo…"
+        "overview": "Grid is pushed into a corner by Drevigo. But he uses Pagma's Sword Dance to do an incredible combo…",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eRwpiYKpiK9s4L8kWSzrhbFQmht.jpg"
       }
     ],
     "behaviorHints": {

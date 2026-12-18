@@ -415,20 +415,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:316891",
-      "type": "series",
-      "name": "The Cold Sato-san is Only Sweet to Me",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691365/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691365/img",
-      "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:321518",
       "type": "series",
       "name": "The World's Strongest Witch",
@@ -440,6 +426,20 @@
         "Action",
         "Comedy",
         "Fantasy"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:316891",
+      "type": "series",
+      "name": "The Cold Sato-san is Only Sweet to Me",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+      "background": "https://images.metahub.space/background/large/tt43691365/img",
+      "logo": "https://images.metahub.space/logo/large/tt43691365/img",
+      "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
+      "genres": [
+        "Comedy",
+        "Romance"
       ],
       "releaseInfo": "2026"
     },
@@ -742,17 +742,15 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:324326",
+      "id": "tmdb:345576",
       "type": "series",
-      "name": "The Seven Knights of the Marronnier Kingdom",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-      "background": "https://images.metahub.space/background/large/tt44757191/img",
-      "logo": "https://images.metahub.space/logo/large/tt44757191/img",
-      "description": "At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands? (Source: Amazon Prime Video)",
+      "name": "DemVAMPS",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/218039-Kg968e6UdIrx.jpg",
+      "description": "Lavinia, a mysterious vampire girl, and Yoh, the boy destined to serve her… Lavinia has lived in seclusion, hidden from the human world, upon a throne left behind by her former master. Now, vampires are gathering in Tokyo. Can Lavinia survive in this world? Or── (Source: Official Website)",
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance"
+        "Action",
+        "Supernatural"
       ],
       "releaseInfo": "2026"
     }
