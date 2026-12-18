@@ -441,7 +441,7 @@
       "type": "series",
       "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
-      "background": "https://i.ytimg.com/vi/95Xa2W6uq8E/maxresdefault.jpg",
+      "background": "https://images.metahub.space/background/large/tt50018454/img",
       "logo": "https://images.metahub.space/logo/large/tt50018454/img",
       "description": "Sequel series to BanG Dream! It's MyGO!!!!! and BanG Dream! Ave Mujica.",
       "genres": [
@@ -526,21 +526,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt47597385",
-      "type": "series",
-      "name": "I am the only one who is not attacked in the world filled with zombies.",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
-      "background": "https://i.ytimg.com/vi/ky1EjKvGMrA/maxresdefault.jpg",
-      "description": "In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies. \"Helping people? Why would I do that? I'm going to live in this world as I please.\" In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......? (Source: Frontier Works, translated)",
-      "genres": [
-        "Action",
-        "Ecchi",
-        "Supernatural",
-        "Thriller"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:285623",
       "type": "series",
       "name": "Giant Ojosama",
@@ -554,6 +539,21 @@
         "Ecchi",
         "Fantasy",
         "Sci-Fi"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "kitsu:tt47597385",
+      "type": "series",
+      "name": "I am the only one who is not attacked in the world filled with zombies.",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+      "background": "https://i.ytimg.com/vi/ky1EjKvGMrA/maxresdefault.jpg",
+      "description": "In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies. \"Helping people? Why would I do that? I'm going to live in this world as I please.\" In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......? (Source: Frontier Works, translated)",
+      "genres": [
+        "Action",
+        "Ecchi",
+        "Supernatural",
+        "Thriller"
       ],
       "releaseInfo": "2027"
     },
