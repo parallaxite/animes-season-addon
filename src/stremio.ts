@@ -729,8 +729,7 @@ export class Manifest implements AbstractManifest {
 
     static getTwoSeasonTargets(today: Date): ActiveSeasonTarget[] {
         const year = today.getFullYear();
-        const month = today.getMonth(); // 0 = Jan, 1 = Feb, ..., 11 = Des
-        const isThirdMonthOfSeason = month % 3 === 2; // true di Mar (2), Jun (5), Sep (8), Des (11)
+        const month = today.getMonth();
 
         let currentSeason: Season;
         let currentYear = year;
@@ -759,35 +758,24 @@ export class Manifest implements AbstractManifest {
             prevSeason = Season.SUMMER;
         }
 
-        if (isThirdMonthOfSeason) {
-            return [
-                {
-                    id: "next_anime_season",
-                    season: nextSeason,
-                    year: nextYear,
-                    label: `Anime ${Manifest.formatSeasonLabel(nextSeason)} ${nextYear}`
-                },
-                {
-                    id: "current_anime_season",
-                    season: currentSeason,
-                    year: currentYear,
-                    label: `Anime ${Manifest.formatSeasonLabel(currentSeason)} ${currentYear}`
-                }
-            ];
-        }
-
         return [
             {
                 id: "current_anime_season",
                 season: currentSeason,
                 year: currentYear,
-                label: `Anime ${Manifest.formatSeasonLabel(currentSeason)} ${currentYear}`
+                label: `On Going - ${Manifest.formatSeasonLabel(currentSeason)} ${currentYear}`
             },
             {
                 id: "next_anime_season",
+                season: nextSeason,
+                year: nextYear,
+                label: `Next Season - ${Manifest.formatSeasonLabel(nextSeason)} ${nextYear}`
+            },
+            {
+                id: "prev_anime_season",
                 season: prevSeason,
                 year: prevYear,
-                label: `Anime ${Manifest.formatSeasonLabel(prevSeason)} ${prevYear}`
+                label: `Previous Season - ${Manifest.formatSeasonLabel(prevSeason)} ${prevYear}`
             }
         ];
     }
