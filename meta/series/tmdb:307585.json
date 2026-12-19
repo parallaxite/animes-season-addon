@@ -229,10 +229,12 @@
       },
       {
         "id": "tmdb:307585:1:24",
-        "title": "Episode 24",
+        "title": "The Future of the Narita Household",
         "season": 1,
         "episode": 24,
-        "released": "2026-12-19T00:00:00.000Z"
+        "released": "2026-12-19T00:00:00.000Z",
+        "overview": "Gen tells his father about his relationship with Ito. Ultimately Gen gets banned from the Narita household?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rV0PLXwqyUFdYtc7xHhjKyberiw.jpg"
       }
     ],
     "behaviorHints": {

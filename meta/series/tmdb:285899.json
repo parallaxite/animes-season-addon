@@ -131,7 +131,8 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-19T00:00:00.000Z",
-        "overview": "Fia, with Saliera's help, treats the residents affected by yellow-speckle fever."
+        "overview": "Fia, with Saliera's help, treats the residents affected by yellow-speckle fever.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pGUL9ZRUoV5M2zLba9Me9z6rboa.jpg"
       },
       {
         "id": "tmdb:285899:1:13",
