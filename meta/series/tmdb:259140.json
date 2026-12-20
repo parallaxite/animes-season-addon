@@ -339,17 +339,19 @@
       },
       {
         "id": "tmdb:259140:1:36",
-        "title": "Episode 36",
+        "title": "Hold Me Close",
         "season": 1,
         "episode": 36,
-        "released": "2026-12-20T00:00:00.000Z"
+        "released": "2026-12-20T00:00:00.000Z",
+        "overview": "A mysterious Puppet Theater — a mushroom that hypnotizes on cue — arrives at the Cat Café. Shampoo offers Ranma a \"new menu item.\" What's her aim?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hmYi5hJhKkDc0FGI5ayEXyiMCAy.jpg"
       },
       {
         "id": "tmdb:259140:3:1",
         "title": "Episode 1",
         "season": 3,
         "episode": 1,
-        "released": "2026-12-19T15:55:00.000Z",
+        "released": "2026-10-04T00:00:00.000Z",
         "overview": "The third season of Ranma 1/2 (2024). More rivals and misadventures follow Ranma and Akane as Cologne trains Ryouga, a cookie war crumbles out of control, and Shampoo brews new schemes. (Source: Netflix, edited)"
       }
     ],

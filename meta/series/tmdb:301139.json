@@ -20,10 +20,7 @@
       "Lynn",
       "Toshiya Miyata",
       "Hibiku Yamamura",
-      "Yuka Nukui",
-      "Yoko Hikasa",
-      "Makoto Koichi",
-      "Tomoyo Takayanagi"
+      "Yuka Nukui"
     ],
     "videos": [
       {
@@ -118,10 +115,11 @@
       },
       {
         "id": "tmdb:301139:1:11",
-        "title": "Episode 11",
+        "title": "I'm Heading for the Underground Temple",
         "season": 1,
         "episode": 11,
         "released": "2026-12-19T00:00:00.000Z",
+        "overview": "Aki and her friends head to the underground temple. What awaits them there is...",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5x4FrokyNcLyprnoQ858ak2HFyc.jpg"
       },
       {

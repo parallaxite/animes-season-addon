@@ -1657,10 +1657,12 @@
       },
       {
         "id": "tmdb:73223:2:12",
-        "title": "Episode 12",
+        "title": "The King of Devils and the Boys with No Magic",
         "season": 2,
         "episode": 12,
-        "released": "2026-12-19T00:00:00.000Z"
+        "released": "2026-12-19T00:00:00.000Z",
+        "overview": "Asta and Liebe have their final showdown with Lucifero.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eQLxgkmS09d0xWfDD3hOe4ceFea.jpg"
       },
       {
         "id": "tmdb:73223:2:13",

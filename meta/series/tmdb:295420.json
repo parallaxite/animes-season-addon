@@ -105,7 +105,7 @@
         "episode": 9,
         "released": "2026-12-05T00:00:00.000Z",
         "overview": "Peru and Sona sneak into the cult's hideout, and Peru is enraged when he sees Mok injured and unconscious.",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/v1VTLPTd8D1GxN1ewq21eGe4JGs.jpg"
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jJbSjI93BFHhC32VHbjXJD4GJtK.jpg"
       },
       {
         "id": "tmdb:295420:1:10",
@@ -121,11 +121,13 @@
         "title": "Reconciliation",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-19T00:00:00.000Z"
+        "released": "2026-12-19T00:00:00.000Z",
+        "overview": "After an exhausting battle, Peru falls into a deep sleep and meets the Master, who wears the Mask of Dreams.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1d8QfJpGs8wDrdCy3UVJwfImdux.jpg"
       },
       {
         "id": "tmdb:295420:1:12",
-        "title": "Episode 12",
+        "title": "Libra Task Force",
         "season": 1,
         "episode": 12,
         "released": "2026-12-26T00:00:00.000Z"

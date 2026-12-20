@@ -1,6 +1,7 @@
 {
   "meta": {
     "id": "tmdb:334591",
+    "imdb_id": "tt48280040",
     "type": "series",
     "name": "SSS-Class Revival Hunter",
     "poster": "https://image.tmdb.org/t/p/w780/c8HdaNHiFp0er0qqum90eLeX4lU.jpg",
@@ -27,7 +28,7 @@
         "title": "Episode 1",
         "season": 1,
         "episode": 1,
-        "released": "2027-01-06T00:00:00.000Z"
+        "released": "2027-01-07T00:00:00.000Z"
       }
     ],
     "behaviorHints": {

@@ -616,21 +616,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:296436",
-      "type": "series",
-      "name": "The Oblivious Saint Can't Contain Her Power",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196219-imvC0rbk4VzH.jpg",
-      "background": "https://images.metahub.space/background/large/tt41278636/img",
-      "logo": "https://images.metahub.space/logo/large/tt41278636/img",
-      "description": "Lady Carolina, the overlooked daughter of a powerful duke, has always believed herself to be the black sheep amid her illustrious kin. Her father is the distinguished prime minister; her elder sister, a prodigious mage destined to become their nation’s next Saint. In comparison, Carolina resigns herself to a quiet existence in their shadows until a sudden and unexpected royal decree alters her destiny, thrusting her into a political marriage with the formidable “Bloodthirsty Prince” of the neighboring Empire of Malcosias. Determined to prove her worth, Carolina takes a bold step into a world fraught with both political and mortal peril. As royal obligations intertwine with hints of true love and the stirrings of her own latent power, Carolina moves ever closer to understanding what it truly means to be exceptional. (Source: J-Novel Club)",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:280564",
       "type": "series",
       "name": "False Memory (2026)",
@@ -644,6 +629,21 @@
         "Mystery",
         "Psychological",
         "Sci-Fi"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:296436",
+      "type": "series",
+      "name": "The Oblivious Saint Can't Contain Her Power",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196219-imvC0rbk4VzH.jpg",
+      "background": "https://images.metahub.space/background/large/tt41278636/img",
+      "logo": "https://images.metahub.space/logo/large/tt41278636/img",
+      "description": "Lady Carolina, the overlooked daughter of a powerful duke, has always believed herself to be the black sheep amid her illustrious kin. Her father is the distinguished prime minister; her elder sister, a prodigious mage destined to become their nation’s next Saint. In comparison, Carolina resigns herself to a quiet existence in their shadows until a sudden and unexpected royal decree alters her destiny, thrusting her into a political marriage with the formidable “Bloodthirsty Prince” of the neighboring Empire of Malcosias. Determined to prove her worth, Carolina takes a bold step into a world fraught with both political and mortal peril. As royal obligations intertwine with hints of true love and the stirrings of her own latent power, Carolina moves ever closer to understanding what it truly means to be exceptional. (Source: J-Novel Club)",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
       "releaseInfo": "2026"
     },

@@ -13,7 +13,7 @@
       "Comedy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.7",
+    "imdbRating": "8.8",
     "cast": [
       "Shogo Sakata",
       "Haruka Shiraishi",
@@ -118,11 +118,13 @@
         "title": "The Student Council's Summer Beach Trip!",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-20T00:00:00.000Z"
+        "released": "2026-12-20T00:00:00.000Z",
+        "overview": "The long-awaited summer vacation! The student council decides to go on an overnight beach trip together! They thought they would change into their swimsuits and head to the sea, but it seems something's strange about Hisako!?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d1pbjWFqotVf1IvN2TPybOpM3u1.jpg"
       },
       {
         "id": "tmdb:283938:1:12",
-        "title": "Episode 12",
+        "title": "Welcome Back!",
         "season": 1,
         "episode": 12,
         "released": "2026-12-27T00:00:00.000Z"

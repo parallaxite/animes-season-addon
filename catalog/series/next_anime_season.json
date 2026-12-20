@@ -53,7 +53,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204363-MtBgHE8uhEpJ.jpg",
       "background": "https://images.metahub.space/background/large/tt17069148/img",
       "logo": "https://images.metahub.space/logo/large/tt17069148/img",
-      "description": "The second season of SAKAMOTO DAYS.",
+      "description": "The second season of SAKAMOTO DAYS. Taro Sakamoto: the Legendary former hitman. To protect the peaceful life he shares with his beloved family, he steps back onto the battlefield once more! To gather information on the mysterious X (Slur), who operates in the shadows, Sakamoto and Shin begin an undercover investigation at the JCC. Meanwhile, Nagumo, Shishiba, and Osaragi of the order head to Kyoto on a mission, only to be ambushed by an unexpected assassin...! As conspiracies unfold, the intertwined pasts of a young Sakamoto, Nagumo, Rion, and X (Slur) are finally brought to light. (Source: SAKAMOTO DAYS Official Website)",
       "genres": [
         "Action",
         "Comedy"
@@ -437,31 +437,30 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:339929",
-      "type": "series",
-      "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
-      "background": "https://live.metahub.space/background/medium/tt50018454/img",
-      "logo": "https://images.metahub.space/logo/large/tt50018454/img",
-      "description": "Sequel series to BanG Dream! It's MyGO!!!!! and BanG Dream! Ave Mujica.",
-      "genres": [
-        "Drama",
-        "Music"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:306120",
       "type": "series",
       "name": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
-      "background": "https://images.metahub.space/background/large/tt48276204/img",
-      "logo": "https://images.metahub.space/logo/large/tt48276204/img",
+      "background": "https://i.ytimg.com/vi/zRvOQb5Vic8/maxresdefault.jpg",
       "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy. (Source: Crunchyroll) Note: Streaming a week in advance of the TV broadcast on ABEMA and d-anime store beginning Dec 31st, 2026. Regular broadcasting begin on Jan 7th, 2027.",
       "genres": [
         "Action",
         "Adventure",
         "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:339929",
+      "type": "series",
+      "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
+      "background": "https://i.ytimg.com/vi/95Xa2W6uq8E/maxresdefault.jpg",
+      "logo": "https://images.metahub.space/logo/large/tt50018454/img",
+      "description": "Sequel series to BanG Dream! Ave Mujica: prima aurora.",
+      "genres": [
+        "Drama",
+        "Music"
       ],
       "releaseInfo": "2027"
     },
@@ -518,12 +517,26 @@
       "type": "series",
       "name": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-      "background": "https://images.metahub.space/background/large/tt48281893/img",
-      "logo": "https://images.metahub.space/logo/large/tt48281893/img",
+      "background": "https://i.ytimg.com/vi/FTug94f5v68/maxresdefault.jpg",
       "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel. If she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..! Will Celine be able to find \"peaceful happiness\"? A fantasy love story about a reincarnation in another world where she is loved too much by a Yandere. (Source: Pocket Comics)",
       "genres": [
         "Fantasy",
         "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "kitsu:51220",
+      "type": "series",
+      "name": "Mercedes and the Waning Moon",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
+      "background": "https://i.ytimg.com/vi/TttLnY4rZ1E/maxresdefault.jpg",
+      "description": "Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own? Luckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full. (Source: J-Novel Club)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
       ],
       "releaseInfo": "2027"
     },
@@ -560,22 +573,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:329098",
-      "type": "series",
-      "name": "Mercedes and the Waning Moon",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
-      "background": "https://images.metahub.space/background/large/tt43691480/img",
-      "logo": "https://images.metahub.space/logo/large/tt43691480/img",
-      "description": "Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own? Luckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full. (Source: J-Novel Club)",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "kitsu:51215",
       "type": "series",
       "name": "Gacha Girl Corps",
@@ -585,6 +582,21 @@
       "genres": [
         "Action",
         "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:312047",
+      "type": "series",
+      "name": "My Sword Saint Master Is Too Cute to Live With!",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
+      "background": "https://i.ytimg.com/vi/eITY3ntN3rE/maxresdefault.jpg",
+      "description": "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this? (Source: KADOKAWA, translated)",
+      "genres": [
         "Comedy",
         "Ecchi",
         "Fantasy",
@@ -603,22 +615,6 @@
       "genres": [
         "Action",
         "Slice of Life"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:312047",
-      "type": "series",
-      "name": "My Sword Saint Master Is Too Cute to Live With!",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
-      "background": "https://images.metahub.space/background/large/tt48884174/img",
-      "logo": "https://images.metahub.space/logo/large/tt48884174/img",
-      "description": "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this? (Source: KADOKAWA, translated)",
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -711,8 +707,7 @@
       "type": "series",
       "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
-      "background": "https://images.metahub.space/background/large/tt48280888/img",
-      "logo": "https://images.metahub.space/logo/large/tt48280888/img",
+      "background": "https://i.ytimg.com/vi/FKMTWu5Lzok/maxresdefault.jpg",
       "description": "After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke’s daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered! (Source: Crunchyroll)",
       "genres": [
         "Action",
@@ -726,8 +721,7 @@
       "type": "series",
       "name": "Wound & Bandage",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
-      "background": "https://images.metahub.space/background/large/tt49560901/img",
-      "logo": "https://images.metahub.space/logo/large/tt49560901/img",
+      "background": "https://i.ytimg.com/vi/Qf08u1AVA8Y/maxresdefault.jpg",
       "description": "\"She seems like a quiet kid. This should be a breeze,\" Kiritani thinks. However, Riyo harbors a very particular fetish… One she has dubbed \"Yowarer\": getting turned on by seeing strong people looking weak…! And so begins a forbidden, bizarrely kinky romantic comedy between a yakuza princess and an underboss—one that will force everyone who reads it to confront their own hidden kinks! (Source: Crunchyroll)",
       "genres": [
         "Comedy",

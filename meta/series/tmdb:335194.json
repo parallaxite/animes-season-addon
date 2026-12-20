@@ -128,14 +128,16 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-20T00:00:00.000Z",
-        "overview": "The seven days of academy exams are here. Kousuke tries the ridiculous 40-floor solo clear challenge."
+        "overview": "The seven days of academy exams are here. Kousuke tries the ridiculous 40-floor solo clear challenge.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4rySlJAYlVHQ9g1CoMCAkXH2VzA.jpg"
       },
       {
         "id": "tmdb:335194:1:13",
-        "title": "Episode 13",
+        "title": "The Man Who'll Become the Strongest",
         "season": 1,
         "episode": 13,
-        "released": "2026-12-27T00:00:00.000Z"
+        "released": "2026-12-27T00:00:00.000Z",
+        "overview": "Icarus is a hidden, powerful boss who gives even Kousuke a hard time. Even after landing, he's too strong!"
       }
     ],
     "behaviorHints": {
