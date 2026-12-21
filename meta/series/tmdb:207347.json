@@ -337,10 +337,11 @@
       },
       {
         "id": "tmdb:207347:1:36",
-        "title": "Episode 36",
+        "title": "As Time Goes By",
         "season": 1,
         "episode": 36,
         "released": "2026-12-20T00:00:00.000Z",
+        "overview": "Hina puts on a brave face, but Taiki's latest news cuts deep. Kyo offers some wisdom from experience, while Taiki gears up for a tournament.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/rPACJVBhjh1B39ytzi7qXCqszpk.jpg"
       },
       {
@@ -355,7 +356,7 @@
         "title": "Episode 1",
         "season": 2,
         "episode": 1,
-        "released": "2026-12-20T07:30:00.000Z",
+        "released": "2026-12-27T07:30:00.000Z",
         "overview": "The second season of Ao no Hako. As Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals. (Source: Netflix, edited)"
       }
     ],

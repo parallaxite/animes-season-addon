@@ -14,7 +14,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.7",
+    "imdbRating": "8.6",
     "cast": [
       "Rei Takano",
       "Yuuki Nishiyama",
@@ -124,10 +124,12 @@
       },
       {
         "id": "tmdb:335790:1:12",
-        "title": "Episode 12",
+        "title": "I'm Dating a Dark Summoner",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-21T00:00:00.000Z"
+        "released": "2026-12-21T00:00:00.000Z",
+        "overview": "Summoning a succubus was a bad idea.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cjqgJFx8iLLmGbkaI8a0jVGaNxl.jpg"
       }
     ],
     "behaviorHints": {

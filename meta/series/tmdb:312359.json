@@ -4,7 +4,7 @@
     "imdb_id": "tt39395275",
     "type": "series",
     "name": "Dragon Ball Super: Beerus",
-    "poster": "https://image.tmdb.org/t/p/w780/AojgldgsOlzZV8ahyOzaiAjJWvV.jpg",
+    "poster": "https://image.tmdb.org/t/p/w780/3brrJ6mSESdGh1uo2YON9tDVXXB.jpg",
     "background": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
     "logo": "https://images.metahub.space/logo/large/tt39395275/img",
     "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
@@ -118,11 +118,13 @@
         "title": "Climax 'F'",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-20T00:00:00.000Z"
+        "released": "2026-12-20T00:00:00.000Z",
+        "overview": "As the battle with Frieza continues, Vegeta takes over when Goku is caught off guard! Already drained, Frieza is driven back by Vegeta's attacks. Cornered and desperate, Frieza unleashes an atrocity that hurls the warriors of Earth into despair...!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2jpTtX2bUtYHkwW3K6x5GOs8rYx.jpg"
       },
       {
         "id": "tmdb:312359:1:12",
-        "title": "Episode 12",
+        "title": "Universe 6's God of Destruction",
         "season": 1,
         "episode": 12,
         "released": "2026-12-27T00:00:00.000Z"

@@ -428,7 +428,8 @@
       "type": "series",
       "name": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-RHN7Jp3VPdFV.jpg",
-      "background": "https://i.ytimg.com/vi/hELUzP0tcAg/maxresdefault.jpg",
+      "background": "https://images.metahub.space/background/large/tt43691476/img",
+      "logo": "https://images.metahub.space/logo/large/tt43691476/img",
       "description": "Wim Strauss is a “granting caster”—a support mage who can increase the strength of his allies through the power of his spells. It’s a useful talent, but since it can’t be used directly in battle, it gets zero respect from the other members of his party. As far as they’re concerned, support magic is dead weight. It isn’t long before they toss him out on his ear, leaving Wim to wonder if his career as an adventurer is over. Lucky for Wim, he has one big chance: his childhood friend Heidemarie is able to get him an audition with her elite A-rank party, Nachtlibelle. The two of them know his magic is good for more than just menial backup, but now he’ll have to prove it. It’s time to show the world that support mages can do more than just stand on the back lines! (Source: Seven Seas Entertainment)",
       "genres": [
         "Action",
@@ -619,20 +620,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:136342",
-      "type": "series",
-      "name": "Disney Twisted-Wonderland: The Animation",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-WOXxDA9Wwey5.jpg",
-      "background": "https://images.metahub.space/background/large/tt28306749/img",
-      "logo": "https://images.metahub.space/logo/large/tt28306749/img",
-      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION.",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:324599",
       "type": "series",
       "name": "Tales of Matsurika: The Girl Who Never Forgets",
@@ -644,6 +631,20 @@
         "Drama",
         "Fantasy",
         "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:136342",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-WOXxDA9Wwey5.jpg",
+      "background": "https://images.metahub.space/background/large/tt28306749/img",
+      "logo": "https://images.metahub.space/logo/large/tt28306749/img",
+      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION.",
+      "genres": [
+        "Adventure",
+        "Fantasy"
       ],
       "releaseInfo": "2027"
     },

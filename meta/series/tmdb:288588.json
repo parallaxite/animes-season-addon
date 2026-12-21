@@ -123,11 +123,12 @@
         "season": 1,
         "episode": 11,
         "released": "2026-12-20T00:00:00.000Z",
+        "overview": "The girls enjoy the town while Makoto checks the shady circus. Then a monster attack ruins their dinner party.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/4Ds6lygubjJoaMOaqhRNVRqjinb.jpg"
       },
       {
         "id": "tmdb:288588:1:12",
-        "title": "Episode 12",
+        "title": "Makoto Takatsuki Makes His Decision",
         "season": 1,
         "episode": 12,
         "released": "2026-12-27T00:00:00.000Z"

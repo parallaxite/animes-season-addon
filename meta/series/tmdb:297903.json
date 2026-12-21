@@ -100,7 +100,8 @@
         "title": "Dolkey",
         "season": 1,
         "episode": 9,
-        "released": "2026-12-21T00:00:00.000Z"
+        "released": "2026-12-21T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nYOErTV2SsIJxB1V4nrLJukh4zZ.jpg"
       },
       {
         "id": "tmdb:297903:1:10",

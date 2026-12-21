@@ -14,7 +14,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.3",
+    "imdbRating": "8.2",
     "cast": [
       "Yuna Nemoto",
       "Jin Ogasawara",
@@ -131,7 +131,8 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-21T00:00:00.000Z",
-        "overview": "The prince is badly wounded fighting the Demon King's army, and Elisabeth realizes how alone she is."
+        "overview": "The prince is badly wounded fighting the Demon King's army, and Elisabeth realizes how alone she is.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jCM9Hv73oqshswHog3Q2c4sRqEd.jpg"
       },
       {
         "id": "tmdb:305313:1:13",

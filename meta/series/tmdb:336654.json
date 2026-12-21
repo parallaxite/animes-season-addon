@@ -126,7 +126,9 @@
         "title": "Episode 12",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-21T00:00:00.000Z"
+        "released": "2026-12-21T00:00:00.000Z",
+        "overview": "Kaori's mother is taking a bath, but she seems to be having trouble getting the shampoo to come out. Meanwhile, thanks to the kindness of those around him, Takeru has managed to pull himself together. However, Kaori is still unsettled and demands that Takeru take responsibility for what happened earlier.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qLiEIaLbEd5HaP0EzBA5fVWfa3e.jpg"
       }
     ],
     "behaviorHints": {

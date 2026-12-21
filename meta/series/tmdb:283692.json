@@ -129,11 +129,12 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-20T00:00:00.000Z",
+        "overview": "Hiro escorts Count Dalenwald back to his territory, and they're ambushed by enemies as soon as they warp out.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/cCYKFRZms3yNlyc7BX8TSNTvEI4.jpg"
       },
       {
         "id": "tmdb:283692:1:13",
-        "title": "Episode 13",
+        "title": "Conclusion",
         "season": 1,
         "episode": 13,
         "released": "2026-12-27T00:00:00.000Z"
