@@ -16,12 +16,7 @@
     "cast": [
       "Ryota Iwasaki",
       "Yu Serizawa",
-      "Sora Amamiya",
-      "Kana Hanazawa",
-      "Hinaki Yano",
-      "Kaori Maeda",
-      "Tasuku Hatanaka",
-      "Daiki Yamashita"
+      "Sora Amamiya"
     ],
     "videos": [
       {
@@ -134,11 +129,10 @@
       },
       {
         "id": "tmdb:258994:2:1",
-        "title": "Episode 1",
+        "title": "TBA",
         "season": 2,
         "episode": 1,
-        "released": "2027-01-05T15:00:00.000Z",
-        "overview": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)"
+        "released": "2027-01-06T00:00:00.000Z"
       }
     ],
     "behaviorHints": {

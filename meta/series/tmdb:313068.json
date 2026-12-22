@@ -14,7 +14,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.5",
+    "imdbRating": "8.0",
     "cast": [
       "Mikako Komatsu",
       "Yohei Azakami",
@@ -123,10 +123,11 @@
       },
       {
         "id": "tmdb:313068:1:12",
-        "title": "Episode 12",
+        "title": "The Witch, the Knight, and the Love Potion",
         "season": 1,
         "episode": 12,
         "released": "2026-12-21T00:00:00.000Z",
+        "overview": "Since the marriage proposal, Rose still hasn't been able to answer Harij. Seeing this, he makes a suggestion.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/vbWgyfZwGMmeevMBB6EBiz8aE9e.jpg"
       }
     ],

@@ -13,7 +13,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "9.1",
+    "imdbRating": "8.8",
     "cast": [
       "Kikunosuke Toya",
       "Yoko Hikasa",
@@ -126,10 +126,12 @@
       },
       {
         "id": "tmdb:316694:1:12",
-        "title": "Episode 12",
+        "title": "So What's Wrong with Being Reborn and Making Lots of Friends?",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-21T00:00:00.000Z"
+        "released": "2026-12-21T00:00:00.000Z",
+        "overview": "Kignas is in over his head thanks to Akira's new skill, but the situation still proves difficult to resolve.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/CY0a1t0krHg0q2OsCFbOk6kqid.jpg"
       }
     ],
     "behaviorHints": {
