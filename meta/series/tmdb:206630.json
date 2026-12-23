@@ -226,7 +226,7 @@
       },
       {
         "id": "tmdb:206630:2:11",
-        "title": "keys To slaying the dragon",
+        "title": "Keys to Slaying the Dragon",
         "season": 2,
         "episode": 11,
         "released": "2026-12-16T00:00:00.000Z",
@@ -235,10 +235,12 @@
       },
       {
         "id": "tmdb:206630:2:12",
-        "title": "Episode 12",
+        "title": "Sasaki and Peeps and the Neighbor",
         "season": 2,
         "episode": 12,
-        "released": "2026-12-23T00:00:00.000Z"
+        "released": "2026-12-23T00:00:00.000Z",
+        "overview": "Peeps fights the kraken while Sasaki and his other friends attempt to survive the battle.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/saBfAxNLcPKQpXg7c7M4YBpRwub.jpg"
       }
     ],
     "behaviorHints": {

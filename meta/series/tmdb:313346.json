@@ -15,7 +15,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.6",
+    "imdbRating": "8.4",
     "cast": [
       "Daiki Yamashita",
       "Lynn",
@@ -128,10 +128,12 @@
       },
       {
         "id": "tmdb:313346:1:12",
-        "title": "Episode 12",
+        "title": "By Taking Your Time and Working Carefully, You Can Handle Dangerous Monsters, and You Can Even Mend Friendships That Were About to End! With My Enchantments, Of Course!",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-23T00:00:00.000Z"
+        "released": "2026-12-23T00:00:00.000Z",
+        "overview": "Rein's party and the townsfolk work together to defeat the monster menace once and for all.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aTRifeRroLgp5f2kM2eKwq9rQCT.jpg"
       }
     ],
     "behaviorHints": {
