@@ -16,6 +16,20 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:284751",
+      "type": "series",
+      "name": "The Guy She Was Interested In Wasn't a Guy At All",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
+      "background": "https://images.metahub.space/background/large/tt37421046/img",
+      "logo": "https://images.metahub.space/logo/large/tt37421046/img",
+      "description": "Fashionable and upbeat high schooler Aya loves listening to rock, but no one else seems to share her interest…until she meets a cool, stylish employee at a CD shop. Dressed in black from head to toe, he has this air of mystery about him, and his taste in music is impeccable. Aya falls hard for him—not knowing her crush is actually her female classmate Mitsuki! For her part, Mitsuki generally keeps to herself and avoids standing out at school. But given that she sits right next to Aya, Mitsuki’s all too aware of the other girl’s feelings, and she’s afraid to reveal the truth. So why does she find herself talking with Aya more and more…? (Source: Crunchyroll)",
+      "genres": [
+        "Music",
+        "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:205050",
       "type": "series",
       "name": "Shangri-La Frontier Season 3",
@@ -29,20 +43,6 @@
         "Comedy",
         "Fantasy",
         "Sci-Fi"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:284751",
-      "type": "series",
-      "name": "The Guy She Was Interested In Wasn't a Guy At All",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
-      "background": "https://images.metahub.space/background/large/tt37421046/img",
-      "logo": "https://images.metahub.space/logo/large/tt37421046/img",
-      "description": "Fashionable and upbeat high schooler Aya loves listening to rock, but no one else seems to share her interest…until she meets a cool, stylish employee at a CD shop. Dressed in black from head to toe, he has this air of mystery about him, and his taste in music is impeccable. Aya falls hard for him—not knowing her crush is actually her female classmate Mitsuki! For her part, Mitsuki generally keeps to herself and avoids standing out at school. But given that she sits right next to Aya, Mitsuki’s all too aware of the other girl’s feelings, and she’s afraid to reveal the truth. So why does she find herself talking with Aya more and more…? (Source: Crunchyroll)",
-      "genres": [
-        "Music",
-        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -230,19 +230,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:258994",
-      "type": "series",
-      "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
-      "background": "https://i.ytimg.com/vi/dQx6SfmOiN0/maxresdefault.jpg",
-      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:296551",
       "type": "series",
       "name": "Hirayasumi",
@@ -254,6 +241,19 @@
         "Comedy",
         "Drama",
         "Slice of Life"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:258994",
+      "type": "series",
+      "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
+      "background": "https://i.ytimg.com/vi/dQx6SfmOiN0/maxresdefault.jpg",
+      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
+      "genres": [
+        "Comedy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -278,7 +278,7 @@
       "id": "kitsu:50584",
       "type": "series",
       "name": "Lord of Mysteries: Faceless Arc",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-dGqGJ00CHk7Q.png",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-I8qWXitOSEP0.png",
       "background": "https://i.ytimg.com/vi/pm0sk3Mx1a0/maxresdefault.jpg",
       "description": "The second season of Guimi Zhi Zhu.",
       "genres": [
@@ -309,7 +309,7 @@
       "type": "series",
       "name": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-Hgd9AMxsOyPa.jpg",
-      "background": "https://i.ytimg.com/vi/xQ6qdEHfIaQ/maxresdefault.jpg",
+      "background": "https://images.metahub.space/background/large/tt37038572/img",
       "logo": "https://images.metahub.space/logo/large/tt37038572/img",
       "description": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it! (Source: Kodansha USA)",
       "genres": [
@@ -445,7 +445,7 @@
       "name": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
       "background": "https://i.ytimg.com/vi/zRvOQb5Vic8/maxresdefault.jpg",
-      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy. (Source: Crunchyroll) Note: Streaming a week in advance of the TV broadcast on ABEMA and d-anime store beginning Dec 31st, 2026. Regular broadcasting begin on Jan 7th, 2027.",
+      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy. (Source: Crunchyroll) Note: Streamed a week in advance of the TV broadcast on ABEMA and d-anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.",
       "genres": [
         "Action",
         "Adventure",
@@ -506,7 +506,7 @@
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
       "background": "https://images.metahub.space/background/large/tt43691488/img",
       "logo": "https://images.metahub.space/logo/large/tt43691488/img",
-      "description": "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life! (Source: Crunchyroll) Note: Streamed 4 days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.",
+      "description": "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life! (Source: Crunchyroll) Note: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.",
       "genres": [
         "Action",
         "Adventure",
@@ -640,11 +640,11 @@
     {
       "id": "tmdb:136342",
       "type": "series",
-      "name": "Disney Twisted-Wonderland: The Animation",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-WOXxDA9Wwey5.jpg",
+      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
       "background": "https://images.metahub.space/background/large/tt28306749/img",
       "logo": "https://images.metahub.space/logo/large/tt28306749/img",
-      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION.",
+      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION. With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth. (Source: Disney+)",
       "genres": [
         "Adventure",
         "Fantasy"
@@ -695,19 +695,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:254017",
-      "type": "series",
-      "name": "YAIBA: Samurai Legend Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199337-YqUdWf4XUYyg.jpg",
-      "description": "The second season of Shin Samurai-den YAIBA.",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:320589",
       "type": "series",
       "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
@@ -718,6 +705,19 @@
         "Action",
         "Adventure",
         "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:254017",
+      "type": "series",
+      "name": "YAIBA: Samurai Legend Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199337-YqUdWf4XUYyg.jpg",
+      "description": "The second season of Shin Samurai-den YAIBA.",
+      "genres": [
+        "Action",
+        "Adventure"
       ],
       "releaseInfo": "2027"
     },

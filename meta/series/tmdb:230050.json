@@ -234,7 +234,9 @@
         "title": "Imperial Sword \"Royal Guard\"",
         "season": 2,
         "episode": 12,
-        "released": "2026-12-24T00:00:00.000Z"
+        "released": "2026-12-24T00:00:00.000Z",
+        "overview": "After the National Day festivities, Brigitte summons Desir to meet someone, who turns out to be...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jNv4BOyVGA9VwCGV3GsHKEJ94Wf.jpg"
       }
     ],
     "behaviorHints": {

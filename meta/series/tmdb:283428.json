@@ -260,7 +260,8 @@
         "title": "Episode 27",
         "season": 1,
         "episode": 27,
-        "released": "2026-12-24T00:00:00.000Z"
+        "released": "2026-12-24T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dOtQlovsKEwXQHCVCWXgVHJ7kC2.jpg"
       },
       {
         "id": "tmdb:283428:2:1",

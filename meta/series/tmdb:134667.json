@@ -238,7 +238,8 @@
         "season": 2,
         "episode": 12,
         "released": "2026-12-24T00:00:00.000Z",
-        "overview": "The battle for Speedrun comes to a close. But, as always, when one adventure ends, another begins..."
+        "overview": "The battle for Speedrun comes to a close. But, as always, when one adventure ends, another begins...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wuTdeMsHQFujRqvTw44V9xXJz3o.jpg"
       }
     ],
     "behaviorHints": {

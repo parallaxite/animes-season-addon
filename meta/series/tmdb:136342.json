@@ -16,7 +16,14 @@
     "releaseInfo": "2025",
     "imdbRating": "8.2",
     "cast": [
-      "Yohei Azakami"
+      "Yohei Azakami",
+      "Natsuki Hanae",
+      "Seiichiro Yamashita",
+      "Chiaki Kobayashi",
+      "Ryota Suzuki",
+      "Tatsuyuki Kobayashi",
+      "Mitsuru Miyamoto",
+      "Noriaki Sugiyama"
     ],
     "videos": [
       {
@@ -96,56 +103,8 @@
         "title": "Episode 1",
         "season": 2,
         "episode": 1,
-        "released": "2026-12-23T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:2",
-        "title": "Episode 2",
-        "season": 2,
-        "episode": 2,
-        "released": "2026-12-30T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:3",
-        "title": "Episode 3",
-        "season": 2,
-        "episode": 3,
-        "released": "2027-01-06T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:4",
-        "title": "Episode 4",
-        "season": 2,
-        "episode": 4,
-        "released": "2027-01-13T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:5",
-        "title": "Episode 5",
-        "season": 2,
-        "episode": 5,
-        "released": "2027-01-20T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:6",
-        "title": "Episode 6",
-        "season": 2,
-        "episode": 6,
-        "released": "2027-01-27T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:7",
-        "title": "Episode 7",
-        "season": 2,
-        "episode": 7,
-        "released": "2027-02-03T00:00:00.000Z"
-      },
-      {
-        "id": "tmdb:136342:2:8",
-        "title": "Episode 8",
-        "season": 2,
-        "episode": 8,
-        "released": "2027-02-10T00:00:00.000Z"
+        "released": "2026-12-29T15:00:00.000Z",
+        "overview": "The second season of Disney Twisted-Wonderland: THE ANIMATION. With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth. (Source: Disney+)"
       }
     ],
     "behaviorHints": {

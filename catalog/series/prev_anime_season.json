@@ -588,19 +588,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:312020",
-      "type": "series",
-      "name": "The World Is Dancing",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206521-ecJuDgjth84C.png",
-      "background": "https://images.metahub.space/background/large/tt41279522/img",
-      "logo": "https://images.metahub.space/logo/large/tt41279522/img",
-      "description": "Born into a life of acting and dance with a traveling theater troupe in 14th-century Japan, 12-year old Oniyasha has one problem—he doesn't know what the point of any of it is. \"Why must I step with the left foot here instead of the right? Why is one performance good and another, bad? Why do people dance at all?\" It all seems perfectly arbitrary, until a chance encounter in a run-down shack sets him down a path to revolutionizing the art form and influencing much of Japanese culture to come. A fictionalized account of the early life of Zeami Motokiyo (Oniyasha), the founder of modern Noh theater—the world's oldest surviving theater art—this coming-of-age artist's journey vividly brings to life a man far ahead of his time during one of Japan's most culturally and socially vibrant eras. (Source: Kodansha Comics) Note: Streamed three days in advance of the TV broadcast on Prime Video and HIDIVE beginning June 29th, 2026. Regular broadcasting began on July 2nd, 2026.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:280564",
       "type": "series",
       "name": "False Memory (2026)",
@@ -614,6 +601,19 @@
         "Mystery",
         "Psychological",
         "Sci-Fi"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:312020",
+      "type": "series",
+      "name": "The World Is Dancing",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206521-ecJuDgjth84C.png",
+      "background": "https://images.metahub.space/background/large/tt41279522/img",
+      "logo": "https://images.metahub.space/logo/large/tt41279522/img",
+      "description": "Born into a life of acting and dance with a traveling theater troupe in 14th-century Japan, 12-year old Oniyasha has one problem—he doesn't know what the point of any of it is. \"Why must I step with the left foot here instead of the right? Why is one performance good and another, bad? Why do people dance at all?\" It all seems perfectly arbitrary, until a chance encounter in a run-down shack sets him down a path to revolutionizing the art form and influencing much of Japanese culture to come. A fictionalized account of the early life of Zeami Motokiyo (Oniyasha), the founder of modern Noh theater—the world's oldest surviving theater art—this coming-of-age artist's journey vividly brings to life a man far ahead of his time during one of Japan's most culturally and socially vibrant eras. (Source: Kodansha Comics) Note: Streamed three days in advance of the TV broadcast on Prime Video and HIDIVE beginning June 29th, 2026. Regular broadcasting began on July 2nd, 2026.",
+      "genres": [
+        "Drama"
       ],
       "releaseInfo": "2026"
     },
