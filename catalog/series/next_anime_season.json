@@ -275,6 +275,19 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:315880",
+      "type": "series",
+      "name": "BLESS",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+      "background": "https://images.metahub.space/background/large/tt48271213/img",
+      "logo": "https://images.metahub.space/logo/large/tt48271213/img",
+      "description": "They said Aia was destined to be a model, and Jun was bullied for her freckles. Together, they will take back the power to define themselves in an inspirational fashion manga that asks cutting questions about what it really means to be beautiful—and what it takes to overcome an arbitrary system that seems to respect talent over hard work. (Source: Kodansha USA)",
+      "genres": [
+        "Slice of Life"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "kitsu:50584",
       "type": "series",
       "name": "Lord of Mysteries: Faceless Arc",
@@ -288,19 +301,6 @@
         "Mystery",
         "Supernatural",
         "Thriller"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:315880",
-      "type": "series",
-      "name": "BLESS",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
-      "background": "https://images.metahub.space/background/large/tt48271213/img",
-      "logo": "https://images.metahub.space/logo/large/tt48271213/img",
-      "description": "They said Aia was destined to be a model, and Jun was bullied for her freckles. Together, they will take back the power to define themselves in an inspirational fashion manga that asks cutting questions about what it really means to be beautiful—and what it takes to overcome an arbitrary system that seems to respect talent over hard work. (Source: Kodansha USA)",
-      "genres": [
-        "Slice of Life"
       ],
       "releaseInfo": "2027"
     },
@@ -623,6 +623,20 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:136342",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+      "background": "https://images.metahub.space/background/large/tt28306749/img",
+      "logo": "https://images.metahub.space/logo/large/tt28306749/img",
+      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION. With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth. (Source: Disney+)",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:324599",
       "type": "series",
       "name": "Tales of Matsurika: The Girl Who Never Forgets",
@@ -634,20 +648,6 @@
         "Drama",
         "Fantasy",
         "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:136342",
-      "type": "series",
-      "name": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
-      "background": "https://images.metahub.space/background/large/tt28306749/img",
-      "logo": "https://images.metahub.space/logo/large/tt28306749/img",
-      "description": "The second season of Disney Twisted-Wonderland: THE ANIMATION. With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth. (Source: Disney+)",
-      "genres": [
-        "Adventure",
-        "Fantasy"
       ],
       "releaseInfo": "2027"
     },

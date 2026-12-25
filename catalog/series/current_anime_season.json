@@ -339,19 +339,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tmdb:126437",
-      "type": "series",
-      "name": "Aoashi Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
-      "background": "https://images.metahub.space/background/large/tt15792808/img",
-      "logo": "https://images.metahub.space/logo/large/tt15792808/img",
-      "description": "Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged. (Source: Crunchyroll)",
-      "genres": [
-        "Sports"
-      ],
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:288588",
       "type": "series",
       "name": "Full Clearing Another World under a Goddess with Zero Believers",
@@ -362,6 +349,19 @@
       "genres": [
         "Adventure",
         "Fantasy"
+      ],
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:126437",
+      "type": "series",
+      "name": "Aoashi Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
+      "background": "https://images.metahub.space/background/large/tt15792808/img",
+      "logo": "https://images.metahub.space/logo/large/tt15792808/img",
+      "description": "Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged. (Source: Crunchyroll)",
+      "genres": [
+        "Sports"
       ],
       "releaseInfo": "2026"
     },

@@ -254,7 +254,9 @@
         "title": "Elymas the Reincarnated Heavy Knight",
         "season": 1,
         "episode": 26,
-        "released": "2026-12-25T00:00:00.000Z"
+        "released": "2026-12-25T00:00:00.000Z",
+        "overview": "The party uses everything they have to suppress the Skull Lord’s attack, but it's not enough to defeat it.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6KQ9rBi4dJpFUu1E5shU1KtuPCt.jpg"
       }
     ],
     "behaviorHints": {

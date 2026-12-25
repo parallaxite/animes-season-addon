@@ -15,7 +15,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.6",
+    "imdbRating": "8.3",
     "cast": [
       "Ami Koshimizu",
       "Aya Suzaki",
@@ -119,7 +119,8 @@
         "title": "Meltdowner",
         "season": 1,
         "episode": 11,
-        "released": "2026-12-25T00:00:00.000Z"
+        "released": "2026-12-25T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eNqcPGHCgchUVu22ASPqZGLMUnN.jpg"
       }
     ],
     "behaviorHints": {

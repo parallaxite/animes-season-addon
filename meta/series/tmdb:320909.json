@@ -26,7 +26,7 @@
         "episode": 1,
         "released": "2026-10-09T00:00:00.000Z",
         "overview": "A frail young lady finds herself kidnapped. Her only hope is to win over a man hired to kill her.",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2HCAINWOsc8vX0htiFE4RD1kLPN.jpg"
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5eeSPZOaK7tBHzIyHqFITdLEaEN.jpg"
       },
       {
         "id": "tmdb:320909:1:2",
@@ -62,7 +62,7 @@
         "episode": 5,
         "released": "2026-11-06T00:00:00.000Z",
         "overview": "Shinpei's attentions to Satoko earn her the courtesans' ire.",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zdpGgkQGFf6rsWftUBFEQNsevIt.jpg"
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5I3KjomprSiiTJ6eY2qpvS0JMGX.jpg"
       },
       {
         "id": "tmdb:320909:1:6",
@@ -123,7 +123,8 @@
         "title": "Episode 12",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-25T00:00:00.000Z"
+        "released": "2026-12-25T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iYioIG3FFlyPzrFCdnGaetUiFz6.jpg"
       }
     ],
     "behaviorHints": {

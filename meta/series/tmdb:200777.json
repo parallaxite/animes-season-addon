@@ -5,7 +5,7 @@
     "type": "series",
     "name": "The Iceblade Sorcerer Shall Rule the World",
     "poster": "https://image.tmdb.org/t/p/w780/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
-    "background": "https://image.tmdb.org/t/p/original/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+    "background": "https://image.tmdb.org/t/p/original/rKU3WllOS9IkiMmSWBdibIHb49H.jpg",
     "logo": "https://images.metahub.space/logo/large/tt25531288/img",
     "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?",
     "genres": [
@@ -238,7 +238,9 @@
         "title": "The Boy Who Is the World's Strongest Sorcerer Makes the World...",
         "season": 2,
         "episode": 12,
-        "released": "2026-12-25T00:00:00.000Z"
+        "released": "2026-12-25T00:00:00.000Z",
+        "overview": "Ray finally catches up with Linus and Amelia, but Linus's magic is extremely powerful. What's Ray's next move?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k1S86wNs4b4O1W0mG8Mxr423VH4.jpg"
       }
     ],
     "behaviorHints": {
