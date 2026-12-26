@@ -140,7 +140,8 @@
         "season": 1,
         "episode": 13,
         "released": "2026-12-26T00:00:00.000Z",
-        "overview": "An accident during the annual ceremony brings back memories of the past that will shape a new tomorrow."
+        "overview": "An accident during the annual ceremony brings back memories of the past that will shape a new tomorrow.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5tsRd2P7biVMwVVAuSLYeQBwLIL.jpg"
       }
     ],
     "behaviorHints": {

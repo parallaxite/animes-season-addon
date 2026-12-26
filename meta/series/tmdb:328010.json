@@ -92,18 +92,20 @@
         "episode": 8,
         "released": "2026-12-18T00:00:00.000Z",
         "overview": "Yuma and the others finally find Nagi imprisoned beneath the lord's manor on Philos Island, only to be confronted by Head Warden Oeben. With their escape cut off, they have no choice but to fight. The battle takes a turn for the worse when Oeben reveals himself to be a Varanian, but just as all hope seems lost, help arrives from an unexpected source.",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tLum61Bus61zJQNpMjS1LJCvM7b.jpg"
+        "thumbnail": "https://image.tmdb.org/t/p/w500/113Qgbh0mwn4eEujqabfSk5iRGs.jpg"
       },
       {
         "id": "tmdb:328010:1:9",
         "title": "Power",
         "season": 1,
         "episode": 9,
-        "released": "2026-12-25T00:00:00.000Z"
+        "released": "2026-12-25T00:00:00.000Z",
+        "overview": "The masked mage who attacked the shelter is revealed to be Niki. Caught off guard by his betrayal, Yuma watches as his classmates are turned to stone. Enraged by the attack on her friend, Aria awakens her new powers, but Niki soon subdues her. Yuma fights back with Nagi and Sawa's magic, but Niki and his allies escape before learning what Niki was after.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k3iPdQQGYtfUuVAjC0vhRWgUEYG.jpg"
       },
       {
         "id": "tmdb:328010:1:10",
-        "title": "Episode 10",
+        "title": "Determination",
         "season": 1,
         "episode": 10,
         "released": "2027-01-01T00:00:00.000Z"

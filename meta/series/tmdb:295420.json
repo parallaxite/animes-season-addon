@@ -130,7 +130,8 @@
         "title": "Libra Task Force",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-26T00:00:00.000Z"
+        "released": "2026-12-26T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5MvuIq2HvJLeG1UiZuIRBNqMpLD.jpg"
       }
     ],
     "behaviorHints": {
