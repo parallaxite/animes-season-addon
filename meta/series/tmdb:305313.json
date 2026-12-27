@@ -138,7 +138,8 @@
         "id": "tmdb:305313:1:13",
         "title": "Episode 13",
         "season": 1,
-        "episode": 13
+        "episode": 13,
+        "released": "2027-04-01T00:00:00.000Z"
       },
       {
         "id": "tmdb:305313:1:14",

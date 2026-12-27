@@ -61,19 +61,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:241709",
-      "type": "series",
-      "name": "THE ONE PIECE",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
-      "background": "https://images.metahub.space/background/large/tt30476502/img",
-      "logo": "https://images.metahub.space/logo/large/tt30476502/img",
-      "description": "To commemorate the ONE PIECE anime's 25th anniversary: THE ONE PIECE anime by WIT Studio will recreate the story of the original ONE PIECE manga, starting from the East Blue arc. Monkey D. Luffy charts a course for the legendary One Piece, recruiting a ragtag crew as he chases his dream of becoming king of the pirates. (Source: Netflix, edited)",
-      "genres": [
-        "Adventure"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:118821",
       "type": "series",
       "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
@@ -88,6 +75,19 @@
         "Fantasy",
         "Mystery",
         "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:241709",
+      "type": "series",
+      "name": "THE ONE PIECE",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
+      "background": "https://images.metahub.space/background/large/tt30476502/img",
+      "logo": "https://images.metahub.space/logo/large/tt30476502/img",
+      "description": "To commemorate the ONE PIECE anime's 25th anniversary: THE ONE PIECE anime by WIT Studio will recreate the story of the original ONE PIECE manga, starting from the East Blue arc. Monkey D. Luffy charts a course for the legendary One Piece, recruiting a ragtag crew as he chases his dream of becoming king of the pirates. (Source: Netflix, edited)",
+      "genres": [
+        "Adventure"
       ],
       "releaseInfo": "2027"
     },
@@ -245,19 +245,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:258994",
-      "type": "series",
-      "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
-      "background": "https://i.ytimg.com/vi/dQx6SfmOiN0/maxresdefault.jpg",
-      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:284563",
       "type": "series",
       "name": "The Kept Man of the Princess Knight",
@@ -270,6 +257,19 @@
         "Adventure",
         "Comedy",
         "Fantasy",
+        "Romance"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:258994",
+      "type": "series",
+      "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
+      "background": "https://i.ytimg.com/vi/dQx6SfmOiN0/maxresdefault.jpg",
+      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
+      "genres": [
+        "Comedy",
         "Romance"
       ],
       "releaseInfo": "2027"
@@ -348,21 +348,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:298802",
-      "type": "series",
-      "name": "Bride of the Barrier Master",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
-      "background": "https://images.metahub.space/background/large/tt43577911/img",
-      "logo": "https://images.metahub.space/logo/large/tt43577911/img",
-      "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:341099",
       "type": "series",
       "name": "Spirit Circle",
@@ -376,6 +361,21 @@
         "Romance",
         "Sci-Fi",
         "Supernatural"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:298802",
+      "type": "series",
+      "name": "Bride of the Barrier Master",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+      "background": "https://images.metahub.space/background/large/tt43577911/img",
+      "logo": "https://images.metahub.space/logo/large/tt43577911/img",
+      "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -672,7 +672,7 @@
       "id": "tmdb:284029",
       "type": "series",
       "name": "The Cat and the Dragon Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
       "background": "https://images.metahub.space/background/large/tt41278620/img",
       "logo": "https://images.metahub.space/logo/large/tt41278620/img",
       "description": "The second season of Neko to Ryuu.",

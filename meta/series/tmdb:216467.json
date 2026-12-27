@@ -481,7 +481,8 @@
         "title": "Mission: Yozakura Family",
         "season": 2,
         "episode": 24,
-        "released": "2026-12-27T00:00:00.000Z"
+        "released": "2026-12-27T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cIB9jioJI3HZSZqztjhdQRBeS7M.jpg"
       }
     ],
     "behaviorHints": {

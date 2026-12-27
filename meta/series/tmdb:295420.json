@@ -14,7 +14,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "8.1",
+    "imdbRating": "7.9",
     "cast": [
       "Taihi Kimura",
       "Yuuki Yamamoto",
@@ -131,6 +131,7 @@
         "season": 1,
         "episode": 12,
         "released": "2026-12-26T00:00:00.000Z",
+        "overview": "Two powerful strangers appear with the intention of taking Peru away.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5MvuIq2HvJLeG1UiZuIRBNqMpLD.jpg"
       }
     ],

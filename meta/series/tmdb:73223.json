@@ -1666,10 +1666,12 @@
       },
       {
         "id": "tmdb:73223:2:13",
-        "title": "Episode 13",
+        "title": "Final Declaration",
         "season": 2,
         "episode": 13,
-        "released": "2026-12-26T00:00:00.000Z"
+        "released": "2026-12-26T00:00:00.000Z",
+        "overview": "The battle with the devils comes to an end and Asta goes to make a long-awaited confession. But then...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jkZD4DupRV6Ou1C3e4llcCzICfI.jpg"
       },
       {
         "id": "tmdb:73223:2:14",

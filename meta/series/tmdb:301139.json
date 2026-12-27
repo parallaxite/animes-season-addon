@@ -14,7 +14,7 @@
       "Comedy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "6.3",
+    "imdbRating": "6.9",
     "cast": [
       "Miyari Nemoto",
       "Lynn",
@@ -124,10 +124,11 @@
       },
       {
         "id": "tmdb:301139:1:12",
-        "title": "Episode 12",
+        "title": "This World Is Beautiful!!",
         "season": 1,
         "episode": 12,
         "released": "2026-12-26T00:00:00.000Z",
+        "overview": "Aki and her friends decide to stay in their world and spread joy.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/8sQulNox0nDmJTsmEQZr9p9z3IL.jpg"
       }
     ],

@@ -137,7 +137,8 @@
         "season": 1,
         "episode": 13,
         "released": "2026-12-27T00:00:00.000Z",
-        "overview": "Icarus is a hidden, powerful boss who gives even Kousuke a hard time. Even after landing, he's too strong!"
+        "overview": "Icarus is a hidden, powerful boss who gives even Kousuke a hard time. Even after landing, he's too strong!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7yWpQtxXL0fXj70O9UK8aRsoZkB.jpg"
       }
     ],
     "behaviorHints": {
