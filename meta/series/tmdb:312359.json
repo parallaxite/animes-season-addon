@@ -127,11 +127,13 @@
         "title": "Universe 6's God of Destruction",
         "season": 1,
         "episode": 12,
-        "released": "2026-12-27T00:00:00.000Z"
+        "released": "2026-12-27T00:00:00.000Z",
+        "overview": "Goku and his allies must save Earth when Beerus, the God of Destruction, awakens from a long sleep.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5ac8s2LOFuThOyMqG8NOKOwyywY.jpg"
       },
       {
         "id": "tmdb:312359:1:13",
-        "title": "Episode 13",
+        "title": "Universe 7's Warriors",
         "season": 1,
         "episode": 13,
         "released": "2027-01-03T00:00:00.000Z"

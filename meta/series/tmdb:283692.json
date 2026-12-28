@@ -14,7 +14,7 @@
       "Sci-Fi & Fantasy"
     ],
     "releaseInfo": "2026",
-    "imdbRating": "7.3",
+    "imdbRating": "6.9",
     "cast": [
       "Makoto Furukawa",
       "Konomi Inagaki",
@@ -138,6 +138,7 @@
         "season": 1,
         "episode": 13,
         "released": "2026-12-27T00:00:00.000Z",
+        "overview": "Hiro and his crew enter a dangerous asteroid belt to pursue Balthazar.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/iLGM8FNk7Shiadd2IdCF9Sva32d.jpg"
       }
     ],
