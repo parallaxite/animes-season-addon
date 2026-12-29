@@ -266,7 +266,8 @@
       "type": "series",
       "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
-      "background": "https://i.ytimg.com/vi/dQx6SfmOiN0/maxresdefault.jpg",
+      "background": "https://images.metahub.space/background/large/tt32550272/img",
+      "logo": "https://images.metahub.space/logo/large/tt32550272/img",
       "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
       "genres": [
         "Comedy",
@@ -306,10 +307,27 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:341099",
+      "type": "series",
+      "name": "Spirit Circle",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+      "background": "https://images.metahub.space/background/large/tt50591156/img",
+      "logo": "https://images.metahub.space/logo/large/tt50591156/img",
+      "description": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class. Fuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him. Kouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:276109",
       "type": "series",
       "name": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-Hgd9AMxsOyPa.jpg",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-XTQoLFgmd8KL.png",
       "background": "https://images.metahub.space/background/large/tt37038572/img",
       "logo": "https://images.metahub.space/logo/large/tt37038572/img",
       "description": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it! (Source: Kodansha USA)",
@@ -330,23 +348,6 @@
       "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
       "genres": [
         "Drama"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:341099",
-      "type": "series",
-      "name": "Spirit Circle",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-      "background": "https://images.metahub.space/background/large/tt50591156/img",
-      "logo": "https://images.metahub.space/logo/large/tt50591156/img",
-      "description": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class. Fuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him. Kouko brings out a circular object made of flames known as the \"spirit circle\" and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Romance",
-        "Sci-Fi",
-        "Supernatural"
       ],
       "releaseInfo": "2027"
     },

@@ -99,6 +99,63 @@
         "thumbnail": "https://image.tmdb.org/t/p/w500/jwKzOMiiaIW3XCquN5FTCzfK7i1.jpg"
       },
       {
+        "id": "tmdb:136342:1:9",
+        "title": "Episode 9",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-12-23T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9L4nDsYrz0jeF1URtNYeMXcb8F8.jpg"
+      },
+      {
+        "id": "tmdb:136342:1:10",
+        "title": "Episode 10",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-12-31T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:136342:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "released": "2027-01-07T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:136342:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2027-01-14T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:136342:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13,
+        "released": "2027-01-21T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:136342:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14,
+        "released": "2027-01-28T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:136342:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15,
+        "released": "2027-02-04T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:136342:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16,
+        "released": "2027-02-11T00:00:00.000Z"
+      },
+      {
         "id": "tmdb:136342:2:1",
         "title": "Episode 1",
         "season": 2,

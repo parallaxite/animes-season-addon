@@ -110,25 +110,29 @@
         "season": 1,
         "episode": 10,
         "released": "2026-12-28T00:00:00.000Z",
+        "overview": "Ageha and his friends have been separated. Goldorf moves to block Hiryu’s way, when Oboro appears to save him. At the same time, Dolkey hunts down Ageha and Kabuto, launching a carpet bombing attack on them. Under serious threat, Kabuto’s abilities manifest. He acts as a decoy to catch Dolkey’s attention, finding himself cornered in a life-or-death situation…when Ageha takes a gamble to survive.",
         "thumbnail": "https://image.tmdb.org/t/p/w500/zuK9LlOJbVa0EeTcutNa99PbW3V.jpg"
       },
       {
         "id": "tmdb:297903:1:11",
         "title": "Episode 11",
         "season": 1,
-        "episode": 11
+        "episode": 11,
+        "released": "2027-03-28T00:00:00.000Z"
       },
       {
         "id": "tmdb:297903:1:12",
         "title": "Episode 12",
         "season": 1,
-        "episode": 12
+        "episode": 12,
+        "released": "2027-03-28T00:00:00.000Z"
       },
       {
         "id": "tmdb:297903:1:13",
         "title": "Episode 13",
         "season": 1,
-        "episode": 13
+        "episode": 13,
+        "released": "2027-03-28T00:00:00.000Z"
       }
     ],
     "behaviorHints": {

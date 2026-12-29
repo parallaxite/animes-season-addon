@@ -353,7 +353,8 @@
         "id": "tmdb:253811:2:13",
         "title": "Episode 13",
         "season": 2,
-        "episode": 13
+        "episode": 13,
+        "released": "2027-04-04T00:00:00.000Z"
       },
       {
         "id": "tmdb:253811:2:14",
