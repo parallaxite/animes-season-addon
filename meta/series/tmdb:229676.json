@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "id": "tmdb:229676",
+    "imdb_id": "tt28534254",
+    "type": "series",
+    "name": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
+    "poster": "https://image.tmdb.org/t/p/w780/fxzL2EWdiv19eZAoC8s7zuGCJG1.jpg",
+    "background": "https://image.tmdb.org/t/p/original/q5OktELm35WgMtnEX9lJI7kGbc1.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt28534254/img",
+    "description": "Lawrence is a traveling merchant selling various goods from a horse-drawn cart. One day, he arrives at a village and meets a beautiful girl with the ears and tail of an animal! Her name is Holo the Wisewolf and she brings bountiful harvests. She wishes to return to her homeland, and Lawrence offers to take her. Now, the once-lonely merchant and the once-lonely wisewolf begin their journey north.",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2024",
+    "imdbRating": "8.0",
+    "cast": [
+      "Jun Fukuyama",
+      "Ami Koshimizu"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:229676:1:1",
+        "title": "The Harvest Festival and the Crowded Driver's Box",
+        "season": 1,
+        "episode": 1,
+        "released": "2024-04-02T00:00:00.000Z",
+        "overview": "An old tale from long ago, that began in a village far, far away. There, a wolf brought bountiful harvests of wheat for an exceedingly long time, until memories of the wolf became antiquated stories. What then, was left for the wolf to do?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zJMLEM2g6xwIrDMPNtRTdfP7yUQ.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:2",
+        "title": "Mischievous Wolf and No Laughing Matter",
+        "season": 1,
+        "episode": 2,
+        "released": "2024-04-09T00:00:00.000Z",
+        "overview": "Lawrence and Holo stay overnight in the town where they sell the furs. As Lawrence learns more about Holo, Holo learns about the current state of the Church and shares her own wisdom.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c0l7bBm8H1Jal9MA9kjpYG6sF5d.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:3",
+        "title": "Port Town and Sweet Temptation",
+        "season": 1,
+        "episode": 3,
+        "released": "2024-04-16T00:00:00.000Z",
+        "overview": "After arriving in the great merchant city of Pazzio, Lawrence teaches Holo more about the many kinds of currency in use. Then the Wise Wolf earns her keep - and her title - by demonstrating her bargaining skills.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4j0ZDDo9IFZ9r6ixL2GJERSScUm.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:4",
+        "title": "Romantic Merchant and Moonlit Farewell",
+        "season": 1,
+        "episode": 4,
+        "released": "2024-04-23T00:00:00.000Z",
+        "overview": "Lawrence has figured out the truth behind the silver scheme, and how to profit from it, but in doing so he has made some dangerous enemies.  Meanwhile, Holo and Lawrence discuss his grand plans for the future.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4iWDAzknZwMOokssY4KVbTJqWyc.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:5",
+        "title": "Wolf Incarnate and Obedient Lamb",
+        "season": 1,
+        "episode": 5,
+        "released": "2024-04-30T00:00:00.000Z",
+        "overview": "Lawrence reveals Holo's secret to the manager of Milone Trading Company to gain their help in securing Holo's escape. For merchants, money comes first, so why has Medio Trading captured Holo at all? Lawrence must outthink politics to save Holo.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ftt3oR5DzixBoO8BvIOfgfpnlU8.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:6",
+        "title": "Merchant and Unreasonable God",
+        "season": 1,
+        "episode": 6,
+        "released": "2024-05-07T00:00:00.000Z",
+        "overview": "Holo and Lawrence are trapped in the tunnels below the city, with hunters searching for them in all directions.  When danger comes, how far will they go to protect each other?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7093ebS1Vh5vS9BPCJr13yb7NEG.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:7",
+        "title": "Scale of God and Sorcerer of the Grasslands",
+        "season": 1,
+        "episode": 7,
+        "released": "2024-05-14T00:00:00.000Z",
+        "overview": "Lawrence and Holo continue on to the next city to sell the pepper and pick up their next goods on the long journey north. Holo puts her nose to good use, once again.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mbhbMilWEbKa517IAydMXwI8fUk.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:8",
+        "title": "Fellow Traveler and Foreboding News",
+        "season": 1,
+        "episode": 8,
+        "released": "2024-05-21T00:00:00.000Z",
+        "overview": "Our travelers encounter a shepherd along the road.  Can the Wise Wolf hold back against an enemy of wolves long enough for Lawrence to build more contacts?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zwOQtgfUrhInPSFhP0AroKBpQ5v.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:9",
+        "title": "Sweet Honey and Bitter Armor",
+        "season": 1,
+        "episode": 9,
+        "released": "2024-05-28T00:00:00.000Z",
+        "overview": "Lawrence is ready to sell the armor for a great profit and Holo wants her peaches. But when things don't go to plan, will either get what they want?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yumtYUSXs1qF9UIaN7aHGvdfhr0.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:10",
+        "title": "Wisdom of a Wolf and Smooth Talk of a Merchant",
+        "season": 1,
+        "episode": 10,
+        "released": "2024-06-04T00:00:00.000Z",
+        "overview": "Desperate for money, the wise Wolf proposes a dangerous new plan. But even more dangerous are Holo's emotions, when Lawrence is being rather dense...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e71m8aRJdrzs2CAHR87PNoToERk.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:11",
+        "title": "Forest of Wolves and Frigid Rain",
+        "season": 1,
+        "episode": 11,
+        "released": "2024-06-11T00:00:00.000Z",
+        "overview": "Nora leads the way into the dangerous woods, and so their risky plan commences. What dangers truly lurk in the woods? Are a brave shepherd and a Wise Wolf strong enough to overcome what lies ahead?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uzocENpRMNi0s48EMxJuw1uOCgt.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:12",
+        "title": "Price of Betrayal and Price of Gold",
+        "season": 1,
+        "episode": 12,
+        "released": "2024-06-18T00:00:00.000Z",
+        "overview": "Betrayed and left for dead, Lawrence waits for Holo's return. Holo is no weak wolf to run off with her tail between her legs, and Lawrence the merchant won't lose his profit either. But will a wolf be willing to save a shepherd?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6q53aCEhJ2Ji7ufN63ONxj82GI6.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:13",
+        "title": "Supper of Three and Afternoon of Two",
+        "season": 1,
+        "episode": 13,
+        "released": "2024-06-25T00:00:00.000Z",
+        "overview": "Holo, Lawrence, and Nora sit down for a much deserved meal, but Holo's not her usual self. Holo remembers the past and contemplates the future...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pFVkdE6Ha8ez0V6sFSPJuZrJB3U.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:14",
+        "title": "New Town and Nostalgic Feeling",
+        "season": 1,
+        "episode": 14,
+        "released": "2024-07-02T00:00:00.000Z",
+        "overview": "Lawrence and Holo continue their long journey north, reaching the town of Kumerson, where they see the first northern pagans of their journey.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wDzCnnVZxVoL4V9nxf0gbd582cV.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:15",
+        "title": "Bird Feather and Mysterious Ore",
+        "season": 1,
+        "episode": 15,
+        "released": "2024-07-09T00:00:00.000Z",
+        "overview": "With no real information on how to get to Yoitsu, Lawrence uses all his resources to find more information. Will pagan stories of the North yield any clues?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vq1Fp3xeKXNHWOHcU8c9x81H7As.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:16",
+        "title": "Night of the Festival and Misaligned Gear",
+        "season": 1,
+        "episode": 16,
+        "released": "2024-07-16T00:00:00.000Z",
+        "overview": "Amati learns about Holo's debt to Lawrence and announces that he will take on the debt and ask Holo to marry him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tArbmboOTQbfMniBSfDQklyRgic.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:17",
+        "title": "Traveling Merchant's Shallow Thinking and Town Merchant's Signboard",
+        "season": 1,
+        "episode": 17,
+        "released": "2024-07-23T00:00:00.000Z",
+        "overview": "Lawrence tries to persuade Amati into a special deal. This could determine the outcome of their agreement...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m3dwFKo90UeUWDEC5cs7XczHO6Q.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:18",
+        "title": "Goods of Intent and Negotiation of Resolve",
+        "season": 1,
+        "episode": 18,
+        "released": "2024-07-30T00:00:00.000Z",
+        "overview": "Lawrence seeks help from Mr. Batos to acquire pyrite from the alchemists. When he speaks with Diana, she makes him an offer...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7tYmduftnp0GO1HajpfpKxPB6j0.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:19",
+        "title": "God's Unseen Hand and Wolf's Unseen Heart",
+        "season": 1,
+        "episode": 19,
+        "released": "2024-08-13T00:00:00.000Z",
+        "overview": "The price of pyrite keeps rising, but when Diana's representative appears and informs him of the failed deal, Lawrence's plan collapses. Has he lost the bet against Amati and, consequently, Holo?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qvfTgJmEeicIpAyWRnHm3dIfoyC.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:20",
+        "title": "Church Girl and Miller Boy",
+        "season": 1,
+        "episode": 20,
+        "released": "2024-08-20T00:00:00.000Z",
+        "overview": "With a load of flour, Holo and Lawrence head deeper into the north, arriving at the town of Tereo, searching for an abbey with information on Holo's home.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s3B9CrhQZkabsY1XQSobmJXfM5d.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:21",
+        "title": "Pagan Village and Priest's Contract",
+        "season": 1,
+        "episode": 21,
+        "released": "2024-08-27T00:00:00.000Z",
+        "overview": "A friendly evening of drinking at the tavern reveals the true beliefs of the villagers, but how are they able to live so comfortably with the church bearing down on them? Lawrence investigates further, and Holo identifies a miracle she'd like to perform.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2BAdFgdkYr9v5r9SVI8H3Y6YXY0.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:22",
+        "title": "Church Teachings and Memories of Father",
+        "season": 1,
+        "episode": 22,
+        "released": "2024-09-03T00:00:00.000Z",
+        "overview": "Meeting with Elsa in the church, Lawrence and Holo are able to learn the truth about Father Franz's studies as Elsa reveals a hidden secret of the church, and the true location of the Abbey.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sa38S0UP9ioAGDMGSbIvZBb57Mh.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:23",
+        "title": "Orchestrated Catastrophe and Appropriate Retribution",
+        "season": 1,
+        "episode": 23,
+        "released": "2024-09-10T00:00:00.000Z",
+        "overview": "Lawrence and Holo are being used as scapegoats because a person in Enberch died from poisoned wheat from the village of Tereo. How can the two get themselves out of this trap?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lsm213D1L4vo4KO6t3fJf1ryxir.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:24",
+        "title": "Path of the Snake God and Answer of the Wise Wolf",
+        "season": 1,
+        "episode": 24,
+        "released": "2024-09-17T00:00:00.000Z",
+        "overview": "Lawrence, Evan, and Elsa manage to escape from the village on Holo's back. As they take a rest, they observe men from Enberch heading towards Tereo...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zhARG7co4Ow3vDGtLR9ejSsMQyr.jpg"
+      },
+      {
+        "id": "tmdb:229676:1:25",
+        "title": "Miracle's Path and Journey's Continuation",
+        "season": 1,
+        "episode": 25,
+        "released": "2024-09-24T00:00:00.000Z",
+        "overview": "Elsa's plan succeeds. After Bishop Mendez and the men from Enberch witness the miracle, they leave the village of Tereo alone. Shortly thereafter, Lawrence and Holo plan to continue their journey...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7lEBAe0ZYa0Fulc3ZnLf9zFIJ5r.jpg"
+      },
+      {
+        "id": "tmdb:229676:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-14T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

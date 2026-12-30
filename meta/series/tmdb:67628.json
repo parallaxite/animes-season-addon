@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "id": "tmdb:67628",
+    "imdb_id": "tt5915166",
+    "type": "series",
+    "name": "B-PROJECT",
+    "poster": "https://image.tmdb.org/t/p/w780/izQisjTPOvw4qTxLsdmKC9gm1zP.jpg",
+    "background": "https://image.tmdb.org/t/p/original/QxCYl8zpGYgSCOZg7zCUdNUwQ6.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt5915166/img",
+    "description": "Tsubasa is a new hire in the A&R department of the major recording company Gandala Music. Tsubasa is immediately assigned to oversee the idol unit \"B-PROJECT,\" which is made up of three idol groups: Kitakore, Thrive, and MooNs. This is Tsubasa's first job, and she gets involved in various incidents and accidents as she deals with this group of young men who each have their own differing personalities.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2016",
+    "imdbRating": "7.0",
+    "cast": [
+      "Daisuke Ono",
+      "Daisuke Kishio",
+      "Hisako Kanemoto",
+      "Kazuki Kato",
+      "Natsuki Hanae",
+      "Kazuyuki Okitsu",
+      "Daisuke Namikawa",
+      "Toshiyuki Toyonaga"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:67628:1:1",
+        "title": "Boys Meet Girl",
+        "season": 1,
+        "episode": 1,
+        "released": "2016-07-03T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qrVwPS8psxN4uI7Sg1q0lM25S2L.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:2",
+        "title": "The Bad End Isn't So Bad",
+        "season": 1,
+        "episode": 2,
+        "released": "2016-07-10T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gaXhBbnA1zjXQL0pwKldiN46nn0.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:3",
+        "title": "Let's Go With Brilliant",
+        "season": 1,
+        "episode": 3,
+        "released": "2016-07-17T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1CfeUOcqVEpcTF7gHAtjyuO0VOZ.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:4",
+        "title": "Break Out Star",
+        "season": 1,
+        "episode": 4,
+        "released": "2016-07-24T00:00:00.000Z",
+        "overview": "B-PROJECT is scheduled to perform at the large-scale outdoor music festival \"RAIZIN Festival.\" As the boys enjoy a relaxed mood following the previous day's perfect rehearsal, they're informed the equipment onstage has been rearranged, preventing them from using the stage formation they had planned.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vfjdi9wdQeP0IVTJrjbNhbvRXTQ.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:5",
+        "title": "Back to the Baby",
+        "season": 1,
+        "episode": 5,
+        "released": "2016-08-07T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zcUni0A6I4DEVxHykKv03W4RcuM.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:6",
+        "title": "Six Sense Blade",
+        "season": 1,
+        "episode": 6,
+        "released": "2016-08-14T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yJoUpIZND3aEygBQmUx6VAbmW4r.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:7",
+        "title": "Bullet of the Heart",
+        "season": 1,
+        "episode": 7,
+        "released": "2016-08-21T00:00:00.000Z",
+        "overview": "Kitakado, Masunaga, Aizome, Osari, and Nome head to tourist destination \"Hakozaki\" for an on location shoot as reporters for information variety program \"Brunch Genius\". The five boys split into the ocean team and mountain team to conduct their reports. While working on the ocean team, Aizome notices certain ill feelings between Kitakado and Masunaga.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lCMAGsqmIVpHMmg4UF0ql6i8Qns.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:8",
+        "title": "Bye-Bye Yesterday",
+        "season": 1,
+        "episode": 8,
+        "released": "2016-08-28T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hooXSCBjQVqQluad2RBrx75RFGe.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:9",
+        "title": "Flirtatious Play Boy",
+        "season": 1,
+        "episode": 9,
+        "released": "2016-09-04T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dO5g5wKWGXbhjo0XXfOojJKnWUj.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:10",
+        "title": "Birthday",
+        "season": 1,
+        "episode": 10,
+        "released": "2016-09-11T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wZ8B9gxCV2yLZKAYX22j1yBb22S.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:11",
+        "title": "Beyond You",
+        "season": 1,
+        "episode": 11,
+        "released": "2016-09-18T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wHdwXg2TU8jZDqtnNVq4iRX4Ilf.jpg"
+      },
+      {
+        "id": "tmdb:67628:1:12",
+        "title": "Boys be Ambitious",
+        "season": 1,
+        "episode": 12,
+        "released": "2016-09-25T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dTTEuscEJTFJEmafPiM9R1s4lMA.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:1",
+        "title": "Brand New World",
+        "season": 2,
+        "episode": 1,
+        "released": "2019-01-11T00:00:00.000Z",
+        "overview": "After successfully completing their JAPAN Dome concert, the members of B-Project and Tsubasa keep busy pursuing their various jobs. Daikoku Productions president Daikoku Atsushi asks Tsubasa to bring B-Project to a certain location, and...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9K6w8PatskkglKcmTbsL9mb1N58.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:2",
+        "title": "Die Hard",
+        "season": 2,
+        "episode": 2,
+        "released": "2019-01-18T00:00:00.000Z",
+        "overview": "A joint concert featuring Brave Entertainment units KiLLER KiNG and THRIVE is planned to announce KiLLER KiNG joining B-PROJECT. Everyone is highly motivated, and practice for the concert seems to be progressing smoothly, but..",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pmNppM50rZQuPz3hjf4VDzcWUeV.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:3",
+        "title": "Party Night",
+        "season": 2,
+        "episode": 3,
+        "released": "2019-01-25T00:00:00.000Z",
+        "overview": "With the addition of KiLLER KiNG, B-PROJECT now has 14 members, but all of them are too busy with their respective jobs to meet as a group. The members decide to throw a welcoming party for KiLLER KiNG, but disaster strikes during the party!?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xOeM5jn2fMxpmwCv06l8tRgw6Vw.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:4",
+        "title": "Two Is One",
+        "season": 2,
+        "episode": 4,
+        "released": "2019-02-01T00:00:00.000Z",
+        "overview": "Kitakore are closely covered for the popular TV show \"Fanatical Continent.\" Meanwhile, Kitakado and Korekuni receive individual job offers for a drama and commercial respectively. However, they both struggle to perform jobs rather disconnected from their normal image. Will they be able to finish their jobs and Fanatical Continent coverage without any incident...?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fHQqO1MiJsQ1I7WeHFLX8XjowBX.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:5",
+        "title": "Kick Off",
+        "season": 2,
+        "episode": 5,
+        "released": "2019-02-08T00:00:00.000Z",
+        "overview": "Ashu picks up two tickets to a major artist's concert that Tsubasa happened to drop. Recalling how Tsubasa said those who work hard would be rewarded, Kitakore, THRIVE, and MooNs suddenly begin a battle for a concert date with Tsubasa...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gdDkR9feoZfTXBZjlZmpWHGoUtu.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:6",
+        "title": "Moving On",
+        "season": 2,
+        "episode": 6,
+        "released": "2019-02-15T00:00:00.000Z",
+        "overview": "Sekimura suddenly receives a message from his father that forces him to make a difficult decision. Sekimura agonizes over his choice, but he cannot disobey his father. His decision turns into a major event involving MooNs and B-PROJECT. Will MooNs and B-PROJECT be able to overcome this difficulty?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cIUyDXaOnuIif5cUWnJwKB1GMC5.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:7",
+        "title": "Mirror Complex",
+        "season": 2,
+        "episode": 7,
+        "released": "2019-02-22T00:00:00.000Z",
+        "overview": "Kitakore and MooNs are asked to appear on a music program produced by a TV station in Hokkaido. Due to their work schedules, Kitakado flies with four members of MooNs, while Masunaga and Korekuni fly together. Korekuni uses this opportunity to ask Masunaga how he feels, but...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2HMcWgheuvyhKYUmF4iMHJnWCtJ.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:8",
+        "title": "True Thing",
+        "season": 2,
+        "episode": 8,
+        "released": "2019-03-01T00:00:00.000Z",
+        "overview": "B-Project 2 Episode 8 \"TRUE THING\" Yashamaru suddenly contacts Tsubasa and says some very troubling things, both for herself and B-PROJECT. Tsubasa can't stop thinking about what Yashamaru said about her father and can't concentrate on her work. Tsubasa asks the members of B-PROJECT, who seem to know something, about her father and his relationship with Yashamaru, but...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zaFs3N2MzW993Yp6uthRRBML4lJ.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:9",
+        "title": "Summer Camp",
+        "season": 2,
+        "episode": 9,
+        "released": "2019-03-08T00:00:00.000Z",
+        "overview": "Some members of B-Project find time in their busy schedules to go camping together. They have fun staying at a cottage belonging to Atsushi's acquaintance, visiting a waterfall power spot, and struggling with cooking for themselves. However, the atmosphere turns sullen after a casual remark between the normally close Yuzuki and Haruhi...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uWvtRjOkquQ2ubZKmMxd72A5vUT.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:10",
+        "title": "Brave Action",
+        "season": 2,
+        "episode": 10,
+        "released": "2019-03-14T00:00:00.000Z",
+        "overview": "B-Project is filming for the movie \"KING of CASTE.\" When Fudo learns his stuntman's schedule doesn't mesh with the filming schedule, he asks to do his own dangerous stunts himself. The other members worry for Fudo as he practices his stunts alone. Will they be able to finish filming without any incidents?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6CdeqgZPOfqmobWtbIDZadaGD7J.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:11",
+        "title": "Trap Again",
+        "season": 2,
+        "episode": 11,
+        "released": "2019-03-21T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/itHcIZ6bmL9bZODhX4z73dkdsOW.jpg"
+      },
+      {
+        "id": "tmdb:67628:2:12",
+        "title": "Climax Emotion",
+        "season": 2,
+        "episode": 12,
+        "released": "2019-03-21T00:00:00.000Z",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4lNu1J4gxRp1IhZWm0AAkflHCnc.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:1",
+        "title": "Big Wave",
+        "season": 3,
+        "episode": 1,
+        "released": "2023-10-02T00:00:00.000Z",
+        "overview": "B-PROJECT has truly become the top idol group. Tsubasa, their A&R, has been leading a busy life. At Gandara Music where Tsubasa works various new projects are being promoted under the guidance of a new boss. Then Tsubasa is called in to talk to a superior...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zWbz0Br5yZ8kAovIUFmX9mAZEdA.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:2",
+        "title": "Pose a Problem",
+        "season": 3,
+        "episode": 2,
+        "released": "2023-10-09T00:00:00.000Z",
+        "overview": "Tsubasa has now taken on the role of A&R for both B-PROJECT and Ultraz. The members of B-PROJECT are concerned for her, as her responsibilities start to cause trouble for Tsubasa. Cracks begin to appear between B-PROJECT and Ultraz...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/orF31ImtgWX6n6K9ZA0xoEKohIj.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:3",
+        "title": "Mess Up",
+        "season": 3,
+        "episode": 3,
+        "released": "2023-10-16T00:00:00.000Z",
+        "overview": "Tsubasa decides to mobilize four groups for a new song release. Kitakore expresses a desire to request a song from a musician they admire. However, reaching that individual proves challenging. Despite their efforts, they can't seem to connect with this person, leading to trials and tribulations for both Kitakore and Tsubasa.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hJcNkegLhpPJpELtPvgggm73kD1.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:4",
+        "title": "Oneself",
+        "season": 3,
+        "episode": 4,
+        "released": "2023-10-23T00:00:00.000Z",
+        "overview": "KiLLER KiNG are over the moon when their new song is picket as a movie soundtrack. However, they find themselves caught between the sponsors ideas and their own wishes. Tsubasa and the members of B-Pro keep being thrown back and forth, until suddenly the members realize something.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2dzFrMchDgyTlxjXqIGXSapjyne.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:5",
+        "title": "Chemical Change",
+        "season": 3,
+        "episode": 5,
+        "released": "2023-10-30T00:00:00.000Z",
+        "overview": "THRIVE are getting their new song written by a famous hit-making writer. But the writer has a certain pickiness that lies behind all his hits. Both parties have an uncompromising passion for music, and it leads them in an unexpected direction.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/LnzuajPfsUvY0SV6m5pc0STy0K.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:6",
+        "title": "THE GOAL",
+        "season": 3,
+        "episode": 6,
+        "released": "2023-11-06T00:00:00.000Z",
+        "overview": "MooNs is excited for their new music video shoot. However, with increasing solo activities, it's getting harder to gather all members. Despite their efforts to unite for the shoot, things don’t go as smoothly as expected.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4LaRbdtdJQ9Euag3CnlUFY3QA3h.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:7",
+        "title": "Each Other",
+        "season": 3,
+        "episode": 7,
+        "released": "2023-11-13T00:00:00.000Z",
+        "overview": "Thanks to Tsubasa's efforts, the B-Pro members gradually start to bond with Ultraz. However, a misunderstanding arises, as Ultraz seem to think Tsubasa is favoring B-Pro. Part of this new conflict includes Goushi’s ill feelings towards Ultraz, which puts him in his own dilemma.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jvX0rVwJVHxVQhq4rRakWk0hReY.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:8",
+        "title": "FELLOWSHIP",
+        "season": 3,
+        "episode": 8,
+        "released": "2023-11-20T00:00:00.000Z",
+        "overview": "In the midst of a drama shoot, Momotaro faces a dilemma, torn between his identities as a member of MooNs and as an actor. A turbulent event intensifies his struggle. The members of B-Project reacts to Momotaro’s worries.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ddwSuYYyH5P2E9BthSNw5j0QNhB.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:9",
+        "title": "CONFLICT",
+        "season": 3,
+        "episode": 9,
+        "released": "2023-11-27T00:00:00.000Z",
+        "overview": "The members of B-Pro are tasked with creating the artwork for their jacket designs. Tsubasa juggles their 14 unique ideas, schedules and budgets. The Ultraz utilize their past expertise to craft their own designs, earning high praise within the company. However, this favorable situation isn't destined to last forever.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/42xWg8k4TcfyFHSwHGEEKTR1tIP.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:10",
+        "title": "HARMONIOUSNESS",
+        "season": 3,
+        "episode": 10,
+        "released": "2023-12-04T00:00:00.000Z",
+        "overview": "A hot spring vacation gift for the busy Tsubasa and the members of B-Pro as a rest and relaxation trip. Soaking in the hot springs, engaging in battles, and sometimes even a bit of romance!?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uQOCN9n4RXmigddpvX0yHCtlgIf.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:11",
+        "title": "LACK SOMETHING",
+        "season": 3,
+        "episode": 11,
+        "released": "2023-12-11T00:00:00.000Z",
+        "overview": "After various events, the Ultraz, now members of Gandhara Music, start to show a different expression than before. Their debut song is doing well, and a live performance at a hall is decided!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bWfGGq7NZmEPbu9dtSyzoI7OyL6.jpg"
+      },
+      {
+        "id": "tmdb:67628:3:12",
+        "title": "Love Call",
+        "season": 3,
+        "episode": 12,
+        "released": "2023-12-18T00:00:00.000Z",
+        "overview": "The B-Pro members and the Ultraz are set to participate in the \"Raijin Fest,\" produced by Nishiyama, a representative artist of Japan. The Ultraz, who have grown as artists, are overwhelmed by the unfamiliar tension of their first live performance.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/24CohLEYJHrJ6zK8QJ4mdGVELhV.jpg"
+      },
+      {
+        "id": "tmdb:67628:4:1",
+        "title": "Episode 1",
+        "season": 4,
+        "episode": 1,
+        "released": "2026-07-04T00:00:00.000Z",
+        "overview": "This exorcism is OMFFFFFFFFF!!!! Shizuka is a self-proclaimed ordinary high school girl who \"only\" sees ghosts. Using her unique ability to attract spirits, she works as an assistant to the famous psychic, Kamui. Though Kamui boasts overwhelming spiritual power, his exorcism methods are unprecedented...?! Will Shizuka, tossed about by supernatural disturbances, ever find peace? The curtain rises on \"supreme\" exorcism!! OMFFFFFFFFFG ALMIGHTY!! (Source: OceanVeil)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

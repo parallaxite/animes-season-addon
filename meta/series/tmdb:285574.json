@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "id": "tmdb:285574",
+    "imdb_id": "tt36056731",
+    "type": "series",
+    "name": "I Want to Love You Till Your Dying Day",
+    "poster": "https://image.tmdb.org/t/p/w780/nRGfKMc1nBRDEn5jQMFTcoSnb2l.jpg",
+    "background": "https://image.tmdb.org/t/p/original/ppR5S0tqg53tVFA8Gc8CfkWkQG8.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt36056731/img",
+    "description": "At a secret academy where orphaned girls are raised as weapons, death is routine and grief is forbidden. Sheena, a 14-year-old who questions this brutal life, meets Mimi, a mysterious, blood-soaked girl who refuses to break. In a world built on violence, the two cling to fragile hope and fight to hold on to their humanity.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.2",
+    "cast": [
+      "Rie Takahashi",
+      "Rina Hidaka",
+      "Asami Seto",
+      "Yui Ishikawa",
+      "Yumi Uchiyama",
+      "Ai Kayano"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:285574:1:1",
+        "title": "The Kiss",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-07T00:00:00.000Z",
+        "overview": "Sheena is an orphan who is trained for war, even though she doesn't want to be. And one day, she meets Mimi.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bGm1oYVK1yLp7Qp8lBn2ZhXcNzP.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:2",
+        "title": "It Does Hurt",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-14T00:00:00.000Z",
+        "overview": "Sheena, Mimi, and their classmates get sent into the forest to fight 100 magical enemies in a combat exercise.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/q8q13RnxFH67tNJxcUQIQFJhzhu.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:3",
+        "title": "Friends",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-21T00:00:00.000Z",
+        "overview": "After Sheena realizes she wants to make friends with Mimi, Mimi decides to share an important secret with her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ny8ltLGRKOFdMcNDHMEHfciqBGM.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:4",
+        "title": "Accomplices",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-28T00:00:00.000Z",
+        "overview": "Sheena tries to learn more about Mimi's condition but is confronted by Ms. Fran and sworn to absolute secrecy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/CgcPCeP0iYm7V7eEoFW4tv4FEU.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:5",
+        "title": "Endless Night",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-04T00:00:00.000Z",
+        "overview": "Sheena struggles to understand Mimi's mysterious curse and her seemingly nonchalant attitude toward the war.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iLpCR0wRDEROjPM1v3Zjf5FY3ie.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:6",
+        "title": "Welcome Home",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-11T00:00:00.000Z",
+        "overview": "The war escalates. When Mimi isn't enough, the school makes a drastic decision.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jEDhDg4PJ6W8Z3jlnSaTqEnuAz0.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:7",
+        "title": "Not Afraid Anymore",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-18T00:00:00.000Z",
+        "overview": "Despite struggling somewhat during her combat test against Mimi, Seiran volunteers to go into actual battle.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qjqTlsyFNRI6tOqnBHwvygz91If.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:8",
+        "title": "I'm Back",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-25T00:00:00.000Z",
+        "overview": "Ari struggles to process the material and emotional consequences of Seiran's brief tenure on the battlefield.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uUHEfl2n7z3mkltNRi8iCC8gHBu.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:9",
+        "title": "My Magic",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-01T00:00:00.000Z",
+        "overview": "Sheena visits Ms. Fran for advice on how to use her magical abilities to better help the school and her peers.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kpcziA1v2NlL4yRtp1I5rdm7MTI.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:10",
+        "title": "An Unforgettable Day",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-08T00:00:00.000Z",
+        "overview": "As Sheena keeps working to improve her magic, she and Mimi get acquainted with a somewhat reclusive classmate.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/v4a6nHewsFIjztICU2HptqjBJLk.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:11",
+        "title": "Untarnished",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-15T00:00:00.000Z",
+        "overview": "Mimi keeps getting called to battle, but Sheena is relieved that she keeps coming home practically untouched.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vP3deg3rzKI7Sorf1F07yK5O3nx.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:12",
+        "title": "As I Am",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-22T00:00:00.000Z",
+        "overview": "Sheena and Mimi search for a way to come to an understanding and reaffirm their friendship after an argument.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/szpAzhhax1mwdmG23Xcr6dV0nlx.jpg"
+      },
+      {
+        "id": "tmdb:285574:1:13",
+        "title": "I Miss You",
+        "season": 1,
+        "episode": 13,
+        "released": "2026-09-29T00:00:00.000Z",
+        "overview": "Ari wistfully remembers how life was before and struggles to adjust to the painful loss of her beloved Seiran.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aAOH9Lziz98F0LELCrhZViM7Csl.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

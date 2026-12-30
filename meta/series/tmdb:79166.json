@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "id": "tmdb:79166",
+    "imdb_id": "tt8086718",
+    "type": "series",
+    "name": "Grand Blue Dreaming",
+    "poster": "https://image.tmdb.org/t/p/w780/ii1yrluzWisy1rygSKz8lJkAkil.jpg",
+    "background": "https://image.tmdb.org/t/p/original/gitV0eHjJfuC0aW61QodENeXsWf.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt8086718/img",
+    "description": "A college student joins the local diving club after meeting some rowdy upperclassmen. New adventures in booze and the ocean await.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2018",
+    "imdbRating": "7.8",
+    "cast": [
+      "Yuma Uchida",
+      "Ryohei Kimura",
+      "Chika Anzai",
+      "Kana Asumi",
+      "Toa Yukinari",
+      "Maaya Uchida",
+      "Katsuyuki Konishi",
+      "Hiroki Yasumoto"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:79166:1:1",
+        "title": "Deep Blue",
+        "season": 1,
+        "episode": 1,
+        "released": "2018-07-14T00:00:00.000Z",
+        "overview": "When Iori Kitahara heads off to college, he decides to live at his uncle's dive shop in Izu. Iori is looking forward to experiencing college life, but ends up running into a group of tough guys playing strip rock-paper-scissors. Iori gets dragged into the diving club's crazy shenanigans and ends up spending his first day in college wearing nothing but a pair of underwear.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/81SzeqvZXXQDfHgQ6i0efTz5WAS.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:2",
+        "title": "Underwater",
+        "season": 1,
+        "episode": 2,
+        "released": "2018-07-21T00:00:00.000Z",
+        "overview": "After a cutthroat battle with Kohei Imamura, a handsome otaku from school, Iori ends up joining the Peek-a-Boo diving club. Iori arrives home worn out from the day, but perks up when he hears about a party with a women's college. However, his cousin Nanaka won't allow him to stay out three nights in a row, so Iori tries to show her he's an independent man to get her to let him go.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yrtB0wJtn0QnfrPwAVAweQ0awtY.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:3",
+        "title": "A New World",
+        "season": 1,
+        "episode": 3,
+        "released": "2018-07-28T00:00:00.000Z",
+        "overview": "Iori and Kohei don wetsuits and head to the sea! Although Iori used to be afraid of the water, he starts becoming more interested. But diving equipment is expensive! Tokita and Kotobuki decide to hold a men's beauty pageant for the Izu Spring Festival in May. The guys want to avoid being paraded around on stage, so they try to get Chisa to participate in a women's beauty pageant.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pNNumHnuCMJJYQUevbmJw91RqUM.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:4",
+        "title": "The Male Beauty Pageant",
+        "season": 1,
+        "episode": 4,
+        "released": "2018-08-04T00:00:00.000Z",
+        "overview": "The Izu Spring Festival has begun! The members of Peek-a-Boo run an okonomiyaki stall with Iori, Kohei, Chisa, and Azusa helping out. Iori finds himself in a complicated situation when a misunderstanding with Azusa occurs and a rivalry with the tennis club Tinkerbell begins. When Chisa gets nervous and freezes up during the women's beauty pageant, Iori and Kohei think of a plan to cheer her on.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cy5ROSMuzSLeJwKTGU0IcMSsaPc.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:5",
+        "title": "Too Late",
+        "season": 1,
+        "episode": 5,
+        "released": "2018-08-11T00:00:00.000Z",
+        "overview": "Iori and Kohei attend class in their underwear like normal, but everyone glares at them with a bloodthirsty look in their eyes! It's because they heard that Iori and Chisa are dating! Sensing their lives are in danger, Iori and Kohei offer to setup a mixer. They ask Azusa to introduce her friends, but she brings Aina Yoshiwara, the \"Cakey\" girl from the Izu Spring Festival!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nOofvmLOK8gS3VTG6fZ2Wcz7xIk.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:6",
+        "title": "First Buddy",
+        "season": 1,
+        "episode": 6,
+        "released": "2018-08-18T00:00:00.000Z",
+        "overview": "Inori and Kohei get through their exams by cheating. Meanwhile, PaB throws a welcome party for Aina, their new member. Aina was looking forward to getting a new start to college life, but discovers that no one in the club is normal! Nevertheless, the club members are serious about diving and have the new members learn basic hand signals and dive in pairs. However, Iori gets paired up with Chisa.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Ub6O5cBXvTc7C1UZGZX09UGKQv.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:7",
+        "title": "Doubles",
+        "season": 1,
+        "episode": 7,
+        "released": "2018-08-25T00:00:00.000Z",
+        "overview": "Iori and the others dream about going diving at a beautiful location after seeing an article on Miyakojima in a magazine. However, Tokita and Kotobuki decide the club is going to join a tennis doubles match! They explain that they're joining the match to get everyone to build trust with their diving buddy, but the real reason is to get back at the tennis club and take away their prize money!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/28rRmY0NPjI9qbbo1FDdqIkLwfV.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:8",
+        "title": "Men's Cocktails",
+        "season": 1,
+        "episode": 8,
+        "released": "2018-09-01T00:00:00.000Z",
+        "overview": "The members of the diving team start working part-time jobs to pay for their trip to Okinawa. However, Iori and Kohei end up spending all their earnings on drinking. Meanwhile, Kotobuki is working hard as a bartender, and his boss lets Iori and Kohei try it out too. However, these two idiots don't know how to make cocktails, and end up creating some dangerous new drinks!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7wNezZSOGpaA3NK4zsu8WSl01Zn.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:9",
+        "title": "Truth or Dare",
+        "season": 1,
+        "episode": 9,
+        "released": "2018-09-08T00:00:00.000Z",
+        "overview": "Iori tries to setup another mixer for his friends, and wants to ask Chisa to introduce her friends so they can all play truth or dare. Nanaka and Azusa also get involved, and they all begin a vicious game of attack and defense! However, Iori doesn't have enough money for their trip. Iori and the gang head to a diving shop to buy diving gear, but find out there's still a lot they don't know.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3jgpqlgMoRDh21TUr8o9K25s2pc.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:10",
+        "title": "Arrival in Okinawa",
+        "season": 1,
+        "episode": 10,
+        "released": "2018-09-15T00:00:00.000Z",
+        "overview": "The Peek-a-Boo members arrive in Okinawa! After checking out their gorgeous vacation home, the group decides to head to the beach. In order to make sure the guys don't try to get naked, they decide to go to a popular beach with lots of visitors, where they have some wild fun on a banana boat. However, Iori loses their banana boat contest and ends up having to sleep in Nanaka and Azusa's room!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/43nh3FpggkCBgCdXl9B2rAn2rch.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:11",
+        "title": "You Have the Wrong Idea",
+        "season": 1,
+        "episode": 11,
+        "released": "2018-09-22T00:00:00.000Z",
+        "overview": "\"You might be the only one who can't pass the license test,\" Nanaka says to Iori, pointing out what he's bad at. To avoid being made fun of by Kohei and Nanaka, he practices secretly. Yet, while practice, all he thinks of is how to poison them at dinner. He avoids being pairs with Kohei and Aina and gets Chisa to promise to help him with practice. But, these interactions cause misunderstandings...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ks5HyVUeWDcNtx9HnQkW4zbSQIB.jpg"
+      },
+      {
+        "id": "tmdb:79166:1:12",
+        "title": "Otori",
+        "season": 1,
+        "episode": 12,
+        "released": "2018-09-29T00:00:00.000Z",
+        "overview": "For the last half of their trip, the Peek-A-Boo members arrive in Miyakojima. Everyone goes for a serious dive into the majestic sea with the exception of Iori, who couldn't obtain his license. Everything is magical with the stunning coral reef, colorful fishes and sea turtles, until the members engage in PaB-style Otori (a drinking custom of Miyakojima), which turns things into a living hell...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c4atc5ffDNCZzyas2vYe3d54KQm.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:1",
+        "title": "Sister",
+        "season": 2,
+        "episode": 1,
+        "released": "2025-07-08T00:00:00.000Z",
+        "overview": "Iori receives a letter from his little sister back home. Note: This is still a diving anime.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1RdR5KOTpeFWdfFc3tpgeviu4zM.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:2",
+        "title": "Brother",
+        "season": 2,
+        "episode": 2,
+        "released": "2025-07-15T00:00:00.000Z",
+        "overview": "Shiori's here and on a mission! How will Iori handle this situation?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3adfScAR3nRgz3sHwaorVtPlLlW.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:3",
+        "title": "Association",
+        "season": 2,
+        "episode": 3,
+        "released": "2025-07-22T00:00:00.000Z",
+        "overview": "Aina is out of control! But why?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uHAMOpVoZRBR4KPZtNfZ3gq7QKG.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:4",
+        "title": "Ticket Scramble",
+        "season": 2,
+        "episode": 4,
+        "released": "2025-07-29T00:00:00.000Z",
+        "overview": "Aina has a spare ticket for the Oumi Women's University Festival, and it causes all sorts of chaos.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h9ho3GYhxLLzjMYi1hjKhxeUaEH.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:5",
+        "title": "First Time at a Women's University",
+        "season": 2,
+        "episode": 5,
+        "released": "2025-08-05T00:00:00.000Z",
+        "overview": "Iori and Kohei attend the All-Girls College Festiva, but the girls ask them to help out at the cafe.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jw3OPKcPRuU4Q24F21wH8nXmrwX.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:6",
+        "title": "Back to the All-Girls College",
+        "season": 2,
+        "episode": 6,
+        "released": "2025-08-12T00:00:00.000Z",
+        "overview": "After being expelled from college, the boys devise various plans to get back into it.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/weLgBXq1a6tniDkvGAq6mwaK2Au.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:7",
+        "title": "The Charpy Impact Test",
+        "season": 2,
+        "episode": 7,
+        "released": "2025-08-19T00:00:00.000Z",
+        "overview": "Iori and his class need to cooperate and do a very dangerous experiment together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tLBWBvaZp705CqkLKOaM5u5mydL.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:8",
+        "title": "Coworkers",
+        "season": 2,
+        "episode": 8,
+        "released": "2025-08-26T00:00:00.000Z",
+        "overview": "Iori runs into a familiar face at his new part-time job, and this is going to complicate matters!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2u8rrshyNrHFh9Dadh49DUMBpmu.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:9",
+        "title": "Are You In Love?",
+        "season": 2,
+        "episode": 9,
+        "released": "2025-09-02T00:00:00.000Z",
+        "overview": "All sorts of misunderstandings ensue as attraction comes into the equation.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nObOhpbT4U45sg8zxC085bqlMcZ.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:10",
+        "title": "Movie Date",
+        "season": 2,
+        "episode": 10,
+        "released": "2025-09-09T00:00:00.000Z",
+        "overview": "Iori is asked out on a movie date, and he hears some news that complicates things.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oLoEqe2HOP3nb4ZZ5G25hHLG9w1.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:11",
+        "title": "Let's Go to an Uninhabited Island!",
+        "season": 2,
+        "episode": 11,
+        "released": "2025-09-16T00:00:00.000Z",
+        "overview": "The gang heads out to a camping site on an uninhabited island, only to run into some unexpected faces.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uMfj0rEIFJ173G2hDGNI4s107Nl.jpg"
+      },
+      {
+        "id": "tmdb:79166:2:12",
+        "title": "Now We're Even",
+        "season": 2,
+        "episode": 12,
+        "released": "2025-09-23T00:00:00.000Z",
+        "overview": "Iori learns that a lot will soon change for the club.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Rau4zjq8FomhIVLpSff2fSm6Nn.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:1",
+        "title": "Unfinished Business",
+        "season": 3,
+        "episode": 1,
+        "released": "2026-07-07T00:00:00.000Z",
+        "overview": "Summer is coming to an end, and the older kids at the club want to do the things they still have left to do.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gvv6xQ7yZUwwuJfePDNKAG8ORhb.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:2",
+        "title": "Homecoming",
+        "season": 3,
+        "episode": 2,
+        "released": "2026-07-14T00:00:00.000Z",
+        "overview": "Iori and the gang head to his family home to grab his passport for the upcoming trip.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gA14c0SGmpPx8covIQAeNsgULal.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:3",
+        "title": "Saving Private Passport",
+        "season": 3,
+        "episode": 3,
+        "released": "2026-07-21T00:00:00.000Z",
+        "overview": "Iori must navigate Shiori, the tourists, and the stalker on the loose to get his hands on his passport.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rVTpUqFxJYBRfSgzM8M5WVVRO7Y.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:4",
+        "title": "The Oceans of Palau",
+        "season": 3,
+        "episode": 4,
+        "released": "2026-07-28T00:00:00.000Z",
+        "overview": "The group eagerly arrives in Palau, where someone they know well is waiting for them.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6STt4f7pCSMSiUPndBjPQowxiD9.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:5",
+        "title": "TV Special",
+        "season": 3,
+        "episode": 5,
+        "released": "2026-08-04T00:00:00.000Z",
+        "overview": "A TV crew has arrived to film a special at Dolphin, and the gang gets roped into it!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x79wNGc845v7aNqsDTKoHoAk4vM.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:6",
+        "title": "Assist",
+        "season": 3,
+        "episode": 6,
+        "released": "2026-08-11T00:00:00.000Z",
+        "overview": "Kohei has figured out that Aina is into Iori and decides to help her in a way only he can.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oxd8NMs67eRxABMcPbamYQDMXd0.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:7",
+        "title": "Mother",
+        "season": 3,
+        "episode": 7,
+        "released": "2026-08-18T00:00:00.000Z",
+        "overview": "Tensions between Chisa and her mom come to a head as they clash over her life goals.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gDTDzXVsPJldeSZMcgXgyKeVTnm.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:8",
+        "title": "Mixer, Round 2",
+        "season": 3,
+        "episode": 8,
+        "released": "2026-08-25T00:00:00.000Z",
+        "overview": "Back home, Iori gets caught up in the scumbros' shenanigans again, and ends up having to set up a mixer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dpa9v6fmfiHuowESmWdJqrz8zUa.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:9",
+        "title": "Ordeals",
+        "season": 3,
+        "episode": 9,
+        "released": "2026-09-01T00:00:00.000Z",
+        "overview": "The boys have run into several issues over the summer, and they need the collective think tank to resolve them!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6avl59XLHmRZ4DT9KHrZBRs7sRc.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:10",
+        "title": "Lottery",
+        "season": 3,
+        "episode": 10,
+        "released": "2026-09-08T00:00:00.000Z",
+        "overview": "Iori has a craving for his favorite food, and he also receives a lottery ticket.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9NS0k3UEQzOvzW79gJFLNVMtwMo.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:11",
+        "title": "Back in Okinawa (A-Side)",
+        "season": 3,
+        "episode": 11,
+        "released": "2026-09-15T00:00:00.000Z",
+        "overview": "Aina wants to stop Iori and Chisa from going on a trip, and enlists Kohei's help. Will she be successful?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yD4igp40qvKIr1ia8T6UiRLoO0L.jpg"
+      },
+      {
+        "id": "tmdb:79166:3:12",
+        "title": "Back in Okinawa (B-Side)",
+        "season": 3,
+        "episode": 12,
+        "released": "2026-09-22T00:00:00.000Z",
+        "overview": "While Iori and Chisa enjoyed their first day in Okinawa, there was chaos unfolding behind the scenes!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/f52N872f1o7dInRmaWiJOOEEe8r.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

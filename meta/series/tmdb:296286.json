@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "id": "tmdb:296286",
+    "imdb_id": "tt37614297",
+    "type": "series",
+    "name": "Smoking Behind the Supermarket with You",
+    "poster": "https://image.tmdb.org/t/p/w780/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+    "background": "https://image.tmdb.org/t/p/original/gkmE41A5ev5M299hLgX3JrWAM16.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt37614297/img",
+    "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.4",
+    "cast": [
+      "Takuya Sato",
+      "Seena Hoshiki",
+      "Toa Yukinari",
+      "Megumi Toyoguchi",
+      "Rikuya Yasuda",
+      "Yoko Hikasa",
+      "Shinya Takahashi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:296286:1:1",
+        "title": "Smoking Behind the Supermarket with You",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-09T00:00:00.000Z",
+        "overview": "Sasaki has a cigarette and nowhere to smoke it—until a pierced stranger calls out to him in the night.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hHRNLjIHloVdPWoZZlaVClMFXF.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:2",
+        "title": "Cheering Up Behind the Supermarket with You",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-16T00:00:00.000Z",
+        "overview": "Between cigarettes, Tayama and Sasaki share the problems they've had at work.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xhY1NW2WkkUhGcIW8HQUyHZK8WK.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:3",
+        "title": "Smoking Behind the Supermarket with You and More",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-23T00:00:00.000Z",
+        "overview": "Between cigarettes, Tayama gives Sasaki a gift, and Sasaki decides to return the favor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n2TU3XiAIFt9RpuUfM92LhwMcM1.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:4",
+        "title": "Learning Behind the Supermarket with You",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-30T00:00:00.000Z",
+        "overview": "Between cigarettes, Sasaki learns to use a smartphone and gets to know Tayama better.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pYiCcfKOXdMJSWil37uwiFVFqiN.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:5",
+        "title": "Hanging Behind the Supermarket with You",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-06T00:00:00.000Z",
+        "overview": "Poor Sasaki endures 15 grueling days at work and barely gets to see Tayama.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kaV4j0B2UJAEQ0ZRwcmBVykAyi7.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:6",
+        "title": "Lingering Scent Behind the Supermarket with You",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-13T00:00:00.000Z",
+        "overview": "Between cigarette and cigarette, Sasaki has a health check and is concerned about the results.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzOy0vgtBsaFfitSkscO8E74RLH.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:7",
+        "title": "The End of Summer Behind the Supermarket with You",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-20T00:00:00.000Z",
+        "overview": "Gotou tells Yamada to take an exam as summer bows out along with its associated shenanigans.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qyUoITFGvIoGS01La2AULeJsuwE.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:8",
+        "title": "Searching Behind the Supermarket with You",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-27T00:00:00.000Z",
+        "overview": "Tayama has lost something dear to her, and it has to be found in secret!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7CvmZqDYsoDXA6A5dEc8Gi1JOsI.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:9",
+        "title": "Asking Behind the Supermarket Alone",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-03T00:00:00.000Z",
+        "overview": "The supermarket employees discover a whole new fact about Sasaki. How will Tayama take it?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2cGgsenL85lEs4QDOo7VlRYHK9k.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:10",
+        "title": "Shining Behind the Supermarket with You",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-10T00:00:00.000Z",
+        "overview": "As Christmas rolls around, Sasaki runs into an unfamiliar face in the smoking area.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xwCikPeKzYc4CwNPVT7rdHHebCl.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:11",
+        "title": "Hello from Behind the Supermarket",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-17T00:00:00.000Z",
+        "overview": "Gotou wants an end-of-year favor from Sasaki, and it involves a phone.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jzpJ517PeoTBGBT94Y7FkYXYOGf.jpg"
+      },
+      {
+        "id": "tmdb:296286:1:12",
+        "title": "Keeping It Going Behind the Supermarket with You",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-24T00:00:00.000Z",
+        "overview": "Sasaki receives a message from an old acquaintance, one he isn't ready for.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/45eV0UoKoGucWHfTPtGBGxy4trg.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

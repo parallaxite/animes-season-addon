@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "id": "tmdb:339929",
+    "imdb_id": "tt50018454",
+    "type": "series",
+    "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "poster": "https://image.tmdb.org/t/p/w780/kUQc2NvtcetjuYZAOMo15oTRsIg.jpg",
+    "background": "https://image.tmdb.org/t/p/original/eKqEzEvO4dRHyUfU4tm8kpv8UUb.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt50018454/img",
+    "description": "One year after forming, MyGO!!!!! has just finished their summer live. Days spent with bandmates they can be honest with have gradually become their new normal. With a year and a half left until graduation, the time has come to think about their futures. The five must now face the future not only for the band, but also what lies ahead for each of them. Meanwhile, Ave Mujica has left its agency to go independent. The band has lost all its backing, but even so, the five set out in search of a stage for their next masquerade. The stories of the two bands begin to unfold.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Hina Youmiya",
+      "Rin Tateishi",
+      "Hina Aoki",
+      "Mika Kohinata",
+      "Coco Hayashi",
+      "Rico Sasaki",
+      "Yuzuki Watase",
+      "Mei Okada"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:339929:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-08T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

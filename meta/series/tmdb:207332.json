@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "id": "tmdb:207332",
+    "imdb_id": "tt17069148",
+    "type": "series",
+    "name": "SAKAMOTO DAYS",
+    "poster": "https://image.tmdb.org/t/p/w780/wRpCqsJFyKNuh5FMegNPrhzp2NF.jpg",
+    "background": "https://image.tmdb.org/t/p/original/blSthAPRbEOJBowdxppeQqNPRh9.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt17069148/img",
+    "description": "Once the greatest hitman of all, Taro Sakamoto retired in the name of love. But when his past catches up, he must fight to protect his beloved family.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2025",
+    "imdbRating": "8.0",
+    "cast": [
+      "Tomokazu Sugita"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:207332:1:1",
+        "title": "The Legendary Hit Man",
+        "season": 1,
+        "episode": 1,
+        "released": "2025-01-11T00:00:00.000Z",
+        "overview": "Sakamoto enjoys a quiet life in retirement with his family. But one day, an old colleague demands he return to the assassin world — or face consequences.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8mzJg0n2ZggznEnTbA6KfjHETMI.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:2",
+        "title": "Vs. Son Hee and Bacho",
+        "season": 1,
+        "episode": 2,
+        "released": "2025-01-18T00:00:00.000Z",
+        "overview": "While out on an errand, Sakamoto and Shin encounter Lu Shaotang, the daughter of a mafia boss, who's on the run and targeted by twin assassins.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oEE5uaOpal0SleMPXy8mRxyusgw.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:3",
+        "title": "Welcome to Sugar Park",
+        "season": 1,
+        "episode": 3,
+        "released": "2025-01-25T00:00:00.000Z",
+        "overview": "After learning of the huge bounty on Sakamoto's head, the crew tries to enjoy a family outing at the amusement park while fending off assassins.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6vtclWDIoHLhrIfZgsygyEPn0rp.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:4",
+        "title": "Hard-Boiled",
+        "season": 1,
+        "episode": 4,
+        "released": "2025-02-01T00:00:00.000Z",
+        "overview": "With the poison-wielding hitman taken out, the Sakamotos head to their next attraction, where they're ambushed by Dondenkai Ltd's ultimate assassin duo.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sDnzwn4t5VCZvvAlc4W9hFjkM3G.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:5",
+        "title": "Source of Strength",
+        "season": 1,
+        "episode": 5,
+        "released": "2025-02-08T00:00:00.000Z",
+        "overview": "Sakamoto goes all out in a fierce one-on-one duel with Boiled. Meanwhile, ORDER members are tasked with handling a serial case targeting assassins.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ypdUkTA1ENSbdjwfUTCthl9qq5H.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:6",
+        "title": "Heisuke Mashimo",
+        "season": 1,
+        "episode": 6,
+        "released": "2025-02-15T00:00:00.000Z",
+        "overview": "Hoping to win the million-yen prize, Team Sakamoto enters the shopping district's survival tournament and teams up with a completely clueless sniper.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b8qiOlRAN8cGHICFwvy7mWcJrrM.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:7",
+        "title": "Jurassic Bastard",
+        "season": 1,
+        "episode": 7,
+        "released": "2025-02-22T00:00:00.000Z",
+        "overview": "While manning the store alone, Lu gets kidnapped by a mysterious group. Sakamoto and Shin pursue her but are halted by an invisible assassin.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/28ZAdnkljRiN9qq4ILDKKj3dLKF.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:8",
+        "title": "Sakamoto's vs. the Lab",
+        "season": 1,
+        "episode": 8,
+        "released": "2025-03-01T00:00:00.000Z",
+        "overview": "To rescue Lu, Sakamoto and Shin infiltrate a top-secret lab seized by assassins. Meanwhile, in the prison cell, Lu meets someone from Shin's childhood.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sbK6J9MVN7KCDqTd1xTEcqNNWjy.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:9",
+        "title": "All Aboard",
+        "season": 1,
+        "episode": 9,
+        "released": "2025-03-08T00:00:00.000Z",
+        "overview": "In the depths of the Lab, Shin and Heisuke join forces to take down the invisible assailant, while Sakamoto engages in an intense battle against Kashima.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i4okwYuooDi85mwTtuj6Kne29Se.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:10",
+        "title": "Bathhouse Roughhouse",
+        "season": 1,
+        "episode": 10,
+        "released": "2025-03-15T00:00:00.000Z",
+        "overview": "Exhausted from their battle, the crew heads to a local bathhouse but finds it too dangerous to relax. Later, a mysterious man arrives in search of Lu.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7mkGjdPmcnoZyjvhzBTFQ1QmQb6.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:11",
+        "title": "Casino Battle",
+        "season": 1,
+        "episode": 11,
+        "released": "2025-03-22T00:00:00.000Z",
+        "overview": "The crew faces Wutang in a high-stakes casino showdown to learn who issued Sakamoto's bounty. Meanwhile, X sends a group of vicious assassins their way",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iAHih3zBgtj8GVc272L0VrhBB87.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:12",
+        "title": "Overload",
+        "season": 1,
+        "episode": 12,
+        "released": "2025-07-14T00:00:00.000Z",
+        "overview": "As Sakamoto gathers intel on the assassins targeting him, ORDER begins hunting the death row inmates. Later, Shin and Lu face a deadly assault.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zA7rphvcT49yzDWCbY9YMZUA3Vc.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:13",
+        "title": "Just Desserts",
+        "season": 1,
+        "episode": 13,
+        "released": "2025-07-21T00:00:00.000Z",
+        "overview": "Saw's attacks push Shin and Lu to awaken new abilities, turning the tables on the deadly killer. Meanwhile, Dump ambushes Osaragi at a temple.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/IxWMRhFC34HSzIizBDdVgPuolp.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:14",
+        "title": "Strong Assault",
+        "season": 1,
+        "episode": 14,
+        "released": "2025-07-28T00:00:00.000Z",
+        "overview": "The battles rage on even as the crew gets treated by Granny Miya! Minimalist threatens Aoi at the store while Heisuke clashes with Apart at Tokyo Tower.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8s7ApdfQo1C2qVr0jdiiTeOCvy6.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:15",
+        "title": "Round and Round the Tower",
+        "season": 1,
+        "episode": 15,
+        "released": "2025-08-04T00:00:00.000Z",
+        "overview": "Despite his inability to lose weight, Sakamoto faces off against Apart in a fierce showdown. Later, X reveals his dangerous plans for the assassin world.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iEwdaWGuH6qxQXv0Cvk7ht9S23v.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:16",
+        "title": "Slice Slice Dance",
+        "season": 1,
+        "episode": 16,
+        "released": "2025-08-11T00:00:00.000Z",
+        "overview": "While X and Gaku invade the JAA, a lone ORDER assassin stands in their way. Amid the chaos, Sakamoto discovers the shocking truth about X's identity.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3oImXPZqOsT7fEeB1oqi07l7tMv.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:17",
+        "title": "Have a nice fight",
+        "season": 1,
+        "episode": 17,
+        "released": "2025-08-18T00:00:00.000Z",
+        "overview": "Sakamoto decides to infiltrate his alma mater to get more intel on X. But first, he must conquer the sky-high requirements of the JCC entrance exam.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uL3rICqsyySjvxeYH9gKIVKOMfW.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:18",
+        "title": "Kanaguri",
+        "season": 1,
+        "episode": 18,
+        "released": "2025-08-25T00:00:00.000Z",
+        "overview": "It's every assassin for themselves as the exam takes to the skies. While Sakamoto impresses fellow candidate Akira, Shin takes on the germaphobe Mafuyu.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2FWVrjCWw05ARJ0jOTI6q3fa5aO.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:19",
+        "title": "Exam, Stage Three",
+        "season": 1,
+        "episode": 19,
+        "released": "2025-09-01T00:00:00.000Z",
+        "overview": "Stage Three of the JCC exams begins as a trio of special applicants joins the fray. Toramaru, a devoted Sakamoto fan, immediately clashes with Shin.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wcBx4ns1zKjdJ96pQwOb3ZYuQcG.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:20",
+        "title": "Mutual Fans",
+        "season": 1,
+        "episode": 20,
+        "released": "2025-09-08T00:00:00.000Z",
+        "overview": "Sakamoto discovers Akira's ties to an old friend. While Shin and Toramaru vie over their favorite assassin, X's secret plans throw the exam into chaos.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ndq3iVT4TviHC5JJx8Om2YnfHk2.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:21",
+        "title": "Hard Mode",
+        "season": 1,
+        "episode": 21,
+        "released": "2025-09-15T00:00:00.000Z",
+        "overview": "Shin teams up with Mafuyu, Toramaru and Kaji to take down a berserk Shinaya. Can these ragtag new allies work together to defeat their rampaging foe?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b1wz8H6pe3j6CtjZd1FfAjpIfoS.jpg"
+      },
+      {
+        "id": "tmdb:207332:1:22",
+        "title": "Each One's Mission",
+        "season": 1,
+        "episode": 22,
+        "released": "2025-09-22T00:00:00.000Z",
+        "overview": "With the entrance exam behind them, Sakamoto and Shin can now continue with their original objective: infiltrating the JCC and obtaining clues on X!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kLRwFpEIAsv4N3xyKuvspq45vrw.jpg"
+      },
+      {
+        "id": "tmdb:207332:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-01-18T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

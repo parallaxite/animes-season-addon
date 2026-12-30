@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "id": "tmdb:83097",
+    "imdb_id": "tt8788458",
+    "type": "series",
+    "name": "The Promised Neverland",
+    "poster": "https://image.tmdb.org/t/p/w780/oBgRCpAbtMpk1v8wfdsIph7lPQE.jpg",
+    "background": "https://image.tmdb.org/t/p/original/u7Q2C10SQlhPoKm7ersFL5f991q.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt8788458/img",
+    "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Mystery",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2019",
+    "imdbRating": "8.2",
+    "cast": [
+      "Sumire Morohoshi",
+      "Mariya Ise",
+      "Shinei Ueki",
+      "Erisa Kuon",
+      "Lynn",
+      "Shizuka Ishigami",
+      "Ai Kayano",
+      "Mari Hino"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:83097:1:1",
+        "title": "121045",
+        "season": 1,
+        "episode": 1,
+        "released": "2019-01-11T00:00:00.000Z",
+        "overview": "Emma, Norman, Ray and the other orphans at Grace Field House live peaceful and happy lives. When one of the orphans is adopted and forgets her favorite toy, Emma and Norman attempt to return it to her only to discover a horrifying truth.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b9hFk5kwRcFUorxLQsOHasJnbDH.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:2",
+        "title": "131045",
+        "season": 1,
+        "episode": 2,
+        "released": "2019-01-18T00:00:00.000Z",
+        "overview": "Emma and Norman begin making plans to escape the House. As they plan, they become suspicious of Isabella’s behavior and actions.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cVeIDKiNK7tiA89bgncejGYadIQ.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:3",
+        "title": "181045",
+        "season": 1,
+        "episode": 3,
+        "released": "2019-01-25T00:00:00.000Z",
+        "overview": "Krone arrives at the House to assist Isabella with watching the children. Krone, however, develops her own agenda. Later, Emma, Norman, and Ray begin to \"train\" the other children to prepare them for escaping the House.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k6W7BWxJbLtyWQP1diw6ebsUMXb.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:4",
+        "title": "291045",
+        "season": 1,
+        "episode": 4,
+        "released": "2019-02-01T00:00:00.000Z",
+        "overview": "Emma, Norman and Ray suspect that there’s a traitor among the kids providing information to Isabella. They decide they want to tell Don and Gilda the secret of the House, while suspecting that one of them could possibly be the traitor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sXTlWU39fwwPtjDVkeEgOvwPPJr.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:5",
+        "title": "301045",
+        "season": 1,
+        "episode": 5,
+        "released": "2019-02-08T00:00:00.000Z",
+        "overview": "Norman discovers Ray is the traitor and Isabella’s informant and confronts him about where his loyalties lie.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pb7zNRCpFQTNzFzepNZMxEwADGY.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:6",
+        "title": "311045",
+        "season": 1,
+        "episode": 6,
+        "released": "2019-02-15T00:00:00.000Z",
+        "overview": "As preparations for escaping the House continue, Emma shares a discovery with Norman and Ray. Meanwhile, Don and Gilda search through Isabella’s secret room.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3lzEjmENt9hCe1NWaD4khYEWQya.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:7",
+        "title": "011145",
+        "season": 1,
+        "episode": 7,
+        "released": "2019-02-22T00:00:00.000Z",
+        "overview": "Krone discovers which children are aware of the House’s secret. But rather than alert Isabella, Krone proposes an alliance with Norman, Emma and the others to help meet each other’s goals.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gdwqBoAqFShX9jEjwEd8hWFv8tK.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:8",
+        "title": "021145",
+        "season": 1,
+        "episode": 8,
+        "released": "2019-03-01T00:00:00.000Z",
+        "overview": "Krone receives a letter from the Grace Field headquarters and departs from the House. Later on, Emma and Norman go to inspect the wall surrounding the House while Ray attempts to distract Isabella.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ysAWOymDT31IFcrTD7piz7NvUmt.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:9",
+        "title": "031145",
+        "season": 1,
+        "episode": 9,
+        "released": "2019-03-08T00:00:00.000Z",
+        "overview": "As Emma steps down from moving the escape plan forward, a new shipment date is announced earlier than expected, and someone will get shipped before Ray.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9VXNHpVbloo4Ev3Ywd0KJ5E0AT9.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:10",
+        "title": "130146",
+        "season": 1,
+        "episode": 10,
+        "released": "2019-03-15T00:00:00.000Z",
+        "overview": "Emma loses yet another ally and friend, and in the brink of despair, Mom pays her a visit in the infirmary.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yWGHSPFDafYZnpdQaDlWp0nO4AJ.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:11",
+        "title": "140146",
+        "season": 1,
+        "episode": 11,
+        "released": "2019-03-22T00:00:00.000Z",
+        "overview": "Ray and Emma haven’t spoken to each other for nearly two months. With Ray’s shipment approaching, have they really given up? In the midst of despair, Emma finds Ray in the library.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lGv3RaYQoIyjTj9T1QSv2d2lHto.jpg"
+      },
+      {
+        "id": "tmdb:83097:1:12",
+        "title": "150146",
+        "season": 1,
+        "episode": 12,
+        "released": "2019-03-29T00:00:00.000Z",
+        "overview": "As Emma and Norman continue to surprise Ray, the fated night finally arrives. As Phil holds on to Mom, what will he say?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pnEVTPIbPotvzQoRnREmdRP77bu.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2021-01-08T00:00:00.000Z",
+        "overview": "Emma and the children have finally escaped the House and now head to the place indicated on the pen Norman gave them. But on their way, a large, wild demon attacks the group…",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1QF9bF7R8KXModXDa1zZOvm5bt3.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:2",
+        "title": "Episode 2",
+        "season": 2,
+        "episode": 2,
+        "released": "2021-01-15T00:00:00.000Z",
+        "overview": "The children’s saviors turn out to be demons named Mujika and Sonju. The pair claims that their religion forbids them from eating humans. Emma and Ray visit Sonju while the others are sleeping in order to find out what happened to humans thirty years ago.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4zqSlw8mdIjsibMYpNHnvV4Hysi.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:3",
+        "title": "Episode 3",
+        "season": 2,
+        "episode": 3,
+        "released": "2021-01-22T00:00:00.000Z",
+        "overview": "Emma and the group learn the necessary skills to survive in this world from Mujika and Sonju. Back on their own, the children traverse a wasteland in search of a place called “B06-32.”",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1EgiONNX9CgO6i4DjyeVBvsvT9v.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:4",
+        "title": "Episode 4",
+        "season": 2,
+        "episode": 4,
+        "released": "2021-01-29T00:00:00.000Z",
+        "overview": "Without warning, the shelter’s phone begins to ring, echoing through the halls. Emma hesitantly answers and finds that it is William Minerva. Meanwhile, in an underground room at the farm headquarters, a deal is made…",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uJGPqoNJjSn4zBeaMoLcOpiVe5P.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:5",
+        "title": "Episode 5",
+        "season": 2,
+        "episode": 5,
+        "released": "2021-02-05T00:00:00.000Z",
+        "overview": "Emma and the other escapees manage to survive the attack on the shelter. Now they have settled in an abandoned temple a short ways from a demon town. Unlike the shelter and Grace Field House, here there is a limited supply of food, and they are barely surviving.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4wkH3s9d7YFvnjvQ24rS1pj4oUk.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:6",
+        "title": "Episode 6",
+        "season": 2,
+        "episode": 6,
+        "released": "2021-02-19T00:00:00.000Z",
+        "overview": "Norman, thought to have been shipped, stands before Emma and Ray. It is a reunion they never dreamed of, and they embrace tearfully. Norman reveals his plan to create the future Emma wants, where the children can live happily.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8G5sLhWRKdJweuMw3RRFZOoDQCR.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:7",
+        "title": "Episode 7",
+        "season": 2,
+        "episode": 7,
+        "released": "2021-02-26T00:00:00.000Z",
+        "overview": "Though Emma pleads with him, explaining she has no wish to eradicate the demons, Norman is set in his decision and deaf to her arguments. To resolve their dispute, Emma proposes a deal.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lbVYNXOtQSVU69ee7qbHWJ1f7b8.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:8",
+        "title": "Episode 8",
+        "season": 2,
+        "episode": 8,
+        "released": "2021-03-05T00:00:00.000Z",
+        "overview": "Norman, seized by a terrible fit of coughing, spits up blood. He lied about not being experimented on when he was at Lambda. With the little time he has left, Norman manages to reunite with Emma and hopes to create a world where she and the children can live in peace.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oHQXhKsZMF7uDINKFHdn53ToJv0.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:9",
+        "title": "Episode 9",
+        "season": 2,
+        "episode": 9,
+        "released": "2021-03-12T00:00:00.000Z",
+        "overview": "Norman has begun executing his plan without waiting for Emma. When Emma, Ray, and Sonju appear, Norman is hesitating to kill Vylk and his grandchild, but he tells them that they are too late and that the plan is already in motion.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ioS69mPEc82CUYf18u7QeK3yKvK.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:10",
+        "title": "Episode 10",
+        "season": 2,
+        "episode": 10,
+        "released": "2021-03-19T00:00:00.000Z",
+        "overview": "Vincent reveals his plan to enter the farm. After hearing this plan, Peter reconfigures the security on the farm to prepare for the intruders. Meanwhile, the shipment of children from the house has been set in motion, and Phil has already arrived at the gate.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s82QHNisDezwYRQf0ntdPMuaXLx.jpg"
+      },
+      {
+        "id": "tmdb:83097:2:11",
+        "title": "Episode 11",
+        "season": 2,
+        "episode": 11,
+        "released": "2021-03-26T00:00:00.000Z",
+        "overview": "As Emma extends her hand to Peter and says, \"Let's be free,\" he shows a calm expression, but realizes his true fate. The children finally arrive at the gate leading to the human world, where they hope to pass through.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8rdXFN6r5CF7da4kjdkihFihsQn.jpg"
+      },
+      {
+        "id": "tmdb:83097:3:1",
+        "title": "Episode 1",
+        "season": 3,
+        "episode": 1,
+        "released": "2026-07-02T00:00:00.000Z",
+        "overview": "After venturing into a restricted, treacherous mountain forest, siblings Hinata and Kaoru meet a terrifying serpent god and become besties! Despite her initially scary appearance, the self-named “god of misfortune” is awkward, lonely, and surprisingly easy to talk to. This is the tale of an unexpected friendship, and the many comedic, heartfelt adventures that ensue. (Source: Crunchyroll)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

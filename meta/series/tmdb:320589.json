@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "id": "tmdb:320589",
+    "imdb_id": "tt48280888",
+    "type": "series",
+    "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+    "poster": "https://image.tmdb.org/t/p/w780/sbPTByejcC8l8fkuNZyBU7eD9FA.jpg",
+    "background": "https://image.tmdb.org/t/p/original/gDTft5huNiH9B12iuZMhlRp03xZ.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48280888/img",
+    "description": "After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke's daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered!",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [],
+    "videos": [
+      {
+        "id": "tmdb:320589:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-04T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

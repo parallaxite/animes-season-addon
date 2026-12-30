@@ -1,0 +1,500 @@
+{
+  "meta": {
+    "id": "tmdb:205050",
+    "imdb_id": "tt28776190",
+    "type": "series",
+    "name": "Shangri-La Frontier",
+    "poster": "https://image.tmdb.org/t/p/w780/aCGdpgNkgz66R1winFkTFsMAhlC.jpg",
+    "background": "https://image.tmdb.org/t/p/original/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt28776190/img",
+    "description": "Rakuro Hizutome only cares about one thing: beating crappy VR games. He devotes his entire life to these buggy games and could clear them all in his sleep. One day, he decides to challenge himself and play a popular god-tier game called Shangri-La Frontier. But he quickly learns just how difficult it is. Will his expert skills be enough to uncover its hidden secrets?",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Comedy",
+      "Animation"
+    ],
+    "releaseInfo": "2023",
+    "cast": [
+      "Yuma Uchida",
+      "Azumi Waki",
+      "Yoko Hikasa",
+      "Makoto Koichi",
+      "Rina Hidaka",
+      "Akio Otsuka",
+      "Seiichiro Yamashita",
+      "Yumiri Hanamori"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:205050:1:1",
+        "title": "What Do You Play Games For?",
+        "season": 1,
+        "episode": 1,
+        "released": "2023-10-01T00:00:00.000Z",
+        "overview": "What makes you game? For every 100 amazing games, there are a thousand that are not good. This is the story of Rakuro Hizutome, a man who loves, and is loved by, crappy video games, and his journey in the world of Shangri-La Frontier, one of the greatest video games of all time. The ultimate \"Game x Fantasy\" story, about a \"crappy game hunter\" who challenges one of the greatest games ever made!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cwOMKeIPzHO8Op8FezrL3oOHaDT.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:2",
+        "title": "A Peculiar One",
+        "season": 1,
+        "episode": 2,
+        "released": "2023-10-08T00:00:00.000Z",
+        "overview": "Rakuro fights the Ravenous Python, arrives in the game's second town, and explores its weapons crafting system before venturing out at night.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8qU5suic2xgx54CscaQnEGJw0CU.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:3",
+        "title": "Black Wolf Nightslayer",
+        "season": 1,
+        "episode": 3,
+        "released": "2023-10-15T00:00:00.000Z",
+        "overview": "The battle with Lycagon the Nightslayer leaves Sunraku in an unexpected situation. Soon after, he's barreling down the rabbit hole to a new adventure!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Y6qao7KeBA0UlcdVrmclR3SUPD.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:4",
+        "title": "A Trash Game Realignment of Elevated Tastes",
+        "season": 1,
+        "episode": 4,
+        "released": "2023-10-22T00:00:00.000Z",
+        "overview": "Sunraku agrees to train under Vysache and he's saddled with the Vorpal Soul Collar which decreases his EXP gain but increases stat point rewards upon leveling up. Afterward Emul offers to join Sunraku's party and they set off for Thirdrema.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qdRbZFPYRJoTycMRYCC9afEwkt8.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:5",
+        "title": "Lo, Thou Art Assailed on All Sides",
+        "season": 1,
+        "episode": 5,
+        "released": "2023-10-29T00:00:00.000Z",
+        "overview": "On their way to Thirdrema, Sunraku an Emul encounter the area boss Mud Digger in the middle of a swamp which greatly reduces their movement. Being at a disadvantage Sunraku needs figure out how his newly evolved skills work so he can take Mud Digger down.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/801UUNL5prJhGNuO5yE6dkiCHXj.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:6",
+        "title": "The Writing Tool Knight-Queen",
+        "season": 1,
+        "episode": 6,
+        "released": "2023-11-05T00:00:00.000Z",
+        "overview": "Sunraku encounters Arthur Pencilgon, whom he knows as Pencil Knight from another game called \"Unite Rounds\". She brings with her a message that he either publish what he knows about the unique scenario or wear a target on his back.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wy656yWsHnqWKVeZfL9XMS2p4CE.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:7",
+        "title": "Remnant of the Divinity: The Aberrant Loser",
+        "season": 1,
+        "episode": 7,
+        "released": "2023-11-12T00:00:00.000Z",
+        "overview": "Sunraku manages to stave off his attackers and reach Thirdrema, where he and Emul then travel back to Rabituza. Emul then takes Sunraku to the Vorpal Colosseum where he's pitted against 10 opponents to further his training.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wVgQiWOwR38KW2Yg32nxG0oHRs8.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:8",
+        "title": "The 300-Limit Pandemonium",
+        "season": 1,
+        "episode": 8,
+        "released": "2023-11-19T00:00:00.000Z",
+        "overview": "The 10th opponent in the Rabituza arena is the Aberrant Woodmage, a powerful foe combining fast attacks with magic. Underleveled and understatted, Sunraku only needs to survive five minutes to win... but can he make it happen?!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zudIBME8WHd8K4xp3DTcVAHdwQq.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:9",
+        "title": "A Dazzling Sea of Trees",
+        "season": 1,
+        "episode": 9,
+        "released": "2023-11-26T00:00:00.000Z",
+        "overview": "Sunraku has to make it out of town so he can move on to the Prismatic Forest Grotto, but Ashura Kai and Psyger-0 stand in his way. Once he reaches the grotto itself, a dazzling array of sights await him!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z4kItR68niGXJ8cWqLuImEydkyP.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:10",
+        "title": "Let's Go Tomb Raiding!!",
+        "season": 1,
+        "episode": 10,
+        "released": "2023-12-03T00:00:00.000Z",
+        "overview": "Sunraku continues his way through the Prismatic Forest Grotto where he encounters the area boss Clown Spider. He tells Emul to stay back as he wants to solo it first try with a no-hit run.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nen1lUA9HCXC8nIUDEOmXZmLZFZ.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:11",
+        "title": "The Glimmer of Truth",
+        "season": 1,
+        "episode": 11,
+        "released": "2023-12-10T00:00:00.000Z",
+        "overview": "Sunraku speaks with Vysache about their plans to defeat Wethermon the Tombguard. After their discussion Vysache decides to help Sunraku in his endeavor by ascending his weapons.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/30kuWcgXImAyx34GdsbINMuyduN.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:12",
+        "title": "Regrets Always Lie in the Past",
+        "season": 1,
+        "episode": 12,
+        "released": "2023-12-17T00:00:00.000Z",
+        "overview": "Pencilgon sends Sunraku and Oikatzo to the Iron Ruins of the Divinity to grind their levels to at least level 50. While there they encounter the Lifestide Lake Serpent monster.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7NdNyHHGPm6tgTgghiWrxbD5kT0.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:13",
+        "title": "Only Resentments About the End of Life Remain",
+        "season": 1,
+        "episode": 13,
+        "released": "2023-12-24T00:00:00.000Z",
+        "overview": "Pencilgon, Sunraku, and Oikatzo make their way to find the NPC Setsuna of Bygone Days, Wethermon's former lover. She presents to them the Unique Scenario \"From the Living World, With Love\" which they accept.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qqZFExzjqSFMikALqFlsKU7zsis.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:14",
+        "title": "Squish",
+        "season": 1,
+        "episode": 14,
+        "released": "2024-01-07T00:00:00.000Z",
+        "overview": "Sunraku has encountered a new player named Dragonfly in \"BERP\". The two engage in a series of matches with bug exploits allowed. Afterwards Sunrakru heads to Rabituza to link his skills at the Skill Garden.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/reZZzRAJ9DCUrIEv2rb6nbz1bPF.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:15",
+        "title": "Putting Feelings Into a Moment (1)",
+        "season": 1,
+        "episode": 15,
+        "released": "2024-01-21T00:00:00.000Z",
+        "overview": "On the night of the new moon, the members of Ashura Kai are ambushed by a group of allied clans including Psyger-0. Meanwhile, Sunraku, Oikatzo, and Pencilgon confront Wethermon the Tombguard at the Hidden Garden.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/28TnUtcCtgaFbut5SLwZysObGGT.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:16",
+        "title": "Putting Feelings Into a Moment (2)",
+        "season": 1,
+        "episode": 16,
+        "released": "2024-01-28T00:00:00.000Z",
+        "overview": "Sunraku and the others are engaged in a battle against Wethermon the Tombguard, and making full use of resurrection items. Ten minutes have passed since the battle began and Wethermon summons his tactical mount \"Kirin\".",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3Fm7PCgMZ76OhwMRtdC8E53Na9k.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:17",
+        "title": "Putting Feelings Into a Moment (3)",
+        "season": 1,
+        "episode": 17,
+        "released": "2024-02-04T00:00:00.000Z",
+        "overview": "The battle with Wethermon the Tombguard moves to its next phase. Pencilgon and Oikatzo, exploiting rare items, focus on Kirin who has transformed into a suit of armor. Meanwhile Sunraku goes on the offensive to defeat Wethermon before he crumbles away.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p90w8NaO1tD2vxgRGWgVPiSxU39.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:18",
+        "title": "Putting Feelings Into a Moment (4)",
+        "season": 1,
+        "episode": 18,
+        "released": "2024-02-11T00:00:00.000Z",
+        "overview": "Items are depleted, weapons and gear are on the verge of breaking, and Wethermon continues his Clear Sky Conquest barrage on Sunraku while Pencilgon and Oikatzo continue their efforts to dismantle Kirin Armor. Sunraku goes all-in to finish the fight.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cCh3PGxqhqq8sFaCGT0ClhmKIBS.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:19",
+        "title": "The World Progresses, the Heroes Are Revealed",
+        "season": 1,
+        "episode": 19,
+        "released": "2024-02-18T00:00:00.000Z",
+        "overview": "Wethermon falls into a slumber and Setsuna of Bygone Days leaves behind a hint that will lead to the truth about SLF. Wethermon's subjugation is reported to all players in game. Now, standing before the battle-weary trio are angry members of Ashura Kai...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dSgVDs03axBDfOA04duszylnFEf.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:20",
+        "title": "Current Situations and Next Steps",
+        "season": 1,
+        "episode": 20,
+        "released": "2024-02-25T00:00:00.000Z",
+        "overview": "Utopia, SLF's development company, is in a tizzy over the defeat of Wethermon the Tombguard. Sunraku is excited to kick off his bonus unique scenario Vorpal Epic. He then decides to check out the loot he received from defeating Wethermon.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sxkBsV99blbhZF6ze99n52kdHSp.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:21",
+        "title": "Errands, Cultivation, and Game Progress",
+        "season": 1,
+        "episode": 21,
+        "released": "2024-03-03T00:00:00.000Z",
+        "overview": "\"Unique monsters make money\" Pencilgon suggests forming a clan with Sunraku and Oikatzo. After temporarily splitting, Sunraku returns to the Palace of Rabituza with the Non-Standard Ether Reactor he received from Oikatzo and comes up with a great idea.\"",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pNGzb7fV8TdlVSK99rMxo4j85jH.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:22",
+        "title": "The Walking Air Purifier",
+        "season": 1,
+        "episode": 22,
+        "released": "2024-03-10T00:00:00.000Z",
+        "overview": "Bilac accepts Sanraku's proposal and they head to the Canyon of Ancient Souls to obtain the magic operations unit necessary for becoming an Ancient Craftsman. Lycagon's Mark causes weak monsters to flee, then they encounter the rare Dullahan General.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mRV7YO0rFxCbaE32l4SVmzXa1cW.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:23",
+        "title": "Bird and Rabbits VS Chorus of Skeletons",
+        "season": 1,
+        "episode": 23,
+        "released": "2024-03-17T00:00:00.000Z",
+        "overview": "Sunraku, Emul, and Bilac face off against the area boss the Humming Lich in the Canyon of Ancient Souls. Struggling to inflict damage, Bilac rushes to rework the Dullahan General's Decapitator into a holy-attribute weapon.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8kyU47rHE5xEHx6eToMoZZY2SeW.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:24",
+        "title": "Rare Items, Worth More than Life Itself",
+        "season": 1,
+        "episode": 24,
+        "released": "2024-03-24T00:00:00.000Z",
+        "overview": "Sunraku returns to the Canyon Ancient Souls, where he encounters a swarm of Crystal Scorpions that are over level 100. Struggling to acquire the rare materials he seeks, Sunraku watches the scorpions' movements and comes up with a secret plan...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cs0JsVUmQWsP3gAstAuH0AxE8yK.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:25",
+        "title": "Those Who Illuminate the World's Darkness",
+        "season": 1,
+        "episode": 25,
+        "released": "2024-03-31T00:00:00.000Z",
+        "overview": "Bilac finds jewelry among Sunraku's loot. In order to show them to a jeweler, she introduces Sunraku to Aramiys, the swordsman of Cazzeria, and vice captain of the Musketeers in Boots. Later they head to Eighthold where they encounter the Professor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7zv4lXi3YqlCCDtdqO309RWQp2.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:26",
+        "title": "Half-Naked Birdman and the Gang in Golem Paradise",
+        "season": 1,
+        "episode": 26,
+        "released": "2024-10-13T00:00:00.000Z",
+        "overview": "To turn Beelac into an ancestral craftswoman and to get the futuristic toys in Inventoria up and running, Sunraku needs a magic control unit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pTfvmz4gwMBYr6rTj8aQ9Xr4KGH.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:27",
+        "title": "The Uncompromising Gatekeeper",
+        "season": 1,
+        "episode": 27,
+        "released": "2024-10-20T00:00:00.000Z",
+        "overview": "Sunraku and his pals make it into the Divinity-era workshop and retrieve the magic operations unit, but Pencilgon and Oikatzo have a score to settle with him before the quest proceeds any further.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hcg0cinfjMCYI2FxMvXGg2cvYLE.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:28",
+        "title": "Accelerating Meetings, Surging Desire, and the Start of Various Threads",
+        "season": 1,
+        "episode": 28,
+        "released": "2024-10-27T00:00:00.000Z",
+        "overview": "It's time for Sunraku to face the music as Pencilgon and Oikatzo force him to come face to face with the various factions he's been ignoring.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ixsms5MmCKOBn6BHqyGNP9e3zyp.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:29",
+        "title": "When Humanity Dreams of the Impossible and Takes to the Skies",
+        "season": 1,
+        "episode": 29,
+        "released": "2024-11-03T00:00:00.000Z",
+        "overview": "Pencilgon makes a proposal to the other clans. Sunraku forwards his interests in Rabituza, and faces a setback in his farming of the Crystal Scorpions.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1ncrYwV1THKwwgylGlgM4sa1brL.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:30",
+        "title": "The Impetus of Hunger; the Persistence of Thirst",
+        "season": 1,
+        "episode": 30,
+        "released": "2024-11-10T00:00:00.000Z",
+        "overview": "Sunraku's attempts to farm the Crystal Scorpions for money are complicated when a giant gold scorpion enters the fray.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sqzmKGqxChBqR1APnBfqug0dP8j.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:31",
+        "title": "After the Fierce Battle, Despair",
+        "season": 1,
+        "episode": 31,
+        "released": "2024-11-17T00:00:00.000Z",
+        "overview": "In the midst of his god-like run, Sunraku faces a setback that sours him on Shangri-La Frontier, but his sister has some advice to turn things around.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/acWJnyrw4ygJmY2JnDscWwx5AJT.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:32",
+        "title": "The Wings in a Draw",
+        "season": 1,
+        "episode": 32,
+        "released": "2024-11-24T00:00:00.000Z",
+        "overview": "In Nephilim Hollow, Rust is slavering for a rematch with Sunraku, but Sunraku himself isn't in top fighting form after three months away from the game.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gekL0AsLdqzfbODmoY7cDq7XxGr.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:33",
+        "title": "The Lion Catches a Rabbit with Its Full Strength; the Crab Catches a Phoenix with a Pizza Cutter",
+        "season": 1,
+        "episode": 33,
+        "released": "2024-12-01T00:00:00.000Z",
+        "overview": "The battle of Crimson Twinewing vs. Fiddler Crab reaches its climax, and Sunraku decides what to do next.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sXuwOcrdo2CftItm1J5GOYZpQG6.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:34",
+        "title": "Run, Fueled by Impatience",
+        "season": 1,
+        "episode": 34,
+        "released": "2024-12-08T00:00:00.000Z",
+        "overview": "Back in Shangri-La Frontier, Sunraku needs to speed through the game to make his appointment with Mold and Rust. To make it in time, though, he'll have to ask a certain someone for aid.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zHU7ayDd1YwjAD14pZc4IRh4Ct3.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:35",
+        "title": "Track It Like a Bloodhound",
+        "season": 1,
+        "episode": 35,
+        "released": "2024-12-15T00:00:00.000Z",
+        "overview": "Sunraku meets up with Psyger-0 to take on the Lightless Barrens, but can't get his head around his new companion's strange behavior.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jJzNYKn2KJNUFTCFVlJvwCEf5Lj.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:36",
+        "title": "Embrace the Lamplight of Ambition (1)",
+        "season": 1,
+        "episode": 36,
+        "released": "2024-12-22T00:00:00.000Z",
+        "overview": "SF-Zoo shows shocking resilience in the face of the strongest foe they've ever faced, and Sunraku, paired with Psyger-0, must decide how to approach the task.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bobLLf4vAjTsPjx5hOzi9cMGFgo.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:37",
+        "title": "Embrace the Lamplight of Ambition (2)",
+        "season": 1,
+        "episode": 37,
+        "released": "2024-12-29T00:00:00.000Z",
+        "overview": "Sunraku and Psyger-0 engage Lycagon the Nightslayer, but Sunraku realizes that the assumptions he's made about the Colossus's patterns may not necessarily hold up.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c87whK6FVT8Snnq3buWRA7bMngm.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:38",
+        "title": "Embrace the Lamplight of Ambition (3)",
+        "season": 1,
+        "episode": 38,
+        "released": "2025-01-05T00:00:00.000Z",
+        "overview": "The battle between Sunraku, Psyger-0, and Lycagon continues! But just as the Colossus seems poised to dominate, a new ally joins the fray.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qLXq4DZKDzwuYHHbkuMsOROj0GH.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:39",
+        "title": "Embrace the Lamplight of Ambition (4)",
+        "season": 1,
+        "episode": 39,
+        "released": "2025-01-12T00:00:00.000Z",
+        "overview": "Psyger-0's Ultimate is almost ready for release, but first Rei must recite a long incantation. The rest of the team must cover Lycagon in the meantime, with Sunraku revealing the Gilta Brill's own ultimate attack as well.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kM0Q9pUVVvIBzRmWajmfIEzhsY8.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:40",
+        "title": "Embrace the Lamplight of Ambition (5)",
+        "season": 1,
+        "episode": 40,
+        "released": "2025-01-19T00:00:00.000Z",
+        "overview": "Sunraku receives the consequences of his defeat of Lycagon's shade, and as the group moves on to Fifticia to meet with Rust and Mold, another new twist awaits him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qVa9pxXyeXqAFaQY8BZyIkvSiw8.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:41",
+        "title": "What Do You Play Games For? Their Answers",
+        "season": 1,
+        "episode": 41,
+        "released": "2025-01-26T00:00:00.000Z",
+        "overview": "Katzo and Pencilgon reaffirm their motives moving forward, and the defeat of Lycagon's shade has repercussions for the devs.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k8T2QLAEr2nMX62L4nzwEXpLX2L.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:42",
+        "title": "A Straight Flush Mixed with Jokers",
+        "season": 1,
+        "episode": 42,
+        "released": "2025-02-02T00:00:00.000Z",
+        "overview": "Sunraku gets an intriguing offer from Kei, then meets up with Rust and Mold to pursue the Ctarnidd quest.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kJYGP7hcn4w8YXMaWI1lyrbL8X3.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:43",
+        "title": "The Crimson Whale Meets the Monster Fish",
+        "season": 1,
+        "episode": 43,
+        "released": "2025-02-09T00:00:00.000Z",
+        "overview": "Sunraku and his new crew set out on the high seas to confront Ctarnidd and the Disciples of the Abyss.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aSNss4neEYCbsoJYuQXiEixihbB.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:44",
+        "title": "Revive, Broken City, Your Peace at an End",
+        "season": 1,
+        "episode": 44,
+        "released": "2025-02-16T00:00:00.000Z",
+        "overview": "Sunraku and his new party fight on the ghost ship and unlock the next stage of the Ctarnidd quest: an underwater city!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m8Ch2bd0bAhORftN4cqfFffON67.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:45",
+        "title": "Time to Fillet a Dragon Fish",
+        "season": 1,
+        "episode": 45,
+        "released": "2025-02-23T00:00:00.000Z",
+        "overview": "Sunraku's plan to reunite his party ends with him fighting an overpowered dragon eel.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5iixTEX7EjZCupJ2bLog5OVV13M.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:46",
+        "title": "Venturing Wolves Then from the Seas to the Skyscrapers",
+        "season": 1,
+        "episode": 46,
+        "released": "2025-03-02T00:00:00.000Z",
+        "overview": "Sunraku joins his teammates at the GGC where he learns more about the favor Katzo needs.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zzGdFrje2TOOJxe4PZU5svQyXBQ.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:47",
+        "title": "The Light Blazes Brightly, But for Just an Instant",
+        "season": 1,
+        "episode": 47,
+        "released": "2025-03-09T00:00:00.000Z",
+        "overview": "The miraculous light bursts forth in glory for a moment.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6VZhwVXLKcZlMw0SXi2mR7bxy1S.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:48",
+        "title": "Malice at 100 Meters Per Second",
+        "season": 1,
+        "episode": 48,
+        "released": "2025-03-16T00:00:00.000Z",
+        "overview": "Rakuro should be training for his tournament match, but finds himself succumbing to the call of SLF.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/prQ9RvNAgeEWKlUGAXBXEgSSA3y.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:49",
+        "title": "Great King of the Deep, I Humbly Seek to Crush You",
+        "season": 1,
+        "episode": 49,
+        "released": "2025-03-23T00:00:00.000Z",
+        "overview": "Sunraku's diversion back to SLF continues with a hair-raising battle against Atlanticus Lepnorca.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wfOCc9t3ttGvXFNEQfbleZgfYLD.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:50",
+        "title": "The Anonymous (Asinine) A-Team and a Crisis",
+        "season": 1,
+        "episode": 50,
+        "released": "2025-03-30T00:00:00.000Z",
+        "overview": "Nitro Squad prepares for the exhibition match, but disaster threatens Kei's rematch with Sylvia.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uZ6IUfFIROm0GjpX0TPGsKrIjHS.jpg"
+      },
+      {
+        "id": "tmdb:205050:1:51",
+        "title": "Episode 51",
+        "season": 1,
+        "episode": 51,
+        "released": "2027-01-10T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:205050:3:1",
+        "title": "Episode 1",
+        "season": 3,
+        "episode": 1,
+        "released": "2027-01-17T08:00:00.000Z",
+        "overview": "The third season of Shangri-La Frontier."
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

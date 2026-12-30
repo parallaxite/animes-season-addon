@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "id": "tmdb:296437",
+    "imdb_id": "tt41054252",
+    "type": "series",
+    "name": "The Frontier Lord Begins with Zero Subjects",
+    "poster": "https://image.tmdb.org/t/p/w780/vHTHQZy3JhgoVMkbXlOot5gOUzZ.jpg",
+    "background": "https://image.tmdb.org/t/p/original/pEhFkDyRMpUZr1lwmmPFVGzdgNl.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41054252/img",
+    "description": "The war is over, and hero Dias is finally rewarded with land of his own—only to discover it's a barren frontier with no people, no villages, and no sign of civilization. With nothing but endless grassland ahead of him, Dias sets out to build a domain from the ground up. But after meeting Alna, a mysterious girl with a blue horn, his lonely frontier is about to spring to life.",
+    "genres": [
+      "Comedy",
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.5",
+    "cast": [
+      "Kenichirou Matsuda",
+      "Shion Wakayama",
+      "Taito Ban",
+      "Miku Ito",
+      "Haruka Shiraishi",
+      "Jun Fukuyama",
+      "Rikuya Yasuda",
+      "Maria Abo"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:296437:1:1",
+        "title": "The Frontier Lord and the Girl with the Blue Horn",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-10T00:00:00.000Z",
+        "overview": "Dias is awarded a domain for his wartime service, but there's one small problem. Does anyone even live there?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4RhF8RB8IwTOmjj1mS50FyrKPqm.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:2",
+        "title": "The Frontier Lord and His First Visitor",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-17T00:00:00.000Z",
+        "overview": "Dias settles into daily life with Alna, and little by little, people begin to come calling.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/utkG0hiuK1IHJFpANhByetXpprR.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:3",
+        "title": "The Frontier Lord and the Strange Merchant",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-24T00:00:00.000Z",
+        "overview": "The population of Nezrose slowly grows, including a few surprises courtesy of an unusual visitor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/70PxngQl8oYBYE8wbU2WGQgJApR.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:4",
+        "title": "The Frontier Lord and the Neighboring Lord",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-31T00:00:00.000Z",
+        "overview": "Dias meets the new lord of the neighboring domain, and he learns there are many rumors about them both.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aEjVPOk7V2awTZcVUxRNegNVfZ7.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:5",
+        "title": "The Frontier Lord and the Assailants from the Desert",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-07T00:00:00.000Z",
+        "overview": "Dias tries his hand at farming, and Eldan sends a caravan of gifts to help him establish his domain.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vjalBTqGcRiJzWp63n9E5ZvJyn7.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:6",
+        "title": "The Frontier Lord and the Twins' Prayer",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-14T00:00:00.000Z",
+        "overview": "Senai and Ayhan want to secretly help Dias cultivate his field. Can a new arrival offer them a solution?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2gZMQmnvB6R6w3PGXSkNpIL4baZ.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:7",
+        "title": "The Frontier Lord and the New Subjects",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-21T00:00:00.000Z",
+        "overview": "Expectations are low for a new group of dogkin immigrants, but Dias has some ideas for how they'd be useful.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5dkPgMGN8pzDpuu70D4mhB5fah4.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:8",
+        "title": "The Frontier Lord and the Grassland Battle",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-28T00:00:00.000Z",
+        "overview": "Diane's plans quickly go awry when she launches an attack on Dias in his own domain.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2zondpaWWQoVTW0wtGyCDdiSPyW.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:9",
+        "title": "The Frontier Lord and the Wedding",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-04T00:00:00.000Z",
+        "overview": "Klaus and Canis have grown close, and an event must be held, even if Dias is oblivious.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/znVKvYyCdtbnuWBuBJDyFkcXlXH.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:10",
+        "title": "The Frontier Lord and His Son and Daughters",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-11T00:00:00.000Z",
+        "overview": "A bunch of new faces arrive at Iluk Village, but not many of them turn out to be total strangers.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9X0YquMdck8iWN3DDNUAACYMX2H.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:11",
+        "title": "The Frontier Lord and Alna's Big Brother",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-18T00:00:00.000Z",
+        "overview": "Zorg rushes home to save his sister Alna from the wicked domain lord, utterly unprepared for what awaits him.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kBXOApOCipfaGRp0KwlLrPgg8ly.jpg"
+      },
+      {
+        "id": "tmdb:296437:1:12",
+        "title": "The Frontier Lord and the Story That Began with Zero Subjects",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-25T00:00:00.000Z",
+        "overview": "Eldan visits Dias' domain, and delivers a range of official tidings from the king.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mG45YSqVt3e85K1Xk83Ekcmo3ze.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

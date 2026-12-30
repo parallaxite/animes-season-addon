@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "id": "tmdb:309974",
+    "imdb_id": "tt39304754",
+    "type": "series",
+    "name": "Love Unseen Beneath the Clear Night Sky",
+    "poster": "https://image.tmdb.org/t/p/w780/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
+    "background": "https://image.tmdb.org/t/p/original/g9MeGvfwHXldvVOttIybvaNfLEM.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt39304754/img",
+    "description": "Kakeru Sorano, a quiet university freshman who avoids others, meets Koharu Fuyutsuki, a blind girl who faces the world with quiet brightness. When she says, “I want to see fireworks someday,” something in Kakeru shifts. As they grow closer through small moments and shared loneliness, he searches for a way to make her wish come true.",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.2",
+    "cast": [
+      "Miyu Irino",
+      "Saori Hayami"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:309974:1:1",
+        "title": "An Encounter",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-06T00:00:00.000Z",
+        "overview": "At a party, reserved college student Kakeru meets a mysterious and charming young woman who is unable to see.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mcmbm0qc0TIlO8cHqJSIV4Cxsnp.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:2",
+        "title": "Fuyutsuki Koharu",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-13T00:00:00.000Z",
+        "overview": "Kakeru takes Koyuki to try out an old piano and the two tour a Meiji era sailboat that is preserved on campus.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2mMguEL4fzTav8mfx0aaomrLZyQ.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:3",
+        "title": "The Yellow Bookmark",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-20T00:00:00.000Z",
+        "overview": "Kakeru and Koharu go to karaoke with friends and decide to check out the university's fireworks club together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yZQtgZpukUc3oaISUcEFCyRBfa.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:4",
+        "title": "First Date",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-27T00:00:00.000Z",
+        "overview": "Kakeru and Koharu go on their fireworks shopping trip and then enjoy a very relaxing ride home on a water bus.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5KPxEWWrXh8LanfqkzovB5cLLcw.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:5",
+        "title": "Aerial Fireworks",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-03T00:00:00.000Z",
+        "overview": "Kakeru and his roommate Narumi get a chance to take Koharu and Yuko for a ride on the college's cutter boat.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9G67bDkf8clM3HT0iwsbwwZFIEw.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:6",
+        "title": "The Empty Terrace Seat",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-10T00:00:00.000Z",
+        "overview": "Kakeru shares an intimate moment with Koharu and then turns to Narumi and Hayase for advice on how to proceed.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AnUauaDMJVp0S9P7bEdA8Mwwy8J.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:7",
+        "title": "Transparent",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-17T00:00:00.000Z",
+        "overview": "After Koharu disappears for a week, Kakeru and Yuko get a clue about where she is and run out to look for her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tHhR6iLorsoIzcBKh0esnztAQk8.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:8",
+        "title": "Pangs of Love",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-24T00:00:00.000Z",
+        "overview": "Hoping to spend time with Koharu, Kakeru and friends decide to volunteer at the hospital where she is staying.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dHgD0qA1twrcxDRaS6NyDI855H3.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:9",
+        "title": "Alone",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-31T00:00:00.000Z",
+        "overview": "Still volunteering at the hospital, Kakeru learns more about Koharu's illness and happens to meet her mother.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Hz8BydIhjyofRhTMETFpyoSt6O.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:10",
+        "title": "Stay By Her Side",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-07T00:00:00.000Z",
+        "overview": "Kakeru stays with Koharu through her ups and downs while Yuko takes the lead on preparing the fireworks show.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g2ekLKT3UpK1LNdW4SIHJBqoWrt.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:11",
+        "title": "Sorano Kakeru",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-14T00:00:00.000Z",
+        "overview": "With the fireworks event approaching, Koharu keeps working step by step toward regaining some of her strength.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cRbhLsxtsSYGo4WBtNFtIEanzfM.jpg"
+      },
+      {
+        "id": "tmdb:309974:1:12",
+        "title": "The Memory of a Lifetime",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-21T00:00:00.000Z",
+        "overview": "Kakeru and Koharu enjoy their last moments together before she gets transferred to a new hospital in Hokkaido.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jPjAxsI4FWDgFcNwJrGaE1TSJmZ.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

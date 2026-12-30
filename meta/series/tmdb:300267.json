@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "id": "tmdb:300267",
+    "imdb_id": "tt41293112",
+    "type": "series",
+    "name": "The World's Strongest Rearguard",
+    "poster": "https://image.tmdb.org/t/p/w780/l3CzKVe9cUgMuP2EjW6t9F3otFv.jpg",
+    "background": "https://image.tmdb.org/t/p/original/93G5xLkTan3fdkUzQVvCcf8IAMx.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41293112/img",
+    "description": "After a fatal accident, overworked office worker Arihito Atobe is reborn in the Labyrinth Country as a Seeker with the rare Rearguard class—an all-purpose support role that excels in attack, defense, and healing. Joined by a fierce demi-human mercenary and his former boss, Arihito dives into deadly dungeons and rises through the ranks. The adventure of the strongest support class begins!",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Animation"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.4",
+    "cast": [
+      "Yoshitsugu Matsuoka",
+      "Yui Ishikawa",
+      "Kanon Takao",
+      "Aoi Koga",
+      "Saori Hayami",
+      "Yuuka Aisaka",
+      "Kaede Hondo",
+      "Sakura Nakamura"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:300267:1:1",
+        "title": "A Novice Seeker in Labyrinth Country",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-05T00:00:00.000Z",
+        "overview": "Arihito is reincarnated in a placed called Labyrinth Country and must choose his class.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lKXOWXJgJbhu80Dm3WXrmfabP6S.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:2",
+        "title": "The First Hurdle",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-12T00:00:00.000Z",
+        "overview": "Arihito finds Kyouka under attack by a powerful Named monster and must find a way to save her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dOaBHLgQuUnCESC418PxSCExOvo.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:3",
+        "title": "The Little Tyrant Girl",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-19T00:00:00.000Z",
+        "overview": "While helping Suzuna rescue her friend, Arihito learns the surprising truth about Elitia.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9RwtFPr7OvZaNlehmrr3HSXVsHx.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:4",
+        "title": "A Life-or-Death Mixed Bath",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-26T00:00:00.000Z",
+        "overview": "Arihito's party begins living together under one roof.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lBhyWUUbApHiIRbSPJO9LQa8Zs.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:5",
+        "title": "The Black Treasure Chest and the Young Wife's Secret",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-02T00:00:00.000Z",
+        "overview": "After receiving some rare treasures and gear from a treasure chest, Arihito's party returns to Field of Dawn.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A4ony7CTUqOqxxz4y5oxLS5xM5H.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:6",
+        "title": "The Mechanical Ariadne",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-09T00:00:00.000Z",
+        "overview": "After arriving on an unexplored floor of Field of Dawn, Arihito's party face a very high-level golem.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yJWi6QtJ5ES4utFVwsQlCmDFsH0.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:7",
+        "title": "The Hope of Demi-Humans",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-16T00:00:00.000Z",
+        "overview": "After learning that Rikerton's wife is a demi-human, Arihito renews his vow to find a way to cure demi-humans.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5q8Gt15AyIzIzbv5f2Im9I7kV8G.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:8",
+        "title": "A City in Turmoil",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-23T00:00:00.000Z",
+        "overview": "A Stampede breaks loose, and all the Seekers in town must come together to stop the horde of monsters.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p0prdjZG76FuhMfl5RbZ8v7PFfG.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:9",
+        "title": "Hidden Wounds and a Warrior's Confession",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-30T00:00:00.000Z",
+        "overview": "A game suggested by Misaki leads Elitia to reveal the part of her past that drives her forward.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Apq2guTja0w453laifmoXWlu3Gm.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:10",
+        "title": "The Beautiful Girl in the Maddening Forest",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-06T00:00:00.000Z",
+        "overview": "Madoka goes out with Melissa for the first time as the group enters the labyrinth.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/m37ZX89SQKk2EiMK91awJPUtZWG.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:11",
+        "title": "The Allure of Returning to the Start Point",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-13T00:00:00.000Z",
+        "overview": "Arihito's party saves Polaris from the Vine Puppeteer, but Sophie is still under its control.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oGimsyA3tBMAETbU63dtwzvDg21.jpg"
+      },
+      {
+        "id": "tmdb:300267:1:12",
+        "title": "To the Future of Labyrinth Country",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-20T00:00:00.000Z",
+        "overview": "Arihito's party visits a resort island for a much-needed break.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bMjE5Rz2SsBTUOFsbzlmec9T7Nw.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

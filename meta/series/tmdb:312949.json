@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "id": "tmdb:312949",
+    "imdb_id": "tt39551330",
+    "type": "series",
+    "name": "Chainsmoker Cat",
+    "poster": "https://image.tmdb.org/t/p/w780/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
+    "background": "https://image.tmdb.org/t/p/original/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt39551330/img",
+    "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "8.0",
+    "cast": [
+      "Yuko Natsuyoshi",
+      "Misato Matsuoka",
+      "Yurie Funato",
+      "Ayaka Shimizu",
+      "Shiori Izawa",
+      "Riko Akechi",
+      "Tetsu Inada",
+      "Rina Honnizumi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:312949:1:1",
+        "title": "I'm Yani Neko, Nya",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-03T00:00:00.000Z",
+        "overview": "Catgirl Yani struggles to pay rent and spends what little she has on cigarettes — until an urgent text from her sister Imoko sparks a far greater crisis.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xQvQ9f94OcPH7tjP3MSecIUrZ82.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:2",
+        "title": "Meet My Juniors, Nya",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-10T00:00:00.000Z",
+        "overview": "Yani wants to continue her carefree life, but she receives a job offer as financial pressure builds. Will she commit to this opportunity or her freedom?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mEwNDdGyJFBvF2tztUHusdqSNLH.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:3",
+        "title": "I'm More Straight Than Funny, Nya",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-17T00:00:00.000Z",
+        "overview": "After another clash with her landlord, Yani agrees to tend his garden to cover her rent. It seems like a perfect fix — until she faces his cabbage patch.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eRyUG1EmMOs7fVJez3xqTh8NzDG.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:4",
+        "title": "Freaks All Around Me, Nya",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-24T00:00:00.000Z",
+        "overview": "Yani lands a job assisting Saori Tatsuro, a risque manga artist. After Yani mistakenly burns her manuscript, an unexpected police visit follows.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8VyIEPg9bWRsR34xvRDC3Wlt8WQ.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:5",
+        "title": "We're Off to a Secret Place, Nya",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-07-31T00:00:00.000Z",
+        "overview": "Despite her sister's attempts to take away her cigarettes, Yani refuses to quit. At the same time, Imoko navigates a youthful romance.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kPp7Ciu1IekiJXZYqoSJAzyq29N.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:6",
+        "title": "Summer Starts and Ends Here, Nya",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-07T00:00:00.000Z",
+        "overview": "Yani's fellow tenant Aruko disappears during a drinking party while three new assistants arrive at Tatsuro's workplace as her deadline looms closer.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5XqavG0sKE9cY1xwc5xIRaBXGy4.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:7",
+        "title": "I Was Born to Parents Too, Nya",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-14T00:00:00.000Z",
+        "overview": "Yani takes a cleaning job at a shady underground facility. Meanwhile, her landlord welcomes a new houseguest, quickly followed by an unexpected mishap.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5iKAbxEbr42HoEWKaEtLMDdLUfp.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:8",
+        "title": "Even We Run Around in December, Nya",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-21T00:00:00.000Z",
+        "overview": "Yani expects a lonely birthday, unaware that Imoko is planning a surprise party for her. Elsewhere, Yani's landlord becomes trapped in a foul time loop.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fqrPJnMYrI6le1v1ohhznXUcrPQ.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:9",
+        "title": "My Little Sis Is Popular, Nya",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-09-04T00:00:00.000Z",
+        "overview": "Yani's peculiar toilet habits spark chaos around her while Imoko receives a gift from a secret admirer who turns out to be anything but ordinary.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d14CEiJTdOiNlGAHTUl0Vyqs3Le.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:10",
+        "title": "I'm Gonnya Enjoy the Outing Too, Nya",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-11T00:00:00.000Z",
+        "overview": "Yani's neighbors Yakuneko and Hameneko head to a mystical waterfall — but Hameneko's selfishness drives Yakuneko to hatch a wild revenge plan.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wise07ywTiTprXjBkulYtOJmaYT.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:11",
+        "title": "We're in Kyoto, Nya",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-18T00:00:00.000Z",
+        "overview": "Yani and her flatmates set off on a Kyoto and Nara getaway — but her antics lead to an encounter with the \"King of Deer,\" a creature of ancient wisdom.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4ogIjJrs9XFlWXJCZsGHECqMcUx.jpg"
+      },
+      {
+        "id": "tmdb:312949:1:12",
+        "title": "I'm Gonnya Smoke Even in the Last Episode, Nya",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-25T00:00:00.000Z",
+        "overview": "As her issues push the other residents to the edge, a worn-out Yani lashes out at her landlord — triggering the biggest brawl in the building's history.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5RMY3ix8yM8XWrK5Jpdy17oyY4g.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

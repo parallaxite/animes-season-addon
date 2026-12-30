@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "id": "tmdb:329848",
+    "imdb_id": "tt48270590",
+    "type": "series",
+    "name": "Because I, the True Saint, Was Banished, That Country Is Done For!",
+    "poster": "https://image.tmdb.org/t/p/w780/lZjI1TFIB4miQw8dDQozgcDWIR.jpg",
+    "background": "https://image.tmdb.org/t/p/original/wlwYynxvwLL3ONYZwYtpfCgJOVw.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48270590/img",
+    "description": "Cast aside by the prince who once claimed to love her, Saint Eliane is ready for a fresh start. After rescuing a prince from a neighboring kingdom, she finds a new home in his castle and the freedom to unleash her true powers. Could being banished be the best thing that ever happened to her?",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Masumi Tazawa",
+      "Taku Yashiro"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:329848:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-10T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}
