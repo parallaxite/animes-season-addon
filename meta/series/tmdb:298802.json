@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "id": "tmdb:298802",
+    "imdb_id": "tt43577911",
+    "type": "series",
+    "name": "Bride of the Barrier Master",
+    "poster": "https://image.tmdb.org/t/p/w780/gCVGvgih6DijcPwnViVPhoBi9xV.jpg",
+    "background": "https://image.tmdb.org/t/p/original/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43577911/img",
+    "description": "Longing for a peaceful life, Hana hides her newly awakened powers. But will a contract marriage with the head of the main family blow her cover? Who is Saku Ichinomiya, and why does he want her as his bride?",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Akari Kito",
+      "Kikunosuke Toya",
+      "Kanon Takao",
+      "Hiroto Shimizu",
+      "Yuzuki Tamukai",
+      "Taihi Kimura",
+      "Mao Ichimichi",
+      "Chiaki Kobayashi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:298802:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-01-06T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:2",
+        "title": "Episode 2",
+        "season": 1,
+        "episode": 2,
+        "released": "2027-01-13T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:3",
+        "title": "Episode 3",
+        "season": 1,
+        "episode": 3,
+        "released": "2027-01-20T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:4",
+        "title": "Episode 4",
+        "season": 1,
+        "episode": 4,
+        "released": "2027-01-27T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:5",
+        "title": "Episode 5",
+        "season": 1,
+        "episode": 5,
+        "released": "2027-02-03T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:6",
+        "title": "Episode 6",
+        "season": 1,
+        "episode": 6,
+        "released": "2027-02-10T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:7",
+        "title": "Episode 7",
+        "season": 1,
+        "episode": 7,
+        "released": "2027-02-17T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:8",
+        "title": "Episode 8",
+        "season": 1,
+        "episode": 8,
+        "released": "2027-02-24T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:9",
+        "title": "Episode 9",
+        "season": 1,
+        "episode": 9,
+        "released": "2027-03-03T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:10",
+        "title": "Episode 10",
+        "season": 1,
+        "episode": 10,
+        "released": "2027-03-10T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:11",
+        "title": "Episode 11",
+        "season": 1,
+        "episode": 11,
+        "released": "2027-03-17T00:00:00.000Z"
+      },
+      {
+        "id": "tmdb:298802:1:12",
+        "title": "Episode 12",
+        "season": 1,
+        "episode": 12,
+        "released": "2027-03-24T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

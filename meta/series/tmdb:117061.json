@@ -244,10 +244,12 @@
       },
       {
         "id": "tmdb:117061:2:13",
-        "title": "That's What It Means to 'Live' for Me",
+        "title": "This Is My \"To Live\"",
         "season": 2,
         "episode": 13,
-        "released": "2026-12-30T00:00:00.000Z"
+        "released": "2026-12-30T00:00:00.000Z",
+        "overview": "Kimihiko and his friends go to save Siesta one last time.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8K17lVqlyrrAdZ4OQ8A64MtBs6n.jpg"
       }
     ],
     "behaviorHints": {

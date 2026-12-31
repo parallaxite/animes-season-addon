@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "id": "tmdb:298831",
+    "imdb_id": "tt39551287",
+    "type": "series",
+    "name": "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
+    "poster": "https://image.tmdb.org/t/p/w780/qKICBVfmdC1M9A4NdzQrUabUBtW.jpg",
+    "background": "https://image.tmdb.org/t/p/original/pEv1seclJF9zSDbz0uVBkra1m1f.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt39551287/img",
+    "description": "After being publicly betrayed by the crown prince and thrown into prison, noblewoman Elizabeth escapes her kingdom with the legendary Seven Grimoires. With help from a viscount from a neighboring nation, she rebuilds her life while plotting revenge against the kingdom that cast her aside.",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.7",
+    "cast": [
+      "Saori Onishi",
+      "Ikumi Hasegawa",
+      "Marika Kouno",
+      "Shizuka Ishigami",
+      "Yu Serizawa",
+      "Masaaki Mizunaka",
+      "Yohei Azakami",
+      "Yui Ogura"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:298831:1:1",
+        "title": "Despair and a Promise of Revenge",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-07-06T00:00:00.000Z",
+        "overview": "Elizabeth is Prince Friede's devoted fiancée and works tirelessly for the kingdom and its people.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vFk5Sf0YAnvJrqLOVVTU1WzpnJO.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:2",
+        "title": "Starting Business In Asylum",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-07-13T00:00:00.000Z",
+        "overview": "Elizabeth, now Ellie, starts a cosmetics business in a neighboring town under Viscount Lucas's domain.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qvtKku1ObJpgWG2Rlal8YQoLP2p.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:3",
+        "title": "Met on the Road",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-07-20T00:00:00.000Z",
+        "overview": "Ellie expands her business in the imperial capital and meets someone unusual along the way.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/krW55C5EgeAfbihfvZqhgYHIeqi.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:4",
+        "title": "New Friends and Social Parties",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-07-27T00:00:00.000Z",
+        "overview": "After arriving in the capital, Ellie begins to build her circle of potential clients.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2he7RRsyjZNGfYztIPpOS0qtr1t.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:5",
+        "title": "Adventurers Assemble",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-08-03T00:00:00.000Z",
+        "overview": "An unexpected conflict jeopardizes Ellie's plan, forcing her to take action.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8dN7TIv8AFEP5LoUn7NGkhraGCs.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:6",
+        "title": "Taking Back the Fortress",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-08-10T00:00:00.000Z",
+        "overview": "Ellie and her men join Lebrick's army to retake Broccen Fortress.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y1IkmAwGWBAsIJ7PO3mE4fMjeJS.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:7",
+        "title": "Revenge in the Dead of Night",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-08-17T00:00:00.000Z",
+        "overview": "The empire's troops are preparing to lay siege to the capital of Sarjas with the help of a new ally.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xMFCBTCxoapjy6DYneH8z8EqumQ.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:8",
+        "title": "The Tragedy of the House of Count Arty",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-08-24T00:00:00.000Z",
+        "overview": "Robert returns home alive with those he most wants to protect.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z0or8eeXSZDVkaNaWXlw893hDnw.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:9",
+        "title": "The Empire's Merchants' Guild Council",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-08-31T00:00:00.000Z",
+        "overview": "Ellie auditions for membership in the empire's Merchants' Guild Council.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mKEumiZ4R6IprUI1kkeW4rhqNUh.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:10",
+        "title": "By the Sea",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-09-07T00:00:00.000Z",
+        "overview": "In her drive to expand, Ellie decides to establish a Traitre branch in a harbor city.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5TvVtis2jD6Gj04Vf9yUvqVsWcE.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:11",
+        "title": "False Gold",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-09-14T00:00:00.000Z",
+        "overview": "A counterfeit currency scandal forces Ellie to deal with the remains of her old company, Funnel.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xRKOjpq3MJmpoBZz24ltJF6N1Xx.jpg"
+      },
+      {
+        "id": "tmdb:298831:1:12",
+        "title": "A Livid Lady's Revenge Never Ends",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-09-21T00:00:00.000Z",
+        "overview": "After thwarting Colt's plans, Ellie moves on to the next stage of her revenge.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lt1oAwVniZ7XgaC0qoVQQY6GchI.jpg"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

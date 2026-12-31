@@ -185,12 +185,12 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:335194",
+      "id": "tmdb:208493",
       "type": "series",
       "name": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
-      "background": "https://images.metahub.space/background/large/tt41296506/img",
-      "logo": "https://images.metahub.space/logo/large/tt41296506/img",
+      "background": "https://images.metahub.space/background/large/tt27417996/img",
+      "logo": "https://images.metahub.space/logo/large/tt27417996/img",
       "description": "The second season of Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta. Yuuya’s double life takes a darker turn as he learns to master a newfound power. (Source: Crunchyroll News, edited)",
       "genres": [
         "Action",
@@ -263,20 +263,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:258994",
-      "type": "series",
-      "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
-      "background": "https://images.metahub.space/background/large/tt32550272/img",
-      "logo": "https://images.metahub.space/logo/large/tt32550272/img",
-      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:341099",
       "type": "series",
       "name": "Spirit Circle",
@@ -290,6 +276,20 @@
         "Romance",
         "Sci-Fi",
         "Supernatural"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:258994",
+      "type": "series",
+      "name": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
+      "background": "https://images.metahub.space/background/large/tt32550272/img",
+      "logo": "https://images.metahub.space/logo/large/tt32550272/img",
+      "description": "The second season of Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai. Medaka remains unfazed by Mona’s charms, but winning his heart is no longer just a matter of pride. (Source: Crunchyroll News)",
+      "genres": [
+        "Comedy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -340,15 +340,17 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:297438",
+      "id": "tmdb:298802",
       "type": "series",
-      "name": "Akane-banashi Season 2",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
-      "background": "https://images.metahub.space/background/large/tt38797595/img",
-      "logo": "https://images.metahub.space/logo/large/tt38797595/img",
-      "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
+      "name": "Bride of the Barrier Master",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+      "background": "https://images.metahub.space/background/large/tt43577911/img",
+      "logo": "https://images.metahub.space/logo/large/tt43577911/img",
+      "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
       "genres": [
-        "Drama"
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
       "releaseInfo": "2027"
     },
@@ -368,17 +370,15 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:67628",
+      "id": "tmdb:297438",
       "type": "series",
-      "name": "Bride of the Barrier Master",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
-      "background": "https://images.metahub.space/background/large/tt5915166/img",
-      "logo": "https://images.metahub.space/logo/large/tt5915166/img",
-      "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
+      "name": "Akane-banashi Season 2",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+      "background": "https://images.metahub.space/background/large/tt38797595/img",
+      "logo": "https://images.metahub.space/logo/large/tt38797595/img",
+      "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance"
+        "Drama"
       ],
       "releaseInfo": "2027"
     },
@@ -477,7 +477,8 @@
       "type": "series",
       "name": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-      "background": "https://i.ytimg.com/vi/FTug94f5v68/maxresdefault.jpg",
+      "background": "https://images.metahub.space/background/large/tt48281893/img",
+      "logo": "https://images.metahub.space/logo/large/tt48281893/img",
       "description": "After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel. If she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..! Will Celine be able to find \"peaceful happiness\"? A fantasy love story about a reincarnation in another world where she is loved too much by a Yandere. (Source: Pocket Comics)",
       "genres": [
         "Fantasy",
@@ -502,20 +503,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:339929",
-      "type": "series",
-      "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
-      "background": "https://images.metahub.space/background/large/tt50018454/img",
-      "logo": "https://images.metahub.space/logo/large/tt50018454/img",
-      "description": "Sequel series to BanG Dream! Ave Mujica: prima aurora.",
-      "genres": [
-        "Drama",
-        "Music"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:238843",
       "type": "series",
       "name": "The Fable Season 2",
@@ -529,6 +516,20 @@
         "Drama",
         "Romance",
         "Thriller"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tmdb:339929",
+      "type": "series",
+      "name": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
+      "background": "https://images.metahub.space/background/large/tt50018454/img",
+      "logo": "https://images.metahub.space/logo/large/tt50018454/img",
+      "description": "Sequel series to BanG Dream! Ave Mujica: prima aurora.",
+      "genres": [
+        "Drama",
+        "Music"
       ],
       "releaseInfo": "2027"
     },
@@ -662,7 +663,8 @@
       "type": "series",
       "name": "Multi-mind Mayhem",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
-      "background": "https://i.ytimg.com/vi/JErqdAL_lgk/maxresdefault.jpg",
+      "background": "https://images.metahub.space/background/large/tt48277224/img",
+      "logo": "https://images.metahub.space/logo/large/tt48277224/img",
       "description": "Bard, heir to Count Cornelius, has an unusual secret: his body houses two other souls! One is a Sengoku-era warrior with a knack for battle and business, while the other is a modern-day otaku armed with knowledge from his own world. With three minds sharing one body, Bard has everything he needs to become a powerful ruler and formidable fighter. But just how far can this unlikely trio go? (Source: Crunchyroll)",
       "genres": [
         "Action",
@@ -686,12 +688,12 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "tmdb:67628",
+      "id": "tmdb:310112",
       "type": "series",
       "name": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
-      "background": "https://images.metahub.space/background/large/tt5915166/img",
-      "logo": "https://images.metahub.space/logo/large/tt5915166/img",
+      "background": "https://images.metahub.space/background/large/tt49320202/img",
+      "logo": "https://images.metahub.space/logo/large/tt49320202/img",
       "description": "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins... (Source: MANGA UP!) Note: Streamed three days in advance of the TV broadcast on Prime Video beginning January 5th, 2027. Regular broadcasting began on January 8th, 2027.",
       "genres": [
         "Adventure",

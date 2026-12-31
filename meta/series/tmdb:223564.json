@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "id": "tmdb:223564",
+    "imdb_id": "tt28919914",
+    "type": "series",
+    "name": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
+    "poster": "https://image.tmdb.org/t/p/w780/wr3mS1pifbUVLgCloqf1B9QwZ4E.jpg",
+    "background": "https://image.tmdb.org/t/p/original/shXdGFZIEaSmiOkVW2BeEaPihuA.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt28919914/img",
+    "description": "Rentaro Aijo was rejected 100 times in middle school. He visits a shrine and prays for better luck in high school. The God of Love appears and promises that he'll soon meet 100 people he's destined to date. But there's a catch—once destiny introduces someone to him, the two must happily love each other. If they don't, they'll die. What will befall Rentaro and his 100 girlfriends in high school?",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2023",
+    "imdbRating": "8.3",
+    "cast": [
+      "Wataru Katoh",
+      "Kaede Hondo",
+      "Miyu Tomita",
+      "Maria Naganawa",
+      "Asami Seto",
+      "Ayaka Asai",
+      "Shigeru Chiba"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:223564:1:1",
+        "title": "The 2 Girlfriends Who Really, Really, Really Love You (98 To Go)",
+        "season": 1,
+        "episode": 1,
+        "released": "2023-10-08T00:00:00.000Z",
+        "overview": "Aijo Rentaro has faced 100 rejections in life, and when he goes to a matchmaking shrine to pray for love, he finds that he will get more than he ever bargained for in high school.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7czlU4yZTGaYGaBK1TyQxaak7nz.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:2",
+        "title": "First Kiss",
+        "season": 1,
+        "episode": 2,
+        "released": "2023-10-15T00:00:00.000Z",
+        "overview": "Hakari and Karane learn that Rentaro hasn't had his first kiss yet. They may both be his girlfriends, but they still want his first kiss for themselves!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8OhHXcb7HJw1Z2BANJGZW1vJN98.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:3",
+        "title": "The Quiet Princess, the Knight, and the Samurai",
+        "season": 1,
+        "episode": 3,
+        "released": "2023-10-22T00:00:00.000Z",
+        "overview": "Rentaro has encountered his third soulmate: the shy and smol Yoshimoto Shizuka. How will he get her to open up to him and, more importantly, how will he choose to deal with her?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pX8ElXIZHyQLbgA4HOjMWiDZDDq.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:4",
+        "title": "Just When You Think It's a Hanky-Panky Episode",
+        "season": 1,
+        "episode": 4,
+        "released": "2023-10-29T00:00:00.000Z",
+        "overview": "Rentaro has a plan to break the ice between Hakari, Karane, and Shizuka, and it involves laughter and Old Maid. But things take a turn for the unexpected.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1BkvKJB0cQGNNxoIGtyfR24dhr7.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:5",
+        "title": "The Hyper-Efficient Girl",
+        "season": 1,
+        "episode": 5,
+        "released": "2023-11-05T00:00:00.000Z",
+        "overview": "Rentaro encounters the smartest student in school, Eiai Nano, and it turns out she's a soulmate, too! However, her extreme rationality leads him to question whether they really are meant for each other.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/d11ozhBG09YrQakGAw8mbA9Fs7S.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:6",
+        "title": "Everyone's Favorite: The Swimsuit Episode",
+        "season": 1,
+        "episode": 6,
+        "released": "2023-11-12T00:00:00.000Z",
+        "overview": "Rentaro and the girls hit the newly opened water park at Hakari's suggestion, but Karane appears to have come down with a mysterious chill. Will the gang really get to enjoy their day out at the pool?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bEGda6rYMChclgiIiUfYAsxuPrP.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:7",
+        "title": "Saying Hello to the Chemistry Girl",
+        "season": 1,
+        "episode": 7,
+        "released": "2023-11-19T00:00:00.000Z",
+        "overview": "Rentaro locks eyes with another soulmate: a beautiful girl in the Chemistry Lab. But when he visits the lab the next day, he instead finds a pint-sized bundle of energy who is... obsessed with drugs?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6cxCrb8hdk5K59y1P2t2uediiNb.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:8",
+        "title": "Kiss Zombie Panic",
+        "season": 1,
+        "episode": 8,
+        "released": "2023-11-26T00:00:00.000Z",
+        "overview": "Under attack from the kiss zombies, can Rentaro and Kusuri figure out a way to turn them back to normal? Or are they doomed to smooch forever?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fgKVGiAmu7s7ISb1zazCJCsehxj.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:9",
+        "title": "The Holy War of Love and Soul",
+        "season": 1,
+        "episode": 9,
+        "released": "2023-12-03T00:00:00.000Z",
+        "overview": "The gang has a day out at a flower park on Hakari's suggestion. Little did they know that she did it for a reason.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/38g8ajL1Goyvrgzum8MA7n5v8pR.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:10",
+        "title": "Love Mission: Impossible",
+        "season": 1,
+        "episode": 10,
+        "released": "2023-12-10T00:00:00.000Z",
+        "overview": "The Rentaro Family gears up to raid the Hanazono mansion to get Hakari out.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zNPw1CAtLs2ypyJhLiFQxZZK6de.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:11",
+        "title": "Even If It Kills Me",
+        "season": 1,
+        "episode": 11,
+        "released": "2023-12-17T00:00:00.000Z",
+        "overview": "Hahari may have been blinded by love, but Hakari's happiness remains her number one priority. How can Rentaro convince her that his love is real?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r3QLxukT6epv273G45R4QW2ludW.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:12",
+        "title": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You (94 to Go)",
+        "season": 1,
+        "episode": 12,
+        "released": "2023-12-24T00:00:00.000Z",
+        "overview": "How will the gang adjust to the newest girlfriend, and what shenanigans will she bring into play during this sleepover?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oOh36MUXeK0hKx0VIwU5Oga6vEj.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:13",
+        "title": "Her Name.",
+        "season": 1,
+        "episode": 13,
+        "released": "2025-01-12T00:00:00.000Z",
+        "overview": "Season 2 begins, and the gap between the seasons means the girlfriends are immediately faced with a crisis. Rentaro, meanwhile, happens to run into a very hungry girl...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2EiJ7kOcuGef855BDBVkO3vufZP.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:14",
+        "title": "The Beginning and the End! Food Fight Festival!",
+        "season": 1,
+        "episode": 14,
+        "released": "2025-01-19T00:00:00.000Z",
+        "overview": "The food fight festival is here, and the Rentaro Family moves out in order to win the special gelato for themselves. Will they be successful?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rvHwgt09xvvVhE5wYUQ3N4KWjMO.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:15",
+        "title": "What Does the Maid See?",
+        "season": 1,
+        "episode": 15,
+        "released": "2025-01-26T00:00:00.000Z",
+        "overview": "Hakari laments the change in her once dignified mother. Meanwhile, Hahari's maid piques the gang's curiosity.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gA53UM17LCUmHgLSHBeXU9NYQ51.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:16",
+        "title": "Super Soaked Maid Party",
+        "season": 1,
+        "episode": 16,
+        "released": "2025-02-02T00:00:00.000Z",
+        "overview": "Only one way to welcome a maid into the crew: everyone changes into maid outfits and has a shootout!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6KeQQjJLqt8U8gZqtFuU9SCo4OB.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:17",
+        "title": "Most Athletes Are Masochists",
+        "season": 1,
+        "episode": 17,
+        "released": "2025-02-09T00:00:00.000Z",
+        "overview": "While the girlfriends are forced to work out, Rentaro runs into a girl who punishes herself for other reasons.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9g0iXAeiW9d7xB58culQDQbHHwQ.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:18",
+        "title": "A Homerun Promise",
+        "season": 1,
+        "episode": 18,
+        "released": "2025-02-16T00:00:00.000Z",
+        "overview": "It's time for the big game. Will the Rentaro Family win and ensure the baseball team's survival?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z2awfGnzNGbzS68PnkgW3Fnae8A.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:19",
+        "title": "Karaoke Crisis",
+        "season": 1,
+        "episode": 19,
+        "released": "2025-02-23T00:00:00.000Z",
+        "overview": "The gang goes to karaoke! But how will Shizuka manage?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Ia7TAY56RGinJZvbckwNqJvMur.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:20",
+        "title": "The Beautiful and the Bold",
+        "season": 1,
+        "episode": 20,
+        "released": "2025-03-02T00:00:00.000Z",
+        "overview": "Mimimi and Nano face off in a Beauty Search contest to determine who'll be exiled from the Rentaro Family.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rtMHTfoSCyik09ovm6B6ye0VLbo.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:21",
+        "title": "The World Hair Only Grows",
+        "season": 1,
+        "episode": 21,
+        "released": "2025-03-09T00:00:00.000Z",
+        "overview": "With Rentaro still shaved from the beauty search, the gang decide to show solidarity...to disastrous results.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lk44OOkzFnL08PeECaZ07XV6Og3.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:22",
+        "title": "Peekaboy-Meets-Girl",
+        "season": 1,
+        "episode": 22,
+        "released": "2025-03-16T00:00:00.000Z",
+        "overview": "Kakure Meme is an extremely shy girl who wishes to live life as a no-name background character. Will she succeed?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kSV5XQvZn670hnkiSZ9k7nISBEF.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:23",
+        "title": "Tsundere Lost",
+        "season": 1,
+        "episode": 23,
+        "released": "2025-03-23T00:00:00.000Z",
+        "overview": "Karane becomes increasingly worried at her inability to be sincere and express her feelings. What will she do?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Arg2ghYv1ZPM5VDCUWyzJXs3X6x.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:24",
+        "title": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You (89 to Go)",
+        "season": 1,
+        "episode": 24,
+        "released": "2025-03-30T00:00:00.000Z",
+        "overview": "Rentaro has come up with a convoluted plan to get Karane's tsundere back. Will it work out?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ywSyu9pqxSmCmLOW38X7MQ4nDq7.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:25",
+        "title": "Cousin and Girlfriend",
+        "season": 1,
+        "episode": 25,
+        "released": "2026-07-05T00:00:00.000Z",
+        "overview": "A reporter asks about love at the shopping mall where Rentaro and some of the girls are.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fQAf1KBBcuLQZ7hpAJZ1ByGCgHp.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:26",
+        "title": "Chiyo's Family Coaching",
+        "season": 1,
+        "episode": 26,
+        "released": "2026-07-12T00:00:00.000Z",
+        "overview": "Rentaro introduces his new girlfriend to the family as always, but she's shocked by the state of affairs.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ml5XVY8MJpbsZkvKWwopsEaAnOg.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:27",
+        "title": "The Japanese Teacher Has Blonde Hair",
+        "season": 1,
+        "episode": 27,
+        "released": "2026-07-19T00:00:00.000Z",
+        "overview": "The new Japanese teacher seems obsessed... with the United States?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8RwyJqf6QgmPLnhOzLGk9Nf0xOD.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:28",
+        "title": "The Rentaro Family Idol Legend",
+        "season": 1,
+        "episode": 28,
+        "released": "2026-07-26T00:00:00.000Z",
+        "overview": "The Rentaro Family has to take the stage at the school fest as pinch-hitters. Can they really pull this off?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ktPfoE9dKbABhYXV6DqtCgtkVHz.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:29",
+        "title": "Yasashiki-san's Gardening Club Tour",
+        "season": 1,
+        "episode": 29,
+        "released": "2026-08-02T00:00:00.000Z",
+        "overview": "Rentaro gets the idea to gift flower crowns to his girlfriends, and who better to ask than the gardening club?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3FX3NOSeyDY7vwF0CTwr8XL4qFp.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:30",
+        "title": "Momiji-chan's Squishy Festival",
+        "season": 1,
+        "episode": 30,
+        "released": "2026-08-09T00:00:00.000Z",
+        "overview": "Rentaro seeks out a rumored masseuse to help his surely exhausted girlfriends.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ebAdnF58s2fBN5OOhfH0JFYe00P.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:31",
+        "title": "Thumbelinano and the Kusurivanian Family",
+        "season": 1,
+        "episode": 31,
+        "released": "2026-08-16T00:00:00.000Z",
+        "overview": "Nano is nano-fied for a day, and Rentaro is summoned by Kusuri's dad to explain himself.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b1EaR6ocUZ4dhWfHT47R5ptAxvL.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:32",
+        "title": "Kusuri-Senpai's Grandmother",
+        "season": 1,
+        "episode": 32,
+        "released": "2026-08-23T00:00:00.000Z",
+        "overview": "While visiting Kusuri's home, Rentaro feels the sparks fly with her grandmother! Is this really going to fly?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bOgSk2w23gi83BsOpIcukXJXCBl.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:33",
+        "title": "Hardcore Hot Springs Hopping with a Chance of Heaven",
+        "season": 1,
+        "episode": 33,
+        "released": "2026-08-30T00:00:00.000Z",
+        "overview": "The Rentaro Family gets a special invite to a new relaxation facility, but the trip is anything but relaxing!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pTrxnWD1mlhzyWAi6QKS7Cyn8jE.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:34",
+        "title": "The Rise and Fall of the Proud Girlfriend",
+        "season": 1,
+        "episode": 34,
+        "released": "2026-09-06T00:00:00.000Z",
+        "overview": "Rentaro introduces the gallant Kishika to the family, and she breaks the ice in the way only she knows.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iWO10zpHsyRrJUnQwINmkNjvh9a.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:35",
+        "title": "Of Children, Adults, Ladies, and Mothers",
+        "season": 1,
+        "episode": 35,
+        "released": "2026-09-13T00:00:00.000Z",
+        "overview": "Rentaro invites Hahari out on a very special date to grant one of her wishes.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lU8apQZzMI9gW8AFgBSSAGIeKUp.jpg"
+      },
+      {
+        "id": "tmdb:223564:1:36",
+        "title": "The 17 Girlfriends Who I Really, Really, Really, Really, REALLY Love (83 to Go)",
+        "season": 1,
+        "episode": 36,
+        "released": "2026-09-20T00:00:00.000Z",
+        "overview": "Rentaro has decided to confront Shizuka's mother. Will he be able to change her ways?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nDO4mqflewxSh6q3Ed76nEzVutW.jpg"
+      },
+      {
+        "id": "tmdb:223564:3:1",
+        "title": "Episode 1",
+        "season": 3,
+        "episode": 1,
+        "released": "2026-07-05T00:00:00.000Z",
+        "overview": "The third season of Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo."
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}
