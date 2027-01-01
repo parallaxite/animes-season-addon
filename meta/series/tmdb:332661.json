@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "id": "tmdb:332661",
+    "type": "series",
+    "name": "Maiden Blood",
+    "poster": "https://image.tmdb.org/t/p/w780/oBrf9LSmeaRsgbzOkNpLdzt6ilR.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/215791-ZXyqFQZqYYAR.jpg",
+    "description": "Armageddon has overturned the world's destiny, where an Evil God has risen after gaining power from the ego of humans who feared death. As a result, eight billion people were sacrificed, leaving only a handful of survivors to exist merely as playthings for the god in a world shrouded in eternal darkness. In this twisted world where logic is gone, human blood has become everything—from currency and fuel to a forbidden weapon forged by sorcerers to eradicate demons.\n\nEva and Epica are a pair of sisters bound by a tragic fate in the midst of this apocalypse. The younger sister, Epica, is the ultimate blood-battle human who has lost her soul, while the older sister, Eva, was born unable to walk. However, only Eva's blood can awaken Epica's power to fight against the demons that have defiled the world.",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Animation"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Yukari Anzai",
+      "Iori Saeki"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:332661:1:1",
+        "title": "TBA",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:332661:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "Armageddon—the final war between good and evil, fought at the end of the world. Its destined outcome was overturned. “I don’t want to die.” That desperate wish, that hopeless human ego, gave power to the Evil God. Eight billion human beings were offered as sacrifices, and only a handful were allowed to survive, doomed to be toyed with and tormented as playthings of the Evil God. Since the dawn of the universe, the Frashokereti—the Renewal of the World—has been repeated countless times. But here, for the first time, it has failed. The sun will rise no more. In a world where the very laws of nature have gone mad, there is only one thing of value: human blood. Blood is currency. Blood is fuel. Blood is—a weapon. After countless sacrifices, the mages devised a single ritual: a forbidden art that transforms a girl’s blood into a blade capable of destroying demons. Turn blood into a weapon. Turn life into a weapon. Turn humanity itself into the final weapon against the demons. The chosen… the survivors… the strongest, cursed blood warriors. Blood warriors. The younger sister, Epica, is the strongest blood warrior, her soul stolen away. The elder sister, Eva, has been unable to walk since birth. And yet, in this entire world, only one thing can awaken Epica’s sleeping power: Eva’s blood. Eva and Epica. Sisters bound by fate in the darkness of the end of the world. To the demons who have defiled this world—with that blood… f×cking kill them all! (Source: Pony Canyon)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

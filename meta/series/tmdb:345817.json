@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "id": "tmdb:345817",
+    "imdb_id": "tt53529048",
+    "type": "series",
+    "name": "Digimon Crest Azul",
+    "poster": "https://image.tmdb.org/t/p/w780/b0it9p8FwmDKNgVPfGnisOOC5oG.jpg",
+    "background": "https://i.ytimg.com/vi/LWJ9SWEHaZ4/maxresdefault.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt53529048/img",
+    "description": "Mysterious transfer student Aochika Utsugi and his partner Digimon, Doppelmon, arrive at the Tsukuyomi Private Tamer Academy, a prestigious elite school established by the Four Great Noble Houses—four chosen lineages possessing Crests that evolve Digimon—where talented boys and girls hone their skills alongside their partner Digimon. Aochika and Doppelmon aim to become the top: \"the first star\" of Tsukuyomi Private Tamer Academy alongside their new companions—Kasumi Shidare, Oboro Tsuji, Yamame Yukishiro of Knight Dorm and their partner Digimon. However, Aochika has a secret: He possesses a fifth Crest that does not belong to any of the Four Great Noble Houses. Why do the Crests cause Digimon to evolve? What secrets do Aochika, Doppelmon, and the Academy hold?",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Kids"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Reiji Kawashima",
+      "Marina Inoue",
+      "Shion Wakayama",
+      "Saori Hayami"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:345817:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-04-04T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

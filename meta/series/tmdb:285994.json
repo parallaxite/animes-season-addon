@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "id": "tmdb:285994",
+    "type": "series",
+    "name": "Witch and Mercenary",
+    "poster": "https://image.tmdb.org/t/p/w780/meqLzwMx2NhUC0IVJavpvmvpTc5.jpg",
+    "background": "https://image.tmdb.org/t/p/original/bnTxDCDgQndN82TjC2gQYUi98k5.jpg",
+    "description": "Nothing in this world is more dangerous than a witch. The epitome of fear and terror, they can summon floods on a whim, conjure balls of fire out of the air, or even destroy entire countries overnight. Incur their wrath, and no one is safe. At least, that’s what everyone thinks, and it’s the very reason they all want Siasha dead. After yet another violent battle for her life, she teams up with Zig, a mercenary, and they depart for unknown lands to find somewhere she can live in peace. But is the pair any match for the lost magic and vicious monstrosities that lie ahead? (Source: Seven Seas Entertainment)",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [],
+    "videos": [
+      {
+        "id": "tmdb:285994:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:285994:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "Nothing in this world is more dangerous than a witch. The epitome of fear and terror, they can summon floods on a whim, conjure balls of fire out of the air, or even destroy entire countries overnight. Incur their wrath, and no one is safe. At least, that’s what everyone thinks, and it’s the very reason they all want Siasha dead. After yet another violent battle for her life, she teams up with Zig, a mercenary, and they depart for unknown lands to find somewhere she can live in peace. But is the pair any match for the lost magic and vicious monstrosities that lie ahead? (Source: Seven Seas Entertainment)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

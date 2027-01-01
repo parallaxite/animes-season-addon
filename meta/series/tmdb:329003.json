@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tmdb:329003",
+    "imdb_id": "tt48883525",
+    "type": "series",
+    "name": "The Greatest Magicmaster's Retirement Plan",
+    "poster": "https://image.tmdb.org/t/p/w780/2ShiaS9REJFC9yGXQ8butZnwXr.jpg",
+    "background": "https://i.ytimg.com/vi/nEnxKwK3UlY/maxresdefault.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48883525/img",
+    "description": "In a world where the Fiends run rampant, the young prodigy Magicmaster Alus Reigin has defeated more Fiends and reclaimed more of humanity's lost territory than anyone else alive. He requests retirement from military service at age 16. But due to the twists and turns of fate surrounding his status as the No. 1 Magicmaster in the nation—the top Magicmaster out of more than 100,000—he ends up as a student at a special magical institute, hiding his identity and training his successors – a pair of beautiful Magicmaster girls. Not to mention continuing to defeat Fiends in secret.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Yuto Uemura",
+      "Yui Ogura",
+      "Eri Yukimura",
+      "Yuuki Kuwahara"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:329003:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:329003:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "In a world where the Fiends run rampant... Magicmaster Alus Reigin, the young prodigy that has defeated more Fiends and reclaimed more of humanity’s lost territory than anyone else alive, requests retirement from military service at age 16. But due to the twists and turns of fate surrounding his status as the No. 1 Magicmaster in the nation—the top Magicmaster out of more than 100,000—he ends up as a student at a special magical institute, hiding his identity and training his successors – a pair of beautiful Magicmaster girls! Not to mention continuing to defeat Fiends in secret... Get ready—the epic adventure of the Greatest Magicmaster Alus Reigin begins now! (Source: J-Novel)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

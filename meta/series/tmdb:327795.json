@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "tmdb:327795",
+    "imdb_id": "tt43652924",
+    "type": "series",
+    "name": "Seven Sleeping Beauties",
+    "poster": "https://image.tmdb.org/t/p/w780/fxCcvFnL93IJO5i1L0fggo3T1LD.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213929-XrVtjJR4TDuY.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt43652924/img",
+    "description": "A wandering prince set off to break an ancient curse bewitching the Kingdom of Amaryllis by waking up its princess with a kiss of true love. However, nobody told him there were 7 princesses to kiss and he must now take responsibility by living with them while they find out why the people of Amaryllis are unable to wake up. Will they reach a happily ever after?",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Aya Yamane",
+      "Yoshino Aoyama",
+      "Miku Ito",
+      "Ayasa Ito",
+      "Kana Ichinose",
+      "Fuka Izumi",
+      "Rina Kawaguchi",
+      "Toshiki Kumagai"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:327795:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:327795:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "I want to wake up the princess who was put to sleep by a witch's curse… but there are seven of them! So it seems that I have to kiss...... seven girls! Now the princesses are awake, but the other people in the kingdom are still asleep...... Why? Is there more to breaking the curse than just a kiss or am I still missing something......? Alec is the third prince of Rudbekia who wants to save the kingdom of Amaryllis and its seven princesses. In a country where only they are awake, they must work together to save everyone from the curse! (Source: Kodansha, translated)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

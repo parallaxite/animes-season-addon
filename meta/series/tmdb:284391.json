@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "tmdb:284391",
+    "imdb_id": "tt48883837",
+    "type": "series",
+    "name": "Fall in Love, You False Angels",
+    "poster": "https://image.tmdb.org/t/p/w780/1ygLARp1sHaaGEYyeGAcu8L02kr.jpg",
+    "background": "https://i.ytimg.com/vi/BFdqj12XJIc/maxresdefault.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48883837/img",
+    "description": "At school, Otogi Katsura is known as the \"Heartthrob Angel\" — a beautiful, talented, and perfect girl. Toki Ninomae is equally renowned as the school's handsome heartthrob. Beneath their flawless exteriors, both hide a different true nature, and a romantic comedy unfolds as the two grow closer while keeping each other's secrets.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Nao Ojika",
+      "Taito Ban"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:284391:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:284391:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "All sugar, no spice, and everything nice… that's the impression the beautiful first-year high schooler and \"heartthrob angel\" class president Otogi Katsura gives to those around her. In reality, Otogi is brash, assertive, and has no problem calling out a jerk when she sees one—the complete opposite of her soft spoken vice presidential counterpart, the equally beautiful and seemingly perfect Toki Ninomae. One day, when a group of boys try to hit on her at the train station, Otogi doesn't hold back and gives them a piece of her mind—and, to her surprise, Toki enjoys seeing this side of her. Not only that, it turns out the seemingly polite, put-together vice president has a hidden side of his own… and Otogi now finds him more attractive than ever! Now \"partners-in-crime,\" Otogi and Toki agree to keep their hidden sides a secret from the rest of their classmates—but could this shared, dark secret also bring them closer together…?! (Source: Kodansha USA)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

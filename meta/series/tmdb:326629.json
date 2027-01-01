@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tmdb:326629",
+    "imdb_id": "tt49563023",
+    "type": "series",
+    "name": "LONA",
+    "poster": "https://image.tmdb.org/t/p/w780/65JI5ZwApvw9Tn54nQYh4tZiMNm.jpg",
+    "background": "https://image.tmdb.org/t/p/original/wx4BgBXCqjJQs9GUE0CJIIDQC1G.jpg",
+    "description": "A broken world in the not-so distant future. Humanity is facing a new incident. The government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead.",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Minako Kotobuki",
+      "Anna Nagase",
+      "Fuka Izumi",
+      "Hirofumi Nojima",
+      "Cho",
+      "Shoya Chiba",
+      "Junichi Suwabe",
+      "Asaki Yuikawa"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:326629:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:326629:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "A broken world in the not-so distant future. Humanity is facing a new incident. \"We’re being attacked by humans who should be dead.\" The government has decided to request a specialized organization to deal with this situation. The Laboratory of Optics and Neural Analysis, commonly known as \"LONA.\" Researcher Ao and her apprentice Sango will try to get to the bottom of the mystery by analyzing the brains of the dead. What do people think of, and what do they leave behind before they die? Countless memories engraved in the neural circuits. What did they see in those deep depths? (Source: LONA Official Site)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

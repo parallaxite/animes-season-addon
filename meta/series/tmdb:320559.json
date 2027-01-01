@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "id": "tmdb:320559",
+    "imdb_id": "tt42666979",
+    "type": "series",
+    "name": "Antiquarian Bookshop Biblia's Case Files",
+    "poster": "https://image.tmdb.org/t/p/w780/f7SHvZi3pQuV9OVw54Ibi7wAUUs.jpg",
+    "background": "https://wsrv.nl/?url=https%3A%2F%2Fs4.anilist.co%2Ffile%2Fanilistcdn%2Fmedia%2Fanime%2Fcover%2Flarge%2Fbx208369-rQlTQ6DxKOEu.png&w=1920&h=1080&fit=contain&bg=0b0d14",
+    "logo": "https://images.metahub.space/logo/large/tt42666979/img",
+    "description": "Shioriko Shinokawa is the proprietor of Biblia Antiquarian Bookshop, her sidekick Daisuke Goura, her lanky gofer and protector, has trouble reading books; they make him dizzy. Shioriko is demure and introverted, an expert on vintage books, a great storyteller, and of course, a lover of books; she also has amazing powers of logical deduction, and can solve big mysteries from the smallest of clues. The unlikely pair join forces to unravel secrets and hidden meanings to help people looking for answers, and the true answers are never what they expect.",
+    "genres": [
+      "Animation",
+      "Mystery",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Riko Akechi",
+      "Shunsuke Takeuchi",
+      "Reo Osanai",
+      "Wataru Takagi",
+      "Yohei Azakami",
+      "Saeko Kamijo"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:320559:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:320559:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "Ishidaira is a delinquent who visited the library for the first time since elementary school. But then, he was pointed out by Hayasameru and Shirai, who works at the library, that he has not returned a book that he borrowed ten years ago. A manga about how Ishidaira went from trying to borrow a book from a library to working there instead. (Source: Kodansha, translated)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

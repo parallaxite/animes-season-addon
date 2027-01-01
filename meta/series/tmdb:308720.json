@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "id": "tmdb:308720",
+    "imdb_id": "tt42656759",
+    "type": "series",
+    "name": "Kindergarten Wars",
+    "poster": "https://image.tmdb.org/t/p/w780/yJqbFO5OHFqh1D7Bw3wCljvAzbM.jpg",
+    "background": "https://image.tmdb.org/t/p/original/6i09tmZDZ4vwnA5c69eN3G0RPpR.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt42656759/img",
+    "description": "Welcome to Kindergarten Noir, an exclusive school catering to children of the global elite. Rita, one of the teachers, has been on the hunt for a boyfriend but has had absolutely zero luck so far. One day, an assassin comes after one of the children...and he’s totally dreamy?! Dive into this action-packed rom-com as it unfolds inside the world’s “safest” kindergarten!",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Atsumi Tanezaki",
+      "Kentaro Kumagai",
+      "Hitomi Ohwada",
+      "Satoshi Hino",
+      "Mariya Ise"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:308720:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-04-10T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "id": "tmdb:231873",
+    "imdb_id": "tt31976125",
+    "type": "series",
+    "name": "Oblivion Battery",
+    "poster": "https://image.tmdb.org/t/p/w780/f3omqdSksi5RSLCvkqAKbX8WLrm.jpg",
+    "background": "https://image.tmdb.org/t/p/original/rP7lxtP4BE0LqCG4nW9TDZfyP7B.jpg",
+    "description": "Star pitcher Haruka Kiyomine and skilled catcher Kei Kaname were an unstoppable duo—until Kei was hit with a curveball: amnesia. Now they have a second chance to play at a no-name high school with a team of past rivals. Can they overcome Kei’s memory loss and rekindle their baseball dreams? With hilarious hijinks and fierce competition, get ready for a strikeout.",
+    "genres": [
+      "Animation",
+      "Drama",
+      "Comedy"
+    ],
+    "releaseInfo": "2024",
+    "imdbRating": "8.2",
+    "cast": [
+      "Toshiki Masuda",
+      "Mamoru Miyano",
+      "Yohei Azakami",
+      "Nobunaga Shimazaki",
+      "Yuki Kaji",
+      "Yoshitaka Yamaya",
+      "Takeo Otsuka",
+      "Mark Ishii"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:231873:1:1",
+        "title": "I'll Make You Remember",
+        "season": 1,
+        "episode": 1,
+        "released": "2024-04-10T00:00:00.000Z",
+        "overview": "Taro Yamada gave up on baseball and enrolls in a high school with no baseball team. But that's where he finds the strongest battery, Haruka Kiyomine and Kei Kaname. Why would they be here? Besides, Kei has amnesia and forgot about baseball.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rDzo46nsY1sYFU0UVryT1pzyzKo.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:2",
+        "title": "Wanna Play Together?",
+        "season": 1,
+        "episode": 2,
+        "released": "2024-04-17T00:00:00.000Z",
+        "overview": "Kei still refuses to play baseball, but Haruka manages to lure him out to do batting practice with a certain offer. Aoi Todo and Shunpei Chihaya, who also gave up baseball like Taro did, can't hide their shock to witness their practice.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mCdosQD9v0fAuyG9ENQTYLyZZWM.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:3",
+        "title": "So What?",
+        "season": 1,
+        "episode": 3,
+        "released": "2024-04-24T00:00:00.000Z",
+        "overview": "To get to know each other, Kei invites Todo and Chihaya to his house. In Kei's room, they find a glove that Haruka has hidden. While each of them faces what they can't let go, the practice game with Teitoku High begins.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/naZua5cgjH1AjbfGu3E6DNmpXWW.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:4",
+        "title": "I Won't Hold Back",
+        "season": 1,
+        "episode": 4,
+        "released": "2024-05-01T00:00:00.000Z",
+        "overview": "Against Teitoku's batters, Haruka pitches an immaculate inning, before Kotesashi's leadoff, Todo, hits a home run on the very first pitch he faces. As everyone holds their breath, the fated showdown between Haruka, Kei, and Kokuto begins!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jqhi6txYiRdnoXbdtcebwSz0U57.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:5",
+        "title": "What Led Us to Quit",
+        "season": 1,
+        "episode": 5,
+        "released": "2024-05-08T00:00:00.000Z",
+        "overview": "After the game, Teitoku's manager suggests that Haruka, Kei, Todo, and Chihaya should transfer to Teitoku. Kei realizes they lost because of him and hopes to send the others off. Todo and Chihaya consider the offer, but what will their answers be?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hHsIWpVTwbAQDcsQn2RBdMMvxay.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:6",
+        "title": "I Do!",
+        "season": 1,
+        "episode": 6,
+        "released": "2024-05-15T00:00:00.000Z",
+        "overview": "As he learns more about the rules and tactics of baseball, Kei decides to set his sights on beating Teitoku in a revenge match. However, Todo is reminded why he quit baseball in the first place.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/orgqPvT9GfXF3yhFwl3loaPhRZw.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:7",
+        "title": "Interesting Guys",
+        "season": 1,
+        "episode": 7,
+        "released": "2024-05-22T00:00:00.000Z",
+        "overview": "Todo volunteers to step down from shortstop due to his yips. But inspired by Kei's words, Todo decides to try practicing throwing to first. However, when his training hits a snag, Haruka says something that could ruin everything.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/epwcTSq3lpPtK1c9BJ3VN5svYD8.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:8",
+        "title": "Baseball in 3D Isn't Really My Thing...",
+        "season": 1,
+        "episode": 8,
+        "released": "2024-06-05T00:00:00.000Z",
+        "overview": "Now that Todo has overcome his yips, the team are now working on improving Kei's skills. But the overwhelming demands make Kei escape to the rooftop, where he meets Tsuchiya Kazuki, an otaku who likes baseball video games, but hates real-life baseball.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2pAQJW5cYMhgt6uyxFpJ7KVc2ty.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:9",
+        "title": "Who Do You Think You're Talking To?",
+        "season": 1,
+        "episode": 9,
+        "released": "2024-06-12T00:00:00.000Z",
+        "overview": "Out of curiosity, the team attempts different methods to try and get Kei's memory to come back, but not a single one seems to work. However, the next day...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/voLCSfjADFbQXzq92oW9n24C5pY.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:10",
+        "title": "Can't Run From Them",
+        "season": 1,
+        "episode": 10,
+        "released": "2024-06-19T00:00:00.000Z",
+        "overview": "The return of the Commander allows Yamada and the team to dream big, but first, they need to gauge where they are at, so a practice game with the semifinalists from the spring tournament is arranged.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mxLm699Ti1GyZc2N4J1odn6GEbG.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:11",
+        "title": "I'm a Liar",
+        "season": 1,
+        "episode": 11,
+        "released": "2024-06-26T00:00:00.000Z",
+        "overview": "Kei's Commander mode comes to an end, and the despondent Kotesashi team allows Hikawa to take the lead. Kei tries to lift the mood of the team, but Chihaya seems to be struggling with a \"wall\" he has to overcome.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2tIhVpttApB6wH6k2tcSFK5tWJf.jpg"
+      },
+      {
+        "id": "tmdb:231873:1:12",
+        "title": "Did You Hate It?",
+        "season": 1,
+        "episode": 12,
+        "released": "2024-07-03T00:00:00.000Z",
+        "overview": "Top of the ninth inning, the hope of coming back from behind rests on Kei at bat. But the former Commander is overwhelmed by fast pitches by Makita. But words from Haruka reminds Kei of something important.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rj62F8Mnn8k1w9xxUGlSn2c0SaV.jpg"
+      },
+      {
+        "id": "tmdb:231873:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:231873:3:1",
+        "title": "Episode 1",
+        "season": 3,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "The second season of Boukyaku Battery (TV)."
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

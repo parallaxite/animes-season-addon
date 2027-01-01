@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "id": "tmdb:313966",
+    "imdb_id": "tt53193662",
+    "type": "series",
+    "name": "Rainy Day Serenade",
+    "poster": "https://image.tmdb.org/t/p/w780/eQmLwPL6mtyVqSzEMFHE4J98uI7.jpg",
+    "background": "https://i.ytimg.com/vi/UoP07Op8NSw/maxresdefault.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt53193662/img",
+    "description": "On rainy days, Hina has dreams about her younger self playing with a mysterious boy in a garden she's never seen before—until, by chance, she stumbles upon the place. There's a young man there, Takaaki, who mistakes Hina for his fiancée Hinako. He whisks her back to what he thinks is her home, where Hina's doppelganger is waiting, and Hina realizes this isn't the Tokyo she left behind but Japan in the year 1907! Is this all a dream or something much stranger?",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Yume Miyamoto",
+      "Takeo Otsuka"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:313966:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:313966:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "On rainy days, Hina has dreams about her younger self playing with a mysterious boy in a garden she's never seen before—until, by chance, she stumbles upon the place. There's a young man there, Takaaki, who mistakes Hina for his fiancée Hinako. He whisks her back to what he thinks is her home, where Hina's doppelganger is waiting, and Hina realizes this isn't the Tokyo she left behind but Japan in the year 1907! Is this all a dream or something much stranger? (Source: Kodansha USA)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

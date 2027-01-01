@@ -4,7 +4,7 @@
     "imdb_id": "tt43691488",
     "type": "series",
     "name": "The Fledgling Demon Lord's Starter Shop",
-    "poster": "https://image.tmdb.org/t/p/w780/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
+    "poster": "https://image.tmdb.org/t/p/w780/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
     "background": "https://image.tmdb.org/t/p/original/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
     "logo": "https://images.metahub.space/logo/large/tt43691488/img",
     "description": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
@@ -23,10 +23,11 @@
     "videos": [
       {
         "id": "tmdb:337733:1:1",
-        "title": "Episode 1",
+        "title": "No Returns?",
         "season": 1,
         "episode": 1,
-        "released": "2027-01-04T00:00:00.000Z"
+        "released": "2027-01-04T00:00:00.000Z",
+        "overview": "The drop in adventurers since the Demon Lord's defeat has put an item shop at risk of going out of business."
       },
       {
         "id": "tmdb:337733:1:2",

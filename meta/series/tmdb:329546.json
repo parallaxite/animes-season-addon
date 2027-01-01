@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "id": "tmdb:329546",
+    "imdb_id": "tt48488469",
+    "type": "series",
+    "name": "Mobile Suit Gundam RG: XARX-ZERO",
+    "poster": "https://image.tmdb.org/t/p/w780/726xIpkPmcpjzVxFtdY0SHXcnzz.jpg",
+    "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/214380-zgj6NrKnH4ut.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt48488469/img",
+    "description": "The three revelations—gravity control, FTL communication, and cognitive materialization—delivered by the Autonomous Interstellar object from another galaxy ushered in an age of unprecedented prosperity, allowing humanity to expand across the entire solar system. Yet less than ten years after its discovery, the Object that had delivered these three revelations suddenly ran rampant, spawning an aggressive, self-proliferating ecosystem. Humanity came to see this unknown ecosystem as the Apocalypse. For three months, humanity fought the Apocalypse to a standstill in orbit above Earth. Forced to abandon the planet, humanity marked that year as A.A1—the first year After Apocalypse. By A.A. 45, children born on the Moon and in space colonies have never known life without the Apocalypse. And on the lunar surface, a boy named Ray Azumi awakens—",
+    "genres": [
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Takeo Otsuka",
+      "Yuichi Nakamura",
+      "Ayane Sakura",
+      "Yui Ishikawa"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:329546:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:329546:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "The three revelations delivered by the Autonomous Interstellar Object from another galaxy ushered in an age of unprecedented prosperity, allowing humanity to expand across the entire solar system. Gravity Control. FTL Communication. Cognitive Materialization. Yet less than ten years after its discovery, the Object that had delivered these three revelations suddenly ran rampant, spawning an aggressive, self-proliferating ecosystem. Humanity came to see this unknown ecosystem as the Apocalypse. For three months, humanity fought the Apocalypse to a standstill in orbit above Earth. Forced to abandon the planet, humanity marked that year as A.A. 1—the first year After Apocalypse. By A.A. 45, children born on the Moon and in space colonies have never known life without the Apocalypse. And on the lunar surface, a boy named Ray Azumi awakens—"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

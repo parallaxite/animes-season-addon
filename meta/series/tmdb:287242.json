@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "id": "tmdb:287242",
+    "type": "series",
+    "name": "The Demons Are Planning Something Good!",
+    "poster": "https://image.tmdb.org/t/p/w780/v6kuyoRjRR8QQKJO2l0p7XV4S5N.jpg",
+    "background": "https://i.ytimg.com/vi/N6N8QLyu6v4/maxresdefault.jpg",
+    "description": "The R&D process for traps is significant, involving extensive logistical work and innovative methods to scathe, maim, and humiliate humans. Follow the Demon Lord's underlings as they devise new ways to strike fear in adventurers.",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [],
+    "videos": [
+      {
+        "id": "tmdb:287242:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:287242:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "While things like slime that melts clothes or tentacle traps may not seem like much to humans, behind each trap of this nature is the blood, sweat, and tears of a demon. Enjoy this comedy story about the struggles of demons that started on Twitter with brand-new short stories. (Source: Yen Press)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

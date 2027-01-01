@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "tmdb:295752",
+    "imdb_id": "tt37542850",
+    "type": "series",
+    "name": "Fate Rewinder",
+    "poster": "https://image.tmdb.org/t/p/w780/oWF7cSFL0brkupuSIxUoG7AP9jD.jpg",
+    "background": "https://image.tmdb.org/t/p/original/407gvxMlVvSrhNkmKtn7sQmvwXx.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt37542850/img",
+    "description": "The series follows Chrono, a 14-year-old boy who is a member of the Space-Time Police Special Forces Unit called a “Rewinder.” The organization uses its “Retry Eye” to save people who have already died, using future knowledge to repeatedly go back in time to get to a future where the victim is alive and well.",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Shou Komura",
+      "Koki Uchiyama",
+      "Kohei Amasaki",
+      "Reina Ueda"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:295752:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:295752:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "The series follows Chrono, a 14-year-old boy who is a member of the Space-Time Police Special Forces Unit called the “Rewinders”. The organization uses its “Retry Eye” to save people who have already died, using future knowledge to repeatedly go back in time to get to a future where the victim is alive and well. (Source: Crunchyroll News, edited)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

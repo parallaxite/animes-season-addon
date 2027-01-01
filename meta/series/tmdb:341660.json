@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "id": "tmdb:341660",
+    "type": "series",
+    "name": "My Crush's Crush",
+    "poster": "https://image.tmdb.org/t/p/w780/ymUgVkHzeZU9LRm475F00FlM5Vx.jpg",
+    "background": "https://image.tmdb.org/t/p/original/xaQSQJtv1j7UId2mYycJjSZaSM4.jpg",
+    "description": "When Sora Akizuki confesses his feelings to Miya Fuwa, he gets rejected outright. As it turns out, she likes Asahi Suzukaze, the president of the mysterious “Clinical Trials Club.” When he joins the club to learn more about Asahi, he discovers that she also has a crush on someone else! Could this chain of crushes get any more complicated…?",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Gakuto Kajiwara",
+      "Nene Hieda",
+      "Haruna Mikawa"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:341660:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

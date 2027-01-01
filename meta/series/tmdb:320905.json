@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "tmdb:320905",
+    "imdb_id": "tt42171190",
+    "type": "series",
+    "name": "KAGURABACHI",
+    "poster": "https://image.tmdb.org/t/p/w780/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
+    "background": "https://image.tmdb.org/t/p/original/fR2wnADwKxS2uWDRxWkJzlfAWdt.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt42171190/img",
+    "description": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
+    "genres": [
+      "Action & Adventure",
+      "Animation",
+      "Sci-Fi & Fantasy"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Taihi Kimura",
+      "Tomokazu Seki",
+      "Katsuyuki Konishi",
+      "Miyari Nemoto",
+      "Miku Ito",
+      "Yuichi Nakamura"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:320905:1:1",
+        "title": "Mission",
+        "season": 1,
+        "episode": 1,
+        "released": "2027-04-03T00:00:00.000Z"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

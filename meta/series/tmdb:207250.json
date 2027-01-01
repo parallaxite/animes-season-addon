@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "id": "tmdb:207250",
+    "imdb_id": "tt21423786",
+    "type": "series",
+    "name": "The Dangers in My Heart",
+    "poster": "https://image.tmdb.org/t/p/w780/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg",
+    "background": "https://image.tmdb.org/t/p/original/31VJnwcy3VOhoqETJEFIO58ZVfF.jpg",
+    "description": "Kyotaro Ichikawa, a boy barely clinging to the bottom rung of his school's social ladder, secretly believes he’s the tortured lead in some psychological thriller. He spends his days dreaming up ways to disrupt his classmates' peaceful lives and pining after Anna Yamada, the class idol. But Kyotaro's not nearly the troubled teen he pretends to be…and it turns out Anna's a bit odd herself!",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "releaseInfo": "2023",
+    "imdbRating": "8.6",
+    "cast": [
+      "Shun Horie",
+      "Hina Youmiya"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:207250:1:1",
+        "title": "I Was Stolen Away",
+        "season": 1,
+        "episode": 1,
+        "released": "2023-04-02T00:00:00.000Z",
+        "overview": "At first glance, he’s just the disturbed boy, and she’s just the popular girl. But people are more than the sum of their parts, as both Kyotaro and Anna are about to discover.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5s4C8FRYuz7XyH1mvoBHpTn9HeY.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:2",
+        "title": "I Died",
+        "season": 1,
+        "episode": 2,
+        "released": "2023-04-09T00:00:00.000Z",
+        "overview": "Despite his misgivings, Kyotaro keeps helping Anna the more they interact. He may be a better person than he believes.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jgC0YaRQHcWOgXlIxrRYzCPlr6G.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:3",
+        "title": "I Want to Hug You",
+        "season": 1,
+        "episode": 3,
+        "released": "2023-04-16T00:00:00.000Z",
+        "overview": "Anna and her friends keep their guard up around the boys; it’s obvious what they want. But Kyotaro’s different. Each brief interaction brings him and Anna closer together.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cXSHDh3gKt7WBliqbggXQbM1p2N.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:4",
+        "title": "I Have a Problem",
+        "season": 1,
+        "episode": 4,
+        "released": "2023-04-23T00:00:00.000Z",
+        "overview": "Like many people his own age, Kyotaro has a tendency to overthink everything. Anna, however? She has her own way of approaching life.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dWRrzoH5tI9Lm5LIfxO4gexAocE.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:5",
+        "title": "We Got Split Up",
+        "season": 1,
+        "episode": 5,
+        "released": "2023-04-30T00:00:00.000Z",
+        "overview": "It’s not like Kyotaro wants to join Anna’s group or anything. But when a certain other classmate tries to join the group, Kyotaro just gets swept up in events. That’s all!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9ureHzRLLPF3zEbfKaIthMB8YDb.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:6",
+        "title": "I Melted It",
+        "season": 1,
+        "episode": 6,
+        "released": "2023-05-07T00:00:00.000Z",
+        "overview": "As Kyotaro wrestles with his feelings, he notices Anna’s been acting differently. Could it be that she—? No, he shouldn’t read too much into it. She’s just being nice. Right?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7qFGFcHkYhmOLM0KYz4TM1Mas6b.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:7",
+        "title": "We Swapped Places",
+        "season": 1,
+        "episode": 7,
+        "released": "2023-05-14T00:00:00.000Z",
+        "overview": "Kyotaro can no longer deny he likes Anna. He tells himself it’s not like he wants to be her boyfriend, but there’s a detail he hasn’t considered: maybe Anna wants him to be.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1JWn133ONdm3sc7Zbvdd036Hban.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:8",
+        "title": "I Had a Dream",
+        "season": 1,
+        "episode": 8,
+        "released": "2023-05-21T00:00:00.000Z",
+        "overview": "Parent-teacher day mortifies Kyotaro. Not only is his mother at school, but she’s bonding with Anna! Things couldn’t get any worse.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nrbBVZoblNqcSQadZckyLr1q4dQ.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:9",
+        "title": "I Hate Yamada",
+        "season": 1,
+        "episode": 9,
+        "released": "2023-05-28T00:00:00.000Z",
+        "overview": "Despite all the hints Anna throws at him, and others beginning to notice, Kyotaro refuses to believe that she could actually like him. He is his own worst enemy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gp0koH3BIAPSLQRsuYkKN3odPSz.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:10",
+        "title": "We Walked Slowly",
+        "season": 1,
+        "episode": 10,
+        "released": "2023-06-04T00:00:00.000Z",
+        "overview": "It’s Japan’s most romantic time of the year, and Kyotaro and Anna are not-on-a-date. Kyotaro is keeping a running tally of all his screw-ups, but Anna is enjoying herself.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xmVuB9IRVhbYpAW5Jq6ma00mhwQ.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:11",
+        "title": "We’re a Bit Alike",
+        "season": 1,
+        "episode": 11,
+        "released": "2023-06-11T00:00:00.000Z",
+        "overview": "Distance separates Kyotaro and Anna, but their thoughts are of each other. However, their budding relationship faces a threat: Haruya still has his eyes set on Anna.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/htpCCMuxrMZc50AoqQfNLaMA1rq.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:12",
+        "title": "I Wanted to Be Seen",
+        "season": 1,
+        "episode": 12,
+        "released": "2023-06-18T00:00:00.000Z",
+        "overview": "Kyotaro didn’t think his cunning plan for New Year’s all the way through. Anna showed up early, and now his sister is trying to be his wingwoman.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/indraODQ51hQcwQjJvSrENnpaEr.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:13",
+        "title": "We're Searching",
+        "season": 1,
+        "episode": 13,
+        "released": "2024-01-07T00:00:00.000Z",
+        "overview": "Anna wants to help Kyotaro since he has a broken arm, but she's unaware of the secret he's keeping from her.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ozZD9bwwz9b0G9MkX8M0QLISO57.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:14",
+        "title": "I'm Growing Up",
+        "season": 1,
+        "episode": 14,
+        "released": "2024-01-14T00:00:00.000Z",
+        "overview": "It's the first time Kyotaro has ever been in Anna's home, so he's naturally left feeling like a bundle of nerves and anxiety.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Yd2yJxYeKbPcOMEp0dnAjmZFB4.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:15",
+        "title": "Yamada and Me",
+        "season": 1,
+        "episode": 15,
+        "released": "2024-01-21T00:00:00.000Z",
+        "overview": "Valentine's Day is a week away, and Kyotaro finds himself roped into making chocolates with Anna and her friends. But complications arise when Moeko claims Kyotaro as her bae.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/thIHmce7csRiFarL4lJHe7R1VTf.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:16",
+        "title": "Yamada Likes…",
+        "season": 1,
+        "episode": 16,
+        "released": "2024-01-28T00:00:00.000Z",
+        "overview": "Valentine's Day chocolates hold a special meaning, and Anna wants to know what they mean to Kyotaro.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/95HAO1ZlUPUu12JoOs7a4U1lysz.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:17",
+        "title": "I Want to Know",
+        "season": 1,
+        "episode": 17,
+        "released": "2024-02-04T00:00:00.000Z",
+        "overview": "Despite all the time Kyotaro has spent with Anna, he discovers that there is so much more he doesn't know about her. More importantly, he realizes he wants to change that.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pzOnIgjJVYAHzAdV1v3hARMW6mi.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:18",
+        "title": "Yamada Likes Me",
+        "season": 1,
+        "episode": 18,
+        "released": "2024-02-11T00:00:00.000Z",
+        "overview": "As the student rep, Kyotaro faces the unenviable task of delivering the graduation speech. Now he'll need a dose of confidence and a little help from Anna to pull it off.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uzCDL6VBBqiSugfS9hY2pOFdp4S.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:19",
+        "title": "We're Overflowing",
+        "season": 1,
+        "episode": 19,
+        "released": "2024-02-18T00:00:00.000Z",
+        "overview": "The implications and meanings of Anna's indirect confession leave Kyotaro reeling. He may not know what will happen next, but he knows he cannot afford to mess this up.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pcER1A0sQtIgaRdYlZkx1yOPTHT.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:20",
+        "title": "We Stayed Up All Night",
+        "season": 1,
+        "episode": 20,
+        "released": "2024-02-25T00:00:00.000Z",
+        "overview": "The school year is ending. With a window of opportunity closing, Kyotaro reaches a decision: if he can make this shot in a basketball game against Anna, he’ll ask her out.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/inlTm8MCIb8m0h9As0i4nPekFFP.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:21",
+        "title": "We Made a Promise",
+        "season": 1,
+        "episode": 21,
+        "released": "2024-03-03T00:00:00.000Z",
+        "overview": "Kyotaro discovers an obsessed fan is spreading rumors online that Anna has a boyfriend. Knowing what that means for both her safety and career, he cannot help but worry.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wc5CUA6ZqJLE5ANKqjdEJ1tpUqe.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:22",
+        "title": "I Want to Be Closer to Yamada",
+        "season": 1,
+        "episode": 22,
+        "released": "2024-03-10T00:00:00.000Z",
+        "overview": "A new school year means a new class and new friends. Unfortunately, it also means new challenges to Kyotaro and Anna's evolving situationship.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qv2WxtCgmLFdldlVKoxXtXBlPJx.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:23",
+        "title": "I Don't Want to Lose",
+        "season": 1,
+        "episode": 23,
+        "released": "2024-03-17T00:00:00.000Z",
+        "overview": "Kyotaro wants nothing to do with the sports festival this year, but all that changes when Sho challenges him to a one-on-one in the cavalry battle.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1P7GdtiF1HaKyyn7PV9CjwLQ98e.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:24",
+        "title": "I Want to Tell Her",
+        "season": 1,
+        "episode": 24,
+        "released": "2024-03-24T00:00:00.000Z",
+        "overview": "The class is excited for the upcoming school trip, except for Anna, who is no longer acting like herself. Kyotaro wonders what it means, not realizing that she made a choice.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Gd8i6MehtWPz7I3g9KsjM2fUAM.jpg"
+      },
+      {
+        "id": "tmdb:207250:1:25",
+        "title": "I, We, Fell in Love",
+        "season": 1,
+        "episode": 25,
+        "released": "2024-03-31T00:00:00.000Z",
+        "overview": "Anna and Kyotaro's bond is teetering between friendship and romance. Perhaps this time the scales will tip and Kyotaro can finally tell Anna the words she wishes to hear.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4nsBHcsRN9wNdOzPHRfzOsHP1O.jpg"
+      },
+      {
+        "id": "tmdb:207250:3:1",
+        "title": "Episode 1",
+        "season": 3,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "Kyoutarou Ichikawa is an introverted boy with an extreme case of eighth-grade syndrome, while Anna Yamada is a cheerful girl popular with everyone in her class. Though they once seemed to belong to completely different worlds, the distance between them gradually narrowed, and they have finally become a couple. However, even after starting to date, they find it difficult to take the next step. Because they care so deeply for each other, they sometimes struggle to understand one another. Ichikawa’s inner turmoil continues as he is swept up in emotions he is experiencing for the first time... (Source: HIDIVE, edited)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

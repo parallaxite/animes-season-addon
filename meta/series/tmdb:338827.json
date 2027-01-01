@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "id": "tmdb:338827",
+    "type": "series",
+    "name": "Happy Kanako's Killer Life",
+    "poster": "https://image.tmdb.org/t/p/w780/btZcKLocyzOVqjFfVBw8FwwlayB.jpg",
+    "background": "https://image.tmdb.org/t/p/original/6uknFBST1o2h8QOlmLKV7Ln4PQm.jpg",
+    "description": "Nishino Kanako sure hates her job, and is only too happy to snag the first new gig that comes her way. She never expected that her interview would be at an agency for contract killers…or that she'd be really, really good at bumping people off! Kanako doesn't have a ton of self-confidence, and adjusting to her new life as an assassin isn't the easiest. Will she ever earn the respect of Sakurai, her prickly but kinda hot new coworker?",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Crime"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Hana Tamegai",
+      "Ryota Suzuki",
+      "Junichi Suwabe"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:338827:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:338827:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "When Kanako accidentally applies to work at an assassination agency, the timid office worker discovers that she has a knack for bumping people off. Will she ever earn the respect of Sakurai, her prickly and kinda hot co-worker–and why is she still having silly workplace problems when she’s employed with hitmen?! This full-color manga is dangerously funny! (Source: Seven Seas Entertainment)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

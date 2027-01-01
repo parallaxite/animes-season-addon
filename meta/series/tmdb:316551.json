@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "id": "tmdb:316551",
+    "imdb_id": "tt41295113",
+    "type": "series",
+    "name": "Battle Spirits [Re] ZEKKAI NO KU",
+    "poster": "https://image.tmdb.org/t/p/w780/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
+    "background": "https://image.tmdb.org/t/p/original/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt41295113/img",
+    "description": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey—and sets history in motion.",
+    "genres": [
+      "Animation",
+      "Kids",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2026",
+    "imdbRating": "6.8",
+    "cast": [
+      "Taichi Kusano",
+      "Daiki Hamano",
+      "Hiro Shimono",
+      "Mariya Ise",
+      "Yasuhiro Mamiya",
+      "Nana Mizuki",
+      "Megu Umezawa",
+      "Akira Ishida"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:316551:1:1",
+        "title": "Unforgiven",
+        "season": 1,
+        "episode": 1,
+        "released": "2026-10-06T00:00:00.000Z",
+        "overview": "Battle Spirits rivals Ku and Ibuki have no idea that the tides of history are shifting around them...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tjUiruiuPAjAw2wqZE4X6QgOgpM.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:2",
+        "title": "The Collector",
+        "season": 1,
+        "episode": 2,
+        "released": "2026-10-13T00:00:00.000Z",
+        "overview": "Ku gets caught up in an assortment of schemes when trying to protect a friend from card hunters.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1v1Ia6uu8qAX6hZ3M9222pP1Oi9.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:3",
+        "title": "The Player",
+        "season": 1,
+        "episode": 3,
+        "released": "2026-10-20T00:00:00.000Z",
+        "overview": "Ku is faced to battle to defend the holy relic of Bashin Temple.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zvYVsPV2NJQb6NBLepLeThxpUkq.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:4",
+        "title": "One Sings, the Other Doesn’t",
+        "season": 1,
+        "episode": 4,
+        "released": "2026-10-27T00:00:00.000Z",
+        "overview": "Shie, a friend of Ku and the children, has a mother that doesn't want her playing Battle Spirits...",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xMXRV0SW7A9JKD1J83wkwbUox7n.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:5",
+        "title": "The Mirror",
+        "season": 1,
+        "episode": 5,
+        "released": "2026-11-03T00:00:00.000Z",
+        "overview": "Ku and Zetsu have a mysterious encounter while trying to deliver the sword.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kkfcRWap0DmPT8HYTzuMYmzlAlw.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:6",
+        "title": "You Only Live Once",
+        "season": 1,
+        "episode": 6,
+        "released": "2026-11-10T00:00:00.000Z",
+        "overview": "Takasugi is out for blood as he battles Zetsu for revenge.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AtkoS6LPHBJJck4wi5XEbn3CRKk.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:7",
+        "title": "To Have and Have Not",
+        "season": 1,
+        "episode": 7,
+        "released": "2026-11-17T00:00:00.000Z",
+        "overview": "After Zetsu and Takasugi's lethal Battle Spirits game, Takasugi's comrades pay Bashin Temple a visit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6Pmd7VTNKrdwFlgGY6cwPI5C0kp.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:8",
+        "title": "Enter the Dragon",
+        "season": 1,
+        "episode": 8,
+        "released": "2026-11-24T00:00:00.000Z",
+        "overview": "Zetsu arrives in Kyotow and encounters old comrades turned enemies and an old enemy turned ally.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wwRuN0vXiAPuJvwMXI8DgBgmCl1.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:9",
+        "title": "The Sword of Doom",
+        "season": 1,
+        "episode": 9,
+        "released": "2026-12-01T00:00:00.000Z",
+        "overview": "Ku arrives in Kyotow, searching for Zetsu amidst and increasingly tense political situation.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1R2AJ72q8spmZNtjyASXqG26bMQ.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:10",
+        "title": "Now, Voyager",
+        "season": 1,
+        "episode": 10,
+        "released": "2026-12-15T00:00:00.000Z",
+        "overview": "Ku's attempts to follow Zetsu are met with rejection, resulting in a duel with Sakamoto to prove his resolve.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kBi3MGsFINsWHc61MsippPYJ9OC.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:11",
+        "title": "Before the Revolution",
+        "season": 1,
+        "episode": 11,
+        "released": "2026-12-22T00:00:00.000Z",
+        "overview": "As the Sat-Cho alliance threatens the shogun, Ku and Zetsu try to convince Sakamoto to intervene.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3AIkKfzHOBUrcUl8QARHdYWohWW.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:12",
+        "title": "The Long Goodbye",
+        "season": 1,
+        "episode": 12,
+        "released": "2026-12-29T00:00:00.000Z",
+        "overview": "In a combined battle, Zetsu and Ku take on Nakaoka and Sakamoto.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ryOs1zt9xRLilBAHL4cKxxtbpBg.jpg"
+      },
+      {
+        "id": "tmdb:316551:1:13",
+        "title": "Episode 13",
+        "season": 1,
+        "episode": 13
+      },
+      {
+        "id": "tmdb:316551:1:14",
+        "title": "Episode 14",
+        "season": 1,
+        "episode": 14
+      },
+      {
+        "id": "tmdb:316551:1:15",
+        "title": "Episode 15",
+        "season": 1,
+        "episode": 15
+      },
+      {
+        "id": "tmdb:316551:1:16",
+        "title": "Episode 16",
+        "season": 1,
+        "episode": 16
+      },
+      {
+        "id": "tmdb:316551:1:17",
+        "title": "Episode 17",
+        "season": 1,
+        "episode": 17
+      },
+      {
+        "id": "tmdb:316551:1:18",
+        "title": "Episode 18",
+        "season": 1,
+        "episode": 18
+      },
+      {
+        "id": "tmdb:316551:1:19",
+        "title": "Episode 19",
+        "season": 1,
+        "episode": 19
+      },
+      {
+        "id": "tmdb:316551:1:20",
+        "title": "Episode 20",
+        "season": 1,
+        "episode": 20
+      },
+      {
+        "id": "tmdb:316551:1:21",
+        "title": "Episode 21",
+        "season": 1,
+        "episode": 21
+      },
+      {
+        "id": "tmdb:316551:1:22",
+        "title": "Episode 22",
+        "season": 1,
+        "episode": 22
+      },
+      {
+        "id": "tmdb:316551:1:23",
+        "title": "Episode 23",
+        "season": 1,
+        "episode": 23
+      },
+      {
+        "id": "tmdb:316551:1:24",
+        "title": "Episode 24",
+        "season": 1,
+        "episode": 24
+      },
+      {
+        "id": "tmdb:316551:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "The second cour of Battle Spirits [Re] Zekkai no Kuu."
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}

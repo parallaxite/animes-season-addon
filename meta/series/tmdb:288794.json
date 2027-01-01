@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "id": "tmdb:288794",
+    "imdb_id": "tt53582342",
+    "type": "series",
+    "name": "Tenkaichi: The Greatest Warrior Under the Rising Sun",
+    "poster": "https://image.tmdb.org/t/p/w780/uZUVYIEPudnNgpktZRRsGIIqYoq.jpg",
+    "background": "https://i.ytimg.com/vi/-TzkokU9NpY/maxresdefault.jpg",
+    "logo": "https://images.metahub.space/logo/large/tt53582342/img",
+    "description": "This is not history as we know it. In 1600, ten years after Oda Nobunaga unified Japan, he proposes handing power to whoever brings him the strongest warrior. The generals put forward their champions in a contest for the future of the country.",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ],
+    "releaseInfo": "2027",
+    "cast": [
+      "Gen Sato",
+      "Kenichirou Matsuda",
+      "Kenyu Horiuchi"
+    ],
+    "videos": [
+      {
+        "id": "tmdb:288794:1:1",
+        "title": "Episode 1",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "tmdb:288794:2:1",
+        "title": "Episode 1",
+        "season": 2,
+        "episode": 1,
+        "released": "2027-04-01T00:00:00.000Z",
+        "overview": "This is not history as we know it. The year is 1600. Ten years have passed since Oda Nobunaga unified the whole of Japan. When Nobunaga realizes he is nearing the end of his life, he announces that he will hand over the reins of power to whoever brings him the strongest warrior. The generals, whose dreams of conquering the country had been crushed, put up their own strongest warriors and aim to become the king of the country! (Source: Kodansha USA)"
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": null,
+      "hasScheduledVideos": true
+    }
+  }
+}
