@@ -723,10 +723,6 @@ export class Manifest implements AbstractManifest {
         this.version = major + "." + minor + "." + patch;
     }
 
-    private static formatSeasonLabel(season: Season): string {
-        return season.charAt(0).toUpperCase() + season.slice(1).toLowerCase();
-    }
-
     static getTwoSeasonTargets(today: Date): ActiveSeasonTarget[] {
         const year = today.getFullYear();
         const month = today.getMonth();
@@ -763,19 +759,19 @@ export class Manifest implements AbstractManifest {
                 id: "current_anime_season",
                 season: currentSeason,
                 year: currentYear,
-                label: `On Going - ${Manifest.formatSeasonLabel(currentSeason)} ${currentYear}`
+                label: "On Going"
             },
             {
                 id: "next_anime_season",
                 season: nextSeason,
                 year: nextYear,
-                label: `Next Season - ${Manifest.formatSeasonLabel(nextSeason)} ${nextYear}`
+                label: "Next Season"
             },
             {
                 id: "prev_anime_season",
                 season: prevSeason,
                 year: prevYear,
-                label: `Previous Season - ${Manifest.formatSeasonLabel(prevSeason)} ${prevYear}`
+                label: "Previous Season"
             }
         ];
     }
