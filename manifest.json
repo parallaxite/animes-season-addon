@@ -1,6 +1,6 @@
 {
   "id": "animes-season-addon",
-  "version": "1.22.63",
+  "version": "1.22.64",
   "name": "Animes' season",
   "description": "A catalog addon for the latest anime seasons",
   "logo": "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
@@ -15,21 +15,21 @@
     {
       "type": "series",
       "id": "current_anime_season",
-      "name": "On Going - Winter 2027",
+      "name": "On Going",
       "extra": [],
       "extraSupported": []
     },
     {
       "type": "series",
       "id": "next_anime_season",
-      "name": "Next Season - Spring 2027",
+      "name": "Next Season",
       "extra": [],
       "extraSupported": []
     },
     {
       "type": "series",
       "id": "prev_anime_season",
-      "name": "Previous Season - Fall 2026",
+      "name": "Previous Season",
       "extra": [],
       "extraSupported": []
     },

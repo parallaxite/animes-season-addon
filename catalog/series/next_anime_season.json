@@ -296,6 +296,21 @@
       "releaseInfo": "2027"
     },
     {
+      "id": "tmdb:329003",
+      "type": "series",
+      "name": "The Greatest Magicmaster's Retirement Plan",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213106-4tm8bhuSP0Yz.jpg",
+      "background": "https://i.ytimg.com/vi/nEnxKwK3UlY/maxresdefault.jpg",
+      "logo": "https://images.metahub.space/logo/large/tt48883525/img",
+      "description": "In a world where the Fiends run rampant... Magicmaster Alus Reigin, the young prodigy that has defeated more Fiends and reclaimed more of humanity’s lost territory than anyone else alive, requests retirement from military service at age 16. But due to the twists and turns of fate surrounding his status as the No. 1 Magicmaster in the nation—the top Magicmaster out of more than 100,000—he ends up as a student at a special magical institute, hiding his identity and training his successors – a pair of beautiful Magicmaster girls! Not to mention continuing to defeat Fiends in secret... Get ready—the epic adventure of the Greatest Magicmaster Alus Reigin begins now! (Source: J-Novel)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
       "id": "tmdb:295752",
       "type": "series",
       "name": "Fate Rewinder",
@@ -308,21 +323,6 @@
         "Drama",
         "Mystery",
         "Sci-Fi"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tmdb:329003",
-      "type": "series",
-      "name": "The Greatest Magicmaster's Retirement Plan",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213106-4tm8bhuSP0Yz.jpg",
-      "background": "https://i.ytimg.com/vi/nEnxKwK3UlY/maxresdefault.jpg",
-      "logo": "https://images.metahub.space/logo/large/tt48883525/img",
-      "description": "In a world where the Fiends run rampant... Magicmaster Alus Reigin, the young prodigy that has defeated more Fiends and reclaimed more of humanity’s lost territory than anyone else alive, requests retirement from military service at age 16. But due to the twists and turns of fate surrounding his status as the No. 1 Magicmaster in the nation—the top Magicmaster out of more than 100,000—he ends up as a student at a special magical institute, hiding his identity and training his successors – a pair of beautiful Magicmaster girls! Not to mention continuing to defeat Fiends in secret... Get ready—the epic adventure of the Greatest Magicmaster Alus Reigin begins now! (Source: J-Novel)",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
       ],
       "releaseInfo": "2027"
     },
@@ -576,19 +576,6 @@
       "releaseInfo": "2027"
     },
     {
-      "id": "kitsu:tt48883673",
-      "type": "series",
-      "name": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204361-QRJdH3RHoqXk.jpg",
-      "background": "https://wsrv.nl/?url=https%3A%2F%2Fs4.anilist.co%2Ffile%2Fanilistcdn%2Fmedia%2Fanime%2Fcover%2Flarge%2Fbx204361-QRJdH3RHoqXk.jpg&w=1920&h=1080&fit=contain&bg=0b0d14",
-      "description": "To commemorate the 50th anniversary of the manga's publication, a new adaptation of Osamu Akimoto's Kochira Katsushikaku Kameari Kouenmae Hashutsujo.",
-      "genres": [
-        "Comedy",
-        "Slice of Life"
-      ],
-      "releaseInfo": "2027"
-    },
-    {
       "id": "tmdb:67628",
       "type": "series",
       "name": "B-Project",
@@ -596,6 +583,19 @@
       "background": "https://images.metahub.space/background/large/tt5915166/img",
       "logo": "https://images.metahub.space/logo/large/tt5915166/img",
       "description": "",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "kitsu:tt48883673",
+      "type": "series",
+      "name": "Shin Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204361-QRJdH3RHoqXk.jpg",
+      "background": "https://wsrv.nl/?url=https%3A%2F%2Fs4.anilist.co%2Ffile%2Fanilistcdn%2Fmedia%2Fanime%2Fcover%2Flarge%2Fbx204361-QRJdH3RHoqXk.jpg&w=1920&h=1080&fit=contain&bg=0b0d14",
+      "description": "To commemorate the 50th anniversary of the manga's publication, a new adaptation of Osamu Akimoto's Kochira Katsushikaku Kameari Kouenmae Hashutsujo.",
       "genres": [
         "Comedy",
         "Slice of Life"
