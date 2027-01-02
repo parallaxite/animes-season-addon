@@ -108,7 +108,16 @@
         "title": "Determination",
         "season": 1,
         "episode": 10,
-        "released": "2027-01-01T00:00:00.000Z"
+        "released": "2027-01-01T00:00:00.000Z",
+        "overview": "Searching for an item that can cure petrification, Yuma and the others venture into a misty swamp, where they are attacked by Tabanus Hellflies. Aoi discovers a way to weaken them, allowing the group to defeat the swarm. But their relief is short-lived when the Tabanus Hellfly Queen appears. With no way to exploit its weakness, Yuma suddenly recalls something and asks Sawa to buy him some time.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cl0BRp9Mqt6aY8TP5YBIXheewXv.jpg"
+      },
+      {
+        "id": "tmdb:328010:1:11",
+        "title": "Promise",
+        "season": 1,
+        "episode": 11,
+        "released": "2027-01-08T00:00:00.000Z"
       }
     ],
     "behaviorHints": {

@@ -4,7 +4,7 @@
     "imdb_id": "tt48281893",
     "type": "series",
     "name": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-    "poster": "https://image.tmdb.org/t/p/w780/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg",
+    "poster": "https://image.tmdb.org/t/p/w780/AalM49CPorKxgFFOBBKOPyAyi3P.jpg",
     "background": "https://image.tmdb.org/t/p/original/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg",
     "logo": "https://images.metahub.space/logo/large/tt48281893/img",
     "description": "After dying of an illness, a young woman is reincarnated as Celine! Except Celine is the spoiled, overweight, and unpopular villainess of a novel, destined to die at the prince's hands. Determined to escape her fate, she vows to change her ways and live in peace. But just as things start looking up, the prince takes an unexpected interest in her. Will she get the peaceful life she longs for?",
@@ -18,10 +18,12 @@
     "videos": [
       {
         "id": "tmdb:336994:1:1",
-        "title": "Episode 1",
+        "title": "This Time I Want a Happy Life",
         "season": 1,
         "episode": 1,
-        "released": "2027-01-01T00:00:00.000Z"
+        "released": "2027-01-01T00:00:00.000Z",
+        "overview": "A terminally ill woman reincarnates as the villainess from a novel series she loves, getting a second chance.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vRFMGXp3BO7O8gzS6N3LI8WtWzK.jpg"
       },
       {
         "id": "tmdb:336994:1:2",
